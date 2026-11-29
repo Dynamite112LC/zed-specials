@@ -1,6 +1,6 @@
 {
  "shoprite": {
-  "at": "2026-11-28",
+  "at": "2026-11-29",
   "catalogues": [
    {
     "id": "shoprite-zmblackfriday26nov29nov2026",
@@ -166,21 +166,8 @@
   ]
  },
  "picknpay": {
-  "at": "2026-11-28",
+  "at": "2026-11-29",
   "catalogues": [
-   {
-    "id": "picknpay-pnp1008-black-friday-catalogue-print",
-    "retailer": "picknpay",
-    "title": "Black Friday Savings",
-    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/PNP1008.-Black-Friday-Catalogue-PRINT.pdf",
-    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/PNP1008.-Black-Friday-Catalogue.webp",
-    "validFrom": "2026-11-27T00:00:00.000",
-    "validTo": "2026-11-29T00:00:00.000",
-    "stores": "All Stores",
-    "viewImageUrls": [],
-    "ocrImageUrls": [],
-    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/PNP1008.-Black-Friday-Catalogue-PRINT.pdf"
-   },
    {
     "id": "picknpay-november-red-page-print",
     "retailer": "picknpay",
@@ -210,7 +197,7 @@
   ]
  },
  "game": {
-  "at": "2026-11-28",
+  "at": "2026-11-29",
   "catalogues": [
    {
     "id": "game-105788",
