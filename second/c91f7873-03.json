@@ -1,0 +1,147 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-01",
+ "seconds": 297,
+ "items": [
+  {
+   "name": "FLORA 50% REGULAR FAT SPREAD EACH",
+   "price": 62.99
+  },
+  {
+   "name": "BUTTANUTT MILK ALL VARIANTS EACH",
+   "price": 74.99
+  },
+  {
+   "name": "CORTINA CHOCOLATE/VANILLA/CHERRY ICE CREAM EACH",
+   "price": 119.99
+  },
+  {
+   "name": "RICH'S VERSATIE CREAM ALL VARIANTS EACH",
+   "price": 129.99
+  },
+  {
+   "name": "POT O' GOLD FROZEN SWEETCORN KERNELS EACH",
+   "price": 84.99
+  },
+  {
+   "name": "MOOITIFU, SALTED/UNSALTED BUTTER EACH",
+   "price": 159.99
+  },
+  {
+   "name": "LANCEWOOD DOUBLE CREAM YOGHURT WITH VANILLA YOGHURT EACH",
+   "price": 89.99
+  },
+  {
+   "name": "SKINNY SCOOP PROTEIN ICE CREAM EACH",
+   "price": 169.99
+  },
+  {
+   "name": "SEA HARVEST FROZEN FISH CAKES EACH",
+   "price": 99.99
+  },
+  {
+   "name": "IJ LIGHT & CRISPY LEMON FLAVOURED CHUMBED HAKE FILLET PORTIONS EACH",
+   "price": 189.99
+  },
+  {
+   "name": "FORAGE AND FEAST FROZEN PATAGONIAN SQUID TUBES & TENTACLES EACH",
+   "price": 399.99
+  },
+  {
+   "name": "FRUIT FROZEN MIXED BERRIES EACH",
+   "price": 149.99
+  },
+  {
+   "name": "FRY'S FROZEN TRADITIONAL MEAT FREE BURGERS EACH",
+   "price": 119.99
+  },
+  {
+   "name": "LUCKY STAR CRUNCHY/SWEETED TUNA IN OIL/ WATER EACH",
+   "price": 49.99
+  },
+  {
+   "name": "CEREVITA CEREAL ALL VARIANTS EACH",
+   "price": 67.99
+  },
+  {
+   "name": "KELLOGG'S CRUNCHY GRANOLA ALL VARIANTS EACH",
+   "price": 99.99
+  },
+  {
+   "name": "FORAGE AND FEAST BLACK TEA/ROOIBOS TAGLESS TEA BAGS EACH",
+   "price": 84.99
+  },
+  {
+   "name": "BAKERS CREAM CRACKERS EACH",
+   "price": 44.99
+  },
+  {
+   "name": "BAKERS STRAWBERRY & VANILLA FLAVOURED WHIRLS BISCUITS EACH",
+   "price": 69.99
+  },
+  {
+   "name": "BAKERS MINI CHEDDARS SNACK ALL VARIANTS EACH",
+   "price": 15.99
+  },
+  {
+   "name": "BAKERS KIPS BEEF RITONG CRACKERS EACH",
+   "price": 69.99
+  },
+  {
+   "name": "DIDDLE DADDLE POPCORN ALL VARIANTS EACH",
+   "price": 42.99
+  },
+  {
+   "name": "FLANAGAN'S KETTLE FRIED CHIPS ALL VARIANTS EACH",
+   "price": 44.99
+  },
+  {
+   "name": "CASTLE LITE BEER PER PACK",
+   "price": 119.99
+  },
+  {
+   "name": "BRUTAL FRUIT RUBY APPLE SPRITZER CANS PER PACK",
+   "price": 159.99
+  },
+  {
+   "name": "HUNTER'S GOLD/DRY CIDER NBG PER PACK",
+   "price": 179.99
+  },
+  {
+   "name": "HEINEKEN PREMIUM LAGER/SILVER BEER NBG PER PACK",
+   "price": 189.99
+  },
+  {
+   "name": "CORONA EXTRA BEER NBG PER PACK",
+   "price": 199.99
+  },
+  {
+   "name": "PAPILLON MIMOSA ORGANIC SPARKLING WINE EACH",
+   "price": 149.99
+  },
+  {
+   "name": "FOUR COUSINS WINE ALL VARIANTS",
+   "price": 250.0
+  },
+  {
+   "name": "AMARULA CREAM LIQUEUR EACH",
+   "price": 289.99
+  },
+  {
+   "name": "GORDON'S PREMIUM PINK GIN EACH",
+   "price": 299.99
+  },
+  {
+   "name": "JAMESON CASKMATES STOUT EDITION IRISH WHISKEY EACH",
+   "price": 699.99
+  },
+  {
+   "name": "JOHNNIE WALKER DOUBLE BLACK LABEL WHISKY GIFT PACK EACH",
+   "price": 999.99
+  },
+  {
+   "name": "GLENFIDDICH 12-YEAR-OLD SINGLE MALT SCOTCH WHISKY EACH",
+   "price": 1399.99
+  }
+ ]
+}

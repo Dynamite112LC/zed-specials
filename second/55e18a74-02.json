@@ -1,0 +1,63 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-01",
+ "seconds": 239,
+ "items": [
+  {
+   "name": "MAISON FORINE MARTA GLASSWARE RANGE 4-PIECE PER SET",
+   "price": 389.99
+  },
+  {
+   "name": "WHITE DINNER STARTER KIT 32-PIECE PER SET",
+   "price": 499.99
+  },
+  {
+   "name": "ZEST GLASS SERVEWARE RANGE",
+   "price": 369.99
+  },
+  {
+   "name": "NORDIC COUPE DINNER SET 24-PIECE PER SET",
+   "price": 499.99
+  },
+  {
+   "name": "AGEAN STAINLESS STEEL COOKWARE SET 7-PIECE PER SET",
+   "price": 2499.99
+  },
+  {
+   "name": "INFERNA CAST ALUMINIUM COOKWARE SET 7-PIECE PER SET",
+   "price": 2499.99
+  },
+  {
+   "name": "MILLINI NON-STICK BAKING RANGE EACH",
+   "price": 149.99
+  },
+  {
+   "name": "SEQUENCE CLASSIC STAINLESS STEEL CUTLERY SET 24-PIECE PER SET",
+   "price": 699.99
+  },
+  {
+   "name": "TRADITIONS CHRISTMAS WRAPPING PAPER ALL VARIANTS 2m x 70cm EACH",
+   "price": 49.99
+  },
+  {
+   "name": "TRADITIONS CHRISTMAS WRAPPING PAPER ALL VARIANTS 5m x 70cm EACH",
+   "price": 99.99
+  },
+  {
+   "name": "SANTA'S CHOICE CHRISTMAS TABLE TOP BRUSH TREE ALL VARIANTS 25cm EACH",
+   "price": 99.99
+  },
+  {
+   "name": "SANTA'S CHOICE GLITTER 4 BELL ANTLERS HEADBAND ALL VARIANTS EACH",
+   "price": 129.99
+  },
+  {
+   "name": "SANTA'S CHOICE STARRY STRIP 100 BATTERY-OPERATED LED LIGHTS 10m EACH",
+   "price": 299.99
+  },
+  {
+   "name": "SANTA'S CHOICE 50 MULTI COLOUR STRING LED BULB LIGHTS 3,9m EACH",
+   "price": 299.99
+  }
+ ]
+}

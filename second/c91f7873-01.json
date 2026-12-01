@@ -1,0 +1,55 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-01",
+ "seconds": 187,
+ "items": [
+  {
+   "name": "BAKERS CHOICE ASSORTED RANGE BISCUITS EACH",
+   "price": 79.99
+  },
+  {
+   "name": "Coca-Cola/Fanta/Sprite COLD DRINK EACH",
+   "price": 24.99
+  },
+  {
+   "name": "RHODES 100% JUICE BLEND ALL VARIANTS EACH",
+   "price": 47.99
+  },
+  {
+   "name": "FATTI'S & MONI'S SPAGHETTI/MACARONI EACH",
+   "price": 25.99
+  },
+  {
+   "name": "CLOVER LONG LIFE LOW FAT/FULL CREAM MILK EACH",
+   "price": 32.99
+  },
+  {
+   "name": "KELLOGG'S CORN FLAKES CEREAL EACH",
+   "price": 99.99
+  },
+  {
+   "name": "JACOBS INSTANT COFFEE ALL VARIANTS EACH",
+   "price": 309.99
+  },
+  {
+   "name": "PREMUNI BASMATI RICE EACH",
+   "price": 244.99
+  },
+  {
+   "name": "FERRERO ROCHER CHOCOLATES",
+   "price": 359.99
+  },
+  {
+   "name": "STEAKHOUSE CLASSIC MAN-SIZE BEEF T-BONE STEAK",
+   "price": 209.99
+  },
+  {
+   "name": "ROOIKRANTZ THICK BOEREWORS",
+   "price": 149.99
+  },
+  {
+   "name": "BONELESS GAMMON",
+   "price": 198.99
+  }
+ ]
+}

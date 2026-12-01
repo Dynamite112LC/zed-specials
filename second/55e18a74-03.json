@@ -1,0 +1,95 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-01",
+ "seconds": 265,
+ "items": [
+  {
+   "name": "HOT WHEELS VEHICLES MULTIPACK OF 3",
+   "price": 299.99
+  },
+  {
+   "name": "HOT WHEELS DIE-CAST CARS 5 PER PACK",
+   "price": 499.99
+  },
+  {
+   "name": "HOT WHEELS SPEED TRACK TRANSPORTER EACH",
+   "price": 499.99
+  },
+  {
+   "name": "HOT WHEELS ENERGY TRACK SET PER SET",
+   "price": 499.99
+  },
+  {
+   "name": "MONSTER JAM DIE-CAST TRUCK ALL VARIANTS SCALE 1:24 EACH",
+   "price": 499.99
+  },
+  {
+   "name": "MARVEL OLYMPUS FIGURINE ALL VARIANTS 24cm EACH",
+   "price": 399.99
+  },
+  {
+   "name": "MONOPOLY CLASSIC BOARD GAME EACH",
+   "price": 999.99
+  },
+  {
+   "name": "LEGO CITY RACER GO-CART 48-PIECE PER SET",
+   "price": 149.99
+  },
+  {
+   "name": "LEGO MARVEL SPIDERMAN VS. ANTI-VENOM EACH",
+   "price": 149.99
+  },
+  {
+   "name": "LEGO MARVEL SPIDEY MOTORCYCLE",
+   "price": 399.99
+  },
+  {
+   "name": "LEGO CITY YELLOW TAXI 122-PIECE PER SET",
+   "price": 599.99
+  },
+  {
+   "name": "LEGO FRIENDS BUNNY HOUSE 46-PIECE PER SET",
+   "price": 149.99
+  },
+  {
+   "name": "LEGO FRIENDS AXOLOTL BOAT 95-PIECE PER SET",
+   "price": 399.99
+  },
+  {
+   "name": "LEGO BOTANICALS COSMOS FLOWERS 171-PIECE PER SET",
+   "price": 599.99
+  },
+  {
+   "name": "BABY CUTIE DRINK & WET BABY DOLL WITH BATH SET 8-PIECE PER SET",
+   "price": 399.99
+  },
+  {
+   "name": "BABY CUTIE MIA/NIA DOLL 50cm EACH",
+   "price": 399.99
+  },
+  {
+   "name": "CRA-Z-SLIMY SLIMY BLENDZ KIT EACH",
+   "price": 399.99
+  },
+  {
+   "name": "DOLL & JET SKI PLAYSET EACH",
+   "price": 799.99
+  },
+  {
+   "name": "BABY CUTIE MIA/NIA DRINK & WET HARD BODY BABY DOLL 43cm PER SET",
+   "price": 399.99
+  },
+  {
+   "name": "DRINK & WET DOLL WITH CARRIER SET 40cm EACH",
+   "price": 499.99
+  },
+  {
+   "name": "BABY LOVE DRINK & WET DOLL 45cm",
+   "price": 699.99
+  },
+  {
+   "name": "GLIMMER & STYLE DOLL SET 5-PIECE PER SET",
+   "price": 399.99
+  }
+ ]
+}

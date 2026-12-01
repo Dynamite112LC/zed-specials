@@ -1,0 +1,71 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-01",
+ "seconds": 242,
+ "items": [
+  {
+   "name": "PLATINUM COMFORT STEAM IRON 2200W EACH",
+   "price": 599.99
+  },
+  {
+   "name": "PLATINUM BLACK/CREAM KETTLE TOASTER BREAKFAST PACK PER PACK",
+   "price": 1999.99
+  },
+  {
+   "name": "PLATINUM MIRROR FINISH DIGITAL MICROWAVE OVEN 20% EACH",
+   "price": 2799.99
+  },
+  {
+   "name": "OTTIMO 2 SLICE SANDWICH MAKER",
+   "price": 599.99
+  },
+  {
+   "name": "MORPHY RICHARD'S SPORT BLENDER",
+   "price": 799.99
+  },
+  {
+   "name": "MORPHY RICHARD'S TOTAL CONTROL HAND BLENDER SET 800W",
+   "price": 999.99
+  },
+  {
+   "name": "OTTIMO ELECTRIC FRYING PAN WITH GLASS LID EACH",
+   "price": 799.99
+  },
+  {
+   "name": "ESSENTIALS OVEN MINI 24%",
+   "price": 2199.99
+  },
+  {
+   "name": "BUSHBABY KETTLE BRAAI 45cm EACH",
+   "price": 1199.99
+  },
+  {
+   "name": "BUSHBABY GAS STOVE CARTRIDGE 220g EACH",
+   "price": 49.99
+  },
+  {
+   "name": "BUSHBABY MUSHROOM CHAIR ALL VARIANTS EACH",
+   "price": 799.99
+  },
+  {
+   "name": "BUSHBABY CAPTAIN'S CHAIR ALL VARIANTS EACH",
+   "price": 399.99
+  },
+  {
+   "name": "BUSHBABY/LK'S LARGE BRAAI 620mm x 320mm EACH",
+   "price": 399.99
+  },
+  {
+   "name": "LK'S TROLLEY BRAAI 590mm x 350mm x 90mm",
+   "price": 799.99
+  },
+  {
+   "name": "BUSHBABY COOLER BAG 24-CAN EACH",
+   "price": 199.99
+  },
+  {
+   "name": "POLAR CHILL COOLER BOX ALL VARIANTS 28L EACH",
+   "price": 349.99
+  }
+ ]
+}

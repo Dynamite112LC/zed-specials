@@ -1,0 +1,31 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-01",
+ "seconds": 209,
+ "items": [
+  {
+   "name": "BABY ANGEL TWIN BABIES DOLLS WITH SOUND 33cm EACH",
+   "price": 499.99
+  },
+  {
+   "name": "NURSERY RHYME SINGING DOLL ALL VARIANTS 32cm EACH",
+   "price": 499.99
+  },
+  {
+   "name": "JUMBO SITTING BEAR ALL VARIANTS 1m EACH",
+   "price": 999.99
+  },
+  {
+   "name": "BARBIE/COCOMELON/PAW PATROL/PEPPA PIG/SUPERMAN DIGITAL LAPTOP EACH",
+   "price": 999.99
+  },
+  {
+   "name": "FAST & FURIOUS DIE-CAST MODEL CAR ALL VARIANTS SCALE: 1:32 EACH",
+   "price": 299.99
+  },
+  {
+   "name": "SANTA'S CHOICE CHRISTMAS TREE 1,5m",
+   "price": 1299.99
+  }
+ ]
+}
