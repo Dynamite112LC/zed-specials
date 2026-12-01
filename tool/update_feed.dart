@@ -28,6 +28,11 @@
 // price history and put together with the first reading here; the pages
 // still waiting for one are listed in second/pending.json.
 //
+// The prices those two readings leave open are read once more from a
+// cut-out of each item, by a larger model (tool/third_reader.py). Its
+// readings are kept in "third/", and the cut-outs still to be read are
+// listed in third/pending.json.
+//
 // Needs Python with RapidOCR for reading prices (see tool/ocr.py) and
 // pdftoppm (Poppler) for the shops that publish PDFs. Page images and OCR
 // results are cached in .cache/, so repeat runs only process new leaflets.
@@ -45,6 +50,7 @@ import 'src/matching.dart';
 import 'src/page_reader.dart';
 import 'src/pdf_text.dart';
 import 'src/scrape_memory.dart';
+import 'src/third_reader.dart';
 
 const _userAgent =
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -303,6 +309,11 @@ Future<void> main(List<String> args) async {
   final secondDir = Directory('${historyFile.parent.path}/second');
   final awaiting = <Map<String, String>>[];
   var readTwice = 0, agreed = 0, doubted = 0, renamed = 0, added = 0;
+  // Cut-out readings of the prices those two leave open, made by
+  // tool/third_reader.py (see tool/src/third_reader.dart).
+  final thirdDir = Directory('${historyFile.parent.path}/third');
+  final cutOuts = <Map<String, dynamic>>[];
+  var cutOutsWaiting = 0, settled = 0, changed = 0, putInDoubt = 0;
   var items = <DealItem>[];
   final cropJobs = <Map<String, dynamic>>[];
 
@@ -335,6 +346,7 @@ Future<void> main(List<String> args) async {
         c.retailerId,
         w.pages[i].path,
         secondFile: secondFile,
+        thirdFile: File('${thirdDir.path}/$key.json'),
       );
       if (reading == null) continue;
       if (reading.source != 'ocr') fromText++;
@@ -352,6 +364,30 @@ Future<void> main(List<String> args) async {
         // Text taken from a PDF is exact and needs no second reading. A
         // page the second reader failed on twice is left to the first.
         awaiting.add({'key': key, 'image': 'pages/$key.jpg'});
+      }
+      final third = reading.third;
+      if (third != null) {
+        settled += third.settled;
+        changed += third.changed;
+        putInDoubt += third.doubted;
+        for (final note in third.notes) {
+          stdout.writeln('  ${c.title} page ${i + 1}: $note');
+        }
+        if (third.waiting.isNotEmpty) {
+          cutOutsWaiting += third.waiting.length;
+          cutOuts.add({
+            'key': key,
+            'image': 'pages/$key.jpg',
+            'items': [
+              for (final e in third.waiting)
+                {
+                  'id': recheckKey(e),
+                  'name': e.name.replaceAll(_dealNote, ''),
+                  'box': _cutOut(e, reading.width, reading.height),
+                },
+            ],
+          });
+        }
       }
       final found = reading.items;
       for (var k = 0; k < found.length; k++) {
@@ -453,10 +489,22 @@ Future<void> main(List<String> args) async {
       f.deleteSync();
     }
   }
+  // The same for the cut-outs.
+  thirdDir.createSync(recursive: true);
+  File('${thirdDir.path}/pending.json').writeAsStringSync(
+    '${const JsonEncoder.withIndent(' ').convert(cutOuts)}\n',
+  );
+  for (final f in thirdDir.listSync().whereType<File>()) {
+    final name = f.uri.pathSegments.last;
+    if (name != 'pending.json' && !live.contains(name.split('-').first)) {
+      f.deleteSync();
+    }
+  }
   final ghOutput = Platform.environment['GITHUB_OUTPUT'];
   if (ghOutput != null) {
     File(ghOutput).writeAsStringSync(
-      'second_pending=${awaiting.length}\n',
+      'second_pending=${awaiting.length}\n'
+      'third_pending=$cutOutsWaiting\n',
       mode: FileMode.append,
     );
   }
@@ -545,6 +593,12 @@ Future<void> main(List<String> args) async {
       '${awaiting.length} pages still to read',
     );
   }
+  if (settled + putInDoubt + cutOutsWaiting > 0) {
+    stdout.writeln(
+      'Cut-out reader: $settled prices settled ($changed of them changed), '
+      '$putInDoubt put in doubt; $cutOutsWaiting cut-outs still to read',
+    );
+  }
   stdout.writeln(
     'Price history in ${historyFile.path}: ${history.leaflets.length} '
     'leaflets, ${history.products.length} products, '
@@ -580,6 +634,24 @@ Future<void> main(List<String> args) async {
   }
 }
 
+/// The part of its page an item's cut-out shows, as fractions of the page:
+/// the item with room around it, since the price may sit on its edge.
+List<double> _cutOut(ExtractedItem e, int width, int height) {
+  final r = e.regionOn(width, height);
+  final margin = 0.03 * width;
+  final x0 = (r.x - margin).clamp(0, width);
+  final y0 = (r.y - margin).clamp(0, height);
+  final x1 = (r.x + r.w + margin).clamp(0, width);
+  final y1 = (r.y + r.h + margin).clamp(0, height);
+  double part(num v, int of) => double.parse((v / of).toStringAsFixed(4));
+  return [
+    part(x0, width),
+    part(y0, height),
+    part(x1 - x0, width),
+    part(y1 - y0, height),
+  ];
+}
+
 /// How many times the second reader has tried and failed on a page.
 int _secondAttempts(File f) {
   if (!f.existsSync()) return 0;
@@ -607,3 +679,7 @@ Map<String, DateTime> _readPreviousFeed() {
     return {};
   }
 }
+
+/// "(2 for K70)" at the end of a name: what the first reader made of a
+/// deal, which the cut-out reader is not to be told.
+final _dealNote = RegExp(r' ?\(\d+ for K[\d.]+\)');

@@ -5,6 +5,7 @@ import 'dart:io';
 import 'extract.dart';
 import 'pdf_text.dart';
 import 'second_reader.dart';
+import 'third_reader.dart';
 
 /// A page with fewer text runs than this is a picture of a page with a
 /// stray caption, not a typeset page.
@@ -20,6 +21,10 @@ typedef PageReading = ({
 
   /// What the second reader added, when the page has a second reading.
   CombinedReading? second,
+
+  /// What the cut-out readings settled, and the items still waiting for
+  /// one. Null until the page has had its second reading.
+  ThirdOutcome? third,
 });
 
 /// [ocr], [flashes] and [pdfText] are the decoded JSON of the page's
@@ -33,12 +38,16 @@ typedef PageReading = ({
 /// [second] is the page's second reading (see second_reader.dart), which is
 /// put together with a reading made by OCR. Text taken from a PDF is exact
 /// already and is left alone.
+///
+/// [third] is the page's cut-out readings (see third_reader.dart), which
+/// settle the prices the first two readings leave open.
 PageReading readPage(
   String retailerId, {
   Map<String, dynamic>? ocr,
   Map<String, dynamic>? flashes,
   Map<String, dynamic>? pdfText,
   Object? second,
+  Object? third,
 }) {
   final ocrPage = ocr == null ? null : OcrPage.fromJson(ocr, flashes: flashes);
   final fromOcr = ocrPage == null
@@ -56,6 +65,7 @@ PageReading readPage(
         width: text['width'] as int,
         height: text['height'] as int,
         second: null,
+        third: null,
       );
     }
   }
@@ -63,22 +73,33 @@ PageReading readPage(
   final combined = secondItems == null
       ? null
       : combineReadings(fromOcr, secondItems, page: ocrPage);
+  // Cut-outs are read once the second reader has had its turn: of the
+  // prices it agrees with, or of all of them where it could not read the
+  // page at all.
+  final gaveUp =
+      second is Map && second['failed'] is int && second['failed'] as int >= 2;
+  final closer = combined != null || gaveUp
+      ? applyThirdReadings(combined?.items ?? fromOcr, third)
+      : null;
   return (
-    items: combined?.items ?? fromOcr,
+    items: closer?.items ?? combined?.items ?? fromOcr,
     source: 'ocr',
     width: ocr?['width'] as int? ?? 1,
     height: ocr?['height'] as int? ?? 1,
     second: combined,
+    third: closer,
   );
 }
 
 /// Reads the page whose image is [imagePath] from the files cached beside
-/// it, and its second reading from [secondFile] when that exists. Null when
-/// nothing has been read from the page yet.
+/// it, its second reading from [secondFile] and its cut-out readings from
+/// [thirdFile] when those exist. Null when nothing has been read from the
+/// page yet.
 PageReading? readCachedPage(
   String retailerId,
   String imagePath, {
   File? secondFile,
+  File? thirdFile,
 }) {
   Map<String, dynamic>? load(String suffix) {
     final f = File('$imagePath$suffix');
@@ -97,6 +118,9 @@ PageReading? readCachedPage(
     pdfText: text,
     second: secondFile != null && secondFile.existsSync()
         ? jsonDecode(secondFile.readAsStringSync())
+        : null,
+    third: thirdFile != null && thirdFile.existsSync()
+        ? jsonDecode(thirdFile.readAsStringSync())
         : null,
   );
 }

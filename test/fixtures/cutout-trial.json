@@ -1,0 +1,1199 @@
+[
+ {
+  "n": 0,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Mx Racer Ride-on",
+  "shown": 399.99,
+  "other": 399.0,
+  "truth": {
+   "price": 399.99,
+   "qty": 1
+  },
+  "big": [
+   399.99,
+   1
+  ],
+  "small": [
+   399.99,
+   1
+  ]
+ },
+ {
+  "n": 1,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Bestmade Plush Bear 1m",
+  "shown": 399.99,
+  "other": 399.0,
+  "truth": {
+   "price": 399.99,
+   "qty": 1
+  },
+  "big": [
+   399.99,
+   1
+  ],
+  "small": [
+   399.99,
+   1
+  ]
+ },
+ {
+  "n": 2,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Black/white Auto Kettle Essentials Teah 1.7L",
+  "shown": 349.99,
+  "other": 349.0,
+  "truth": {
+   "price": 349.99,
+   "qty": 1
+  },
+  "big": [
+   349.99,
+   1
+  ],
+  "small": [
+   349.99,
+   1
+  ]
+ },
+ {
+  "n": 3,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Bistro Flute/ Winegagset 4-piece",
+  "shown": 139.99,
+  "other": 139.0,
+  "truth": {
+   "price": 139.99,
+   "qty": 1
+  },
+  "big": [
+   139.99,
+   1
+  ],
+  "small": [
+   139.99,
+   1
+  ]
+ },
+ {
+  "n": 4,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Freehand Colour Base Stemless Glass Assorted",
+  "shown": 24.99,
+  "other": 19.99,
+  "truth": {
+   "price": 24.99,
+   "qty": 1
+  },
+  "big": [
+   24.99,
+   1
+  ],
+  "small": [
+   24.99,
+   1
+  ]
+ },
+ {
+  "n": 5,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Xssentials Mini Oven 24L",
+  "shown": 2199.99,
+  "other": 2199.0,
+  "truth": {
+   "price": 2199.99,
+   "qty": 1
+  },
+  "big": [
+   2199.99,
+   1
+  ],
+  "small": [
+   2199.99,
+   1
+  ]
+ },
+ {
+  "n": 6,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Ottimo Airryer Sach 5L",
+  "shown": 149.99,
+  "other": 1499.99,
+  "truth": {
+   "price": 1499.99,
+   "qty": 1
+  },
+  "big": [
+   149.99,
+   1
+  ],
+  "small": [
+   149.99,
+   1
+  ]
+ },
+ {
+  "n": 7,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Johnnie Walker Black Label Blended Scotch Whisky Gift Pack 750ml",
+  "shown": 949.99,
+  "other": 949.0,
+  "truth": {
+   "price": 949.99,
+   "qty": 1
+  },
+  "big": [
+   949.99,
+   1
+  ],
+  "small": [
+   949.99,
+   1
+  ]
+ },
+ {
+  "n": 8,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Papillon Non-alcoholic 100% Red/white Grape Wine 750ml",
+  "shown": 124.99,
+  "other": 124.0,
+  "truth": {
+   "price": 124.99,
+   "qty": 1
+  },
+  "big": [
+   124.99,
+   1
+  ],
+  "small": [
+   124.99,
+   1
+  ]
+ },
+ {
+  "n": 9,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Blended Malt Scotch Monkey Shoulder Whisky 750ml",
+  "shown": 849.99,
+  "other": 849.0,
+  "truth": {
+   "price": 849.99,
+   "qty": 1
+  },
+  "big": [
+   849.99,
+   1
+  ],
+  "small": [
+   849.99,
+   1
+  ]
+ },
+ {
+  "n": 10,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Drostdy HOF Wine Assorted 750ml",
+  "shown": 13.99,
+  "other": 139.99,
+  "truth": {
+   "price": 139.99,
+   "qty": 1
+  },
+  "big": [
+   139.99,
+   1
+  ],
+  "small": [
+   139.99,
+   1
+  ]
+ },
+ {
+  "n": 11,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "1. Glass Tumbler 325ml (2 for K60)",
+  "shown": 30.0,
+  "other": 16.0,
+  "truth": {
+   "price": 16.99,
+   "qty": 1
+  },
+  "big": [
+   16.99,
+   1
+  ],
+  "small": [
+   16.0,
+   2
+  ]
+ },
+ {
+  "n": 12,
+  "kind": "differ",
+  "shop": "game",
+  "name": "Dettol Hygiene Soap 175g Assorted",
+  "shown": 19.99,
+  "other": 19.0,
+  "truth": {
+   "price": 19.99,
+   "qty": 1
+  },
+  "big": [
+   19.99,
+   1
+  ],
+  "small": [
+   19.99,
+   1
+  ]
+ },
+ {
+  "n": 13,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Four Cousins 750ml",
+  "shown": 8.0,
+  "other": 224.0,
+  "truth": {
+   "price": 224,
+   "qty": 2
+  },
+  "big": [
+   224.0,
+   2
+  ],
+  "small": [
+   149.99,
+   2
+  ]
+ },
+ {
+  "n": 14,
+  "kind": "differ",
+  "shop": "picknpay",
+  "name": "Buttercup Margarine Made fr Brick 250g",
+  "shown": 17.99,
+  "other": 17.0,
+  "truth": {
+   "price": 17.99,
+   "qty": 1
+  },
+  "big": [
+   17.99,
+   1
+  ],
+  "small": [
+   179.99,
+   1
+  ]
+ },
+ {
+  "n": 15,
+  "kind": "differ",
+  "shop": "picknpay",
+  "name": "Harvest Low Fat Spread Tub 500g",
+  "shown": 17.99,
+  "other": 17.0,
+  "truth": {
+   "price": 17.99,
+   "qty": 1
+  },
+  "big": [
+   17.99,
+   1
+  ],
+  "small": [
+   1799.0,
+   1
+  ]
+ },
+ {
+  "n": 16,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Fatti's & Moni's Macaroni/spaghetti 500g",
+  "shown": 25.99,
+  "other": 25.0,
+  "truth": {
+   "price": 25.99,
+   "qty": 1
+  },
+  "big": [
+   25.99,
+   1
+  ],
+  "small": [
+   25.99,
+   1
+  ]
+ },
+ {
+  "n": 17,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Cremora Coffee & Tea Creamer Tsos",
+  "shown": 78.99,
+  "other": 78.0,
+  "truth": {
+   "price": 78.99,
+   "qty": 1
+  },
+  "big": [
+   78.99,
+   1
+  ],
+  "small": [
+   78.99,
+   1
+  ]
+ },
+ {
+  "n": 18,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Parmalat Cheese Slices Assorted 200g",
+  "shown": 53.99,
+  "other": 53.9,
+  "truth": {
+   "price": 53.99,
+   "qty": 1
+  },
+  "big": [
+   53.99,
+   1
+  ],
+  "small": [
+   53.99,
+   1
+  ]
+ },
+ {
+  "n": 19,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Jameson Caskmates Stout Edition Irish Whiskey 750ml",
+  "shown": 699.99,
+  "other": 699.9,
+  "truth": {
+   "price": 699.99,
+   "qty": 1
+  },
+  "big": [
+   699.99,
+   1
+  ],
+  "small": [
+   699.99,
+   1
+  ]
+ },
+ {
+  "n": 20,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Hunter's Gold/dry Cider 6x330ml",
+  "shown": 179.99,
+  "other": 179.9,
+  "truth": {
+   "price": 179.99,
+   "qty": 1
+  },
+  "big": [
+   179.99,
+   1
+  ],
+  "small": [
+   179.99,
+   1
+  ]
+ },
+ {
+  "n": 21,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Vat 69 Scotch Whisky 750ml",
+  "shown": 69.0,
+  "other": 249.99,
+  "truth": {
+   "price": 249.99,
+   "qty": 1
+  },
+  "big": [
+   249.99,
+   1
+  ],
+  "small": [
+   249.99,
+   1
+  ]
+ },
+ {
+  "n": 22,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Jolly Tots Gripper Cup with Straw",
+  "shown": 99.99,
+  "other": 99.9,
+  "truth": {
+   "price": 99.99,
+   "qty": 1
+  },
+  "big": [
+   99.99,
+   1
+  ],
+  "small": [
+   99.99,
+   1
+  ]
+ },
+ {
+  "n": 23,
+  "kind": "differ",
+  "shop": "shoprite",
+  "name": "Comfort Care Gold Disposable Nappies 36/40/42/48",
+  "shown": 108.99,
+  "other": 108.0,
+  "truth": {
+   "price": 108.99,
+   "qty": 1
+  },
+  "big": [
+   108.99,
+   1
+  ],
+  "small": [
+   108.99,
+   1
+  ]
+ },
+ {
+  "n": 24,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Xssentials Black/whitemicrowave Oven 20",
+  "shown": 2199.0,
+  "other": null,
+  "truth": {
+   "price": 2199.99,
+   "qty": 1
+  },
+  "big": [
+   2199.99,
+   1
+  ],
+  "small": [
+   2199.99,
+   1
+  ]
+ },
+ {
+  "n": 25,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Santa's Choice Christmas Tree Decorations 24-piece",
+  "shown": 99.99,
+  "other": null,
+  "truth": {
+   "price": 99.99,
+   "qty": 1
+  },
+  "big": [
+   99.99,
+   1
+  ],
+  "small": [
+   99.99,
+   1
+  ]
+ },
+ {
+  "n": 26,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Robertson Old Chapel Winery Wine Assorted (2 for K270)",
+  "shown": 135.0,
+  "other": null,
+  "truth": {
+   "price": 270,
+   "qty": 2
+  },
+  "big": [
+   270.0,
+   2
+  ],
+  "small": [
+   270.0,
+   2
+  ]
+ },
+ {
+  "n": 27,
+  "kind": "unsure",
+  "shop": "game",
+  "name": "Fruitop Fruit Juice Blend 1.5L Assorted",
+  "shown": 26.99,
+  "other": null,
+  "truth": {
+   "price": 26.99,
+   "qty": 1
+  },
+  "big": [
+   26.99,
+   1
+  ],
+  "small": [
+   26.99,
+   1
+  ]
+ },
+ {
+  "n": 28,
+  "kind": "unsure",
+  "shop": "game",
+  "name": "Rivonia Jam 500g Assorted",
+  "shown": 24.99,
+  "other": null,
+  "truth": {
+   "price": 24.99,
+   "qty": 1
+  },
+  "big": [
+   24.99,
+   1
+  ],
+  "small": [
+   24.99,
+   1
+  ]
+ },
+ {
+  "n": 29,
+  "kind": "unsure",
+  "shop": "game",
+  "name": "Wahl 11-Piece Easy Cut Hair Clipper Kit (9633-616)",
+  "shown": 499.0,
+  "other": null,
+  "truth": {
+   "price": 499,
+   "qty": 1
+  },
+  "big": [
+   499.0,
+   1
+  ],
+  "small": [
+   499.0,
+   1
+  ]
+ },
+ {
+  "n": 30,
+  "kind": "unsure",
+  "shop": "picknpay",
+  "name": "Koo Baked Beans 410g",
+  "shown": 19.99,
+  "other": null,
+  "truth": {
+   "price": 19.99,
+   "qty": 1
+  },
+  "big": [
+   19.99,
+   1
+  ],
+  "small": [
+   19.99,
+   1
+  ]
+ },
+ {
+  "n": 31,
+  "kind": "unsure",
+  "shop": "picknpay",
+  "name": "Jungle Oats 500g",
+  "shown": 26.99,
+  "other": null,
+  "truth": {
+   "price": 26.99,
+   "qty": 1
+  },
+  "big": [
+   26.99,
+   1
+  ],
+  "small": [
+   26.99,
+   1
+  ]
+ },
+ {
+  "n": 32,
+  "kind": "unsure",
+  "shop": "picknpay",
+  "name": "Baker's Tennis Biscuit Assorted 200g",
+  "shown": 34.99,
+  "other": null,
+  "truth": {
+   "price": 34.99,
+   "qty": 1
+  },
+  "big": [
+   34.99,
+   1
+  ],
+  "small": [
+   34.99,
+   1
+  ]
+ },
+ {
+  "n": 33,
+  "kind": "unsure",
+  "shop": "picknpay",
+  "name": "Colgate Triple Action Toothpaste 140g",
+  "shown": 21.99,
+  "other": null,
+  "truth": {
+   "price": 21.99,
+   "qty": 1
+  },
+  "big": [
+   21.99,
+   1
+  ],
+  "small": [
+   21.99,
+   1
+  ]
+ },
+ {
+  "n": 34,
+  "kind": "unsure",
+  "shop": "picknpay",
+  "name": "Dawn Roll On Male or Female Assorted 45ml",
+  "shown": 13.99,
+  "other": null,
+  "truth": {
+   "price": 13.99,
+   "qty": 1
+  },
+  "big": [
+   13.99,
+   1
+  ],
+  "small": [
+   13.99,
+   1
+  ]
+ },
+ {
+  "n": 35,
+  "kind": "unsure",
+  "shop": "picknpay",
+  "name": "Harpic Toilet Cleaner Assorted 750ml",
+  "shown": 28.99,
+  "other": null,
+  "truth": {
+   "price": 28.99,
+   "qty": 1
+  },
+  "big": [
+   28.99,
+   1
+  ],
+  "small": [
+   28.99,
+   1
+  ]
+ },
+ {
+  "n": 36,
+  "kind": "unsure",
+  "shop": "picknpay",
+  "name": "Jameson Irish Whiskey 750ml",
+  "shown": 469.99,
+  "other": null,
+  "truth": {
+   "price": 469.99,
+   "qty": 1
+  },
+  "big": [
+   469.99,
+   1
+  ],
+  "small": [
+   469.99,
+   1
+  ]
+ },
+ {
+  "n": 37,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Crearbell Full Cream Milk",
+  "shown": 299.0,
+  "other": null,
+  "truth": null,
+  "big": [
+   299.0,
+   1
+  ],
+  "small": [
+   299.0,
+   2
+  ]
+ },
+ {
+  "n": 38,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Golden Foods Peanutbuter 1kg",
+  "shown": 57.0,
+  "other": null,
+  "truth": {
+   "price": 57.99,
+   "qty": 1
+  },
+  "big": [
+   57.99,
+   1
+  ],
+  "small": [
+   57.99,
+   1
+  ]
+ },
+ {
+  "n": 39,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Jack Collins Perfumes Assorted 1oooeach",
+  "shown": 99.99,
+  "other": null,
+  "truth": {
+   "price": 99.99,
+   "qty": 1
+  },
+  "big": [
+   99.99,
+   1
+  ],
+  "small": [
+   16.0,
+   1
+  ]
+ },
+ {
+  "n": 40,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Cobra/dettol All Purpose Cleaner Assorted Itsah 1.5L",
+  "shown": 109.99,
+  "other": null,
+  "truth": {
+   "price": 109.99,
+   "qty": 1
+  },
+  "big": [
+   109.99,
+   1
+  ],
+  "small": [
+   109.99,
+   1
+  ]
+ },
+ {
+  "n": 41,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Essentials Glass Cordless Kettle Tleah 1.7L",
+  "shown": 449.99,
+  "other": null,
+  "truth": {
+   "price": 449.99,
+   "qty": 1
+  },
+  "big": [
+   449.99,
+   1
+  ],
+  "small": [
+   449.99,
+   1
+  ]
+ },
+ {
+  "n": 42,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Airoma Deoblock Freshener Assorted 20oeach",
+  "shown": 54.99,
+  "other": null,
+  "truth": {
+   "price": 54.99,
+   "qty": 1
+  },
+  "big": [
+   54.99,
+   1
+  ],
+  "small": [
+   54.99,
+   1
+  ]
+ },
+ {
+  "n": 43,
+  "kind": "unsure",
+  "shop": "shoprite",
+  "name": "Air Scents Air Freshener Assorted 200ml",
+  "shown": 32.99,
+  "other": null,
+  "truth": {
+   "price": 32.99,
+   "qty": 1
+  },
+  "big": [
+   32.99,
+   1
+  ],
+  "small": [
+   32.99,
+   1
+  ]
+ },
+ {
+  "n": 44,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Radio-controlled Car Assorted",
+  "shown": 199.99,
+  "other": null,
+  "truth": {
+   "price": 199.99,
+   "qty": 1
+  },
+  "big": [
+   199.99,
+   1
+  ],
+  "small": [
+   199.99,
+   1
+  ]
+ },
+ {
+  "n": 45,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "King Racing Friction Car Assorted 22cm",
+  "shown": 59.99,
+  "other": null,
+  "truth": {
+   "price": 59.99,
+   "qty": 1
+  },
+  "big": [
+   59.99,
+   1
+  ],
+  "small": [
+   59.99,
+   1
+  ]
+ },
+ {
+  "n": 46,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Xssentials Hair Dryer 1200w",
+  "shown": 299.99,
+  "other": null,
+  "truth": {
+   "price": 299.99,
+   "qty": 1
+  },
+  "big": [
+   299.99,
+   1
+  ],
+  "small": [
+   299.99,
+   1
+  ]
+ },
+ {
+  "n": 47,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Smart Touch Tablet Toy 8inheeach",
+  "shown": 99.99,
+  "other": null,
+  "truth": {
+   "price": 99.99,
+   "qty": 1
+  },
+  "big": [
+   99.99,
+   1
+  ],
+  "small": [
+   99.99,
+   1
+  ]
+ },
+ {
+  "n": 48,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Chibuku Super Original/banana Beer 1.25L",
+  "shown": 11.99,
+  "other": null,
+  "truth": {
+   "price": 11.99,
+   "qty": 1
+  },
+  "big": [
+   11.99,
+   1
+  ],
+  "small": [
+   1199.0,
+   1
+  ]
+ },
+ {
+  "n": 49,
+  "kind": "agreed",
+  "shop": "game",
+  "name": "Amazon Crembos Coconut Biscuits 75g Assorted",
+  "shown": 29.99,
+  "other": null,
+  "truth": {
+   "price": 29.99,
+   "qty": 1
+  },
+  "big": [
+   29.99,
+   5
+  ],
+  "small": [
+   29.99,
+   5
+  ]
+ },
+ {
+  "n": 50,
+  "kind": "agreed",
+  "shop": "game",
+  "name": "Littl Little Friends Bouncer",
+  "shown": 890.0,
+  "other": null,
+  "truth": {
+   "price": 890.0,
+   "qty": 1
+  },
+  "big": [
+   890.0,
+   1
+  ],
+  "small": [
+   890.0,
+   1
+  ]
+ },
+ {
+  "n": 51,
+  "kind": "agreed",
+  "shop": "game",
+  "name": "Hisense 55\" Qled Smart TV (55Q6Q)",
+  "shown": 11999.0,
+  "other": null,
+  "truth": {
+   "price": 11999.0,
+   "qty": 1
+  },
+  "big": [
+   11999.0,
+   1
+  ],
+  "small": [
+   11999.0,
+   1
+  ]
+ },
+ {
+  "n": 52,
+  "kind": "agreed",
+  "shop": "game",
+  "name": "MeGamaster Onyx Series 3-Burner Patio Gas Braai",
+  "shown": 7990.0,
+  "other": null,
+  "truth": {
+   "price": 7990.0,
+   "qty": 1
+  },
+  "big": [
+   7990.0,
+   1
+  ],
+  "small": [
+   7990.0,
+   1
+  ]
+ },
+ {
+  "n": 53,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "N'rich Lacto Milk Drink Assorted 250ml",
+  "shown": 5.0,
+  "other": null,
+  "truth": {
+   "price": 5.0,
+   "qty": 1
+  },
+  "big": [
+   5.0,
+   6
+  ],
+  "small": [
+   5.0,
+   1
+  ]
+ },
+ {
+  "n": 54,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Twix/snickers/bounty/ Mars Chocolate 40g-57g",
+  "shown": 25.0,
+  "other": null,
+  "truth": {
+   "price": 25.0,
+   "qty": 1
+  },
+  "big": [
+   25.0,
+   1
+  ],
+  "small": [
+   25.0,
+   1
+  ]
+ },
+ {
+  "n": 55,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Rexona Shield Deodorant for Ladies/men Assorted 150ml",
+  "shown": 46.0,
+  "other": null,
+  "truth": {
+   "price": 46.0,
+   "qty": 1
+  },
+  "big": [
+   46.0,
+   1
+  ],
+  "small": [
+   46.0,
+   1
+  ]
+ },
+ {
+  "n": 56,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Premuni Basmati Rice 5kg",
+  "shown": 244.99,
+  "other": null,
+  "truth": {
+   "price": 244.99,
+   "qty": 1
+  },
+  "big": [
+   244.99,
+   1
+  ],
+  "small": [
+   244.99,
+   1
+  ]
+ },
+ {
+  "n": 57,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Society Candy Assorted 40x30g Jar",
+  "shown": 5.99,
+  "other": null,
+  "truth": {
+   "price": 5.99,
+   "qty": 1
+  },
+  "big": [
+   5.99,
+   1
+  ],
+  "small": [
+   5.99,
+   1
+  ]
+ },
+ {
+  "n": 58,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Yalelo Frozen Zambian Bream Whole Round",
+  "shown": 79.99,
+  "other": null,
+  "truth": {
+   "price": 79.99,
+   "qty": 1
+  },
+  "big": [
+   79.99,
+   1
+  ],
+  "small": [
+   79.99,
+   1
+  ]
+ },
+ {
+  "n": 59,
+  "kind": "agreed",
+  "shop": "shoprite",
+  "name": "Tiki Bongo Spirit Cooler Assorted 440ml Cans",
+  "shown": 45.99,
+  "other": null,
+  "truth": {
+   "price": 45.99,
+   "qty": 1
+  },
+  "big": [
+   45.99,
+   1
+  ],
+  "small": [
+   45.99,
+   1
+  ]
+ }
+]

@@ -37,6 +37,7 @@ jobs:
     outputs:
       unreachable: ${{ steps.feed.outputs.unreachable }}
       second_pending: ${{ steps.feed.outputs.second_pending }}
+      third_pending: ${{ steps.feed.outputs.third_pending }}
     steps:
       - uses: actions/checkout@v4
 
@@ -91,7 +92,8 @@ jobs:
       # of past prices. last-scrape.json lets a later run cover for a shop
       # whose site refuses it, and corrections.json keeps the corrections
       # for a run that cannot reach GitHub's issue list. second/pending.json
-      # lists the pages the second reader has still to read. Others push to
+      # lists the pages the second reader has still to read, and
+      # third/pending.json the cut-outs the third has. Others push to
       # this branch too (the second reader, the home updater), so the push
       # is made on top of whatever arrived meanwhile.
       - name: Save the price history
@@ -141,15 +143,20 @@ jobs:
           echo "::error::Out of reach for days: $SHOPS. Run the feed builder on a computer the shop answers and push the data branch."
           exit 1
 
-  # Reads the pages that are new a second time, with a small open vision
-  # model (Qwen3.5 4B) run by llama.cpp on this machine's own processors: no
-  # account, no fee, and the pages go nowhere else. A page takes two to
-  # three minutes, so this runs after the feed is out. Its readings are
-  # saved on the "data" branch and a new run of this workflow then builds
-  # the feed with both readings (tool/src/second_reader.dart).
+  # Reads what is new once more, with open vision models run by llama.cpp
+  # on this machine's own processors: no account, no fee, and the pages go
+  # nowhere else. First whole pages, with a small model (Qwen3.5 4B, two to
+  # three minutes a page). Then, in the run after that, cut-outs of the
+  # single items whose price the first two readings leave open, with a
+  # larger one (Qwen3.5 9B, about half a minute an item). So this runs after
+  # the feed is out. The readings are saved on the "data" branch and a new
+  # run of this workflow then builds the feed with them
+  # (tool/src/second_reader.dart, tool/src/third_reader.dart).
   second-reader:
     needs: build
-    if: needs.build.outputs.second_pending != '' && needs.build.outputs.second_pending != '0'
+    if: >-
+      (needs.build.outputs.second_pending != '' && needs.build.outputs.second_pending != '0') ||
+      (needs.build.outputs.third_pending != '' && needs.build.outputs.third_pending != '0')
     runs-on: ubuntu-latest
     timeout-minutes: 350
     concurrency:
@@ -161,10 +168,13 @@ jobs:
       # To start the run that rebuilds the feed.
       actions: write
     env:
-      # The llama.cpp build and model the readings were tried with.
+      # The llama.cpp build and models the readings were tried with.
       LLAMA_BUILD: b12815
       LLAMA_SHA256: 026ecc42e2b8ba93c5d0508a9715f0921aea89a88df6d75eb17831af0ef250e1
-      VISION_MODEL: unsloth/Qwen3.5-4B-GGUF:Q4_K_M
+      PAGE_MODEL: unsloth/Qwen3.5-4B-GGUF:Q4_K_M
+      CUT_OUT_MODEL: unsloth/Qwen3.5-9B-GGUF:Q4_K_M
+      # Minutes of reading in one run, leaving time to save the readings.
+      BUDGET: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -180,31 +190,40 @@ jobs:
           path: site
       - run: tar -xf site/artifact.tar -C site
 
-      - name: Start the vision model
-        run: |
-          curl -sSfL -o llama.tar.gz "https://github.com/ggml-org/llama.cpp/releases/download/$LLAMA_BUILD/llama-$LLAMA_BUILD-bin-ubuntu-x64.tar.gz"
-          echo "$LLAMA_SHA256  llama.tar.gz" | sha256sum -c -
-          mkdir llama && tar -xzf llama.tar.gz -C llama
-          BIN=$(find llama -name llama-server -type f | head -1)
-          export LD_LIBRARY_PATH="$(dirname "$BIN"):${LD_LIBRARY_PATH:-}"
-          # Downloads the model (about 3.4 GB) on first use.
-          nohup "$BIN" -hf "$VISION_MODEL" --host 127.0.0.1 --port 8080 -t "$(nproc)" -c 8192 --reasoning-budget 0 --no-webui > server.log 2>&1 &
-          for i in $(seq 1 180); do
-            if curl -sf http://127.0.0.1:8080/health > /dev/null; then echo "ready"; exit 0; fi
-            if ! pgrep -f llama-server > /dev/null; then break; fi
-            sleep 5
-          done
-          tail -40 server.log
-          exit 1
+      - run: echo "STARTED=$(date +%s)" >> "$GITHUB_ENV"
 
+      # Downloads the model (about 3.4 GB) on first use.
       - name: Read the pages
-        id: read
-        run: python3 tool/second_reader.py --images site --dir data/second --budget-minutes 300
+        id: pages
+        if: needs.build.outputs.second_pending != '' && needs.build.outputs.second_pending != '0'
+        run: |
+          bash tool/start_vision_model.sh "$PAGE_MODEL"
+          python3 tool/second_reader.py --images site --dir data/second --budget-minutes "$BUDGET"
+
+      - uses: actions/setup-python@v5
+        if: needs.build.outputs.third_pending != '' && needs.build.outputs.third_pending != '0'
+        with:
+          python-version: '3.12'
+
+      # In whatever time the pages left. The model is about 5.7 GB.
+      - name: Read the cut-outs
+        id: cutouts
+        if: needs.build.outputs.third_pending != '' && needs.build.outputs.third_pending != '0'
+        run: |
+          left=$(( BUDGET - ($(date +%s) - STARTED) / 60 ))
+          if [ "$left" -lt 20 ]; then
+            echo "No time left for the cut-outs; they wait for the next run."
+            exit 0
+          fi
+          pip install --quiet pillow
+          bash tool/start_vision_model.sh "$CUT_OUT_MODEL"
+          left=$(( BUDGET - ($(date +%s) - STARTED) / 60 ))
+          python tool/third_reader.py --images site --dir data/third --budget-minutes "$left"
 
       - name: Save the readings
         working-directory: data
         run: |
-          git add -A second
+          git add -A second third
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -217,10 +236,12 @@ jobs:
             [ -n "$pushed" ]
           fi
 
-      # Only when something new was read, so a page that keeps failing
-      # cannot keep this going round.
-      - name: Rebuild the feed with both readings
-        if: steps.read.outputs.read != '' && steps.read.outputs.read != '0'
+      # Only when something new was read, so a page or an item that keeps
+      # failing cannot keep this going round.
+      - name: Rebuild the feed with the new readings
+        if: >-
+          (steps.pages.outputs.read != '' && steps.pages.outputs.read != '0') ||
+          (steps.cutouts.outputs.read != '' && steps.cutouts.outputs.read != '0')
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run update-feed.yml --ref "${{ github.ref_name }}"
