@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K99.99 Santa's Choice Fairy Battery-operated LED Lights 2or Pack": {
+   "price": 99.99,
+   "quantity": 20,
+   "name": "Santa's Choice Fairy Battery-operated LED Lights 20 Pack",
+   "read": "2026-12-01",
+   "seconds": 23
+  },
+  "K69.99 Christmas Wrapping Assorted 3-piece": {
+   "price": 69.99,
+   "quantity": 1,
+   "name": "Christmas Wrapping Assorted 3-piece",
+   "read": "2026-12-01",
+   "seconds": 17
+  },
+  "K99.99 Santa's Choice Christmas Tree Decorations 24-piece": {
+   "price": 99.99,
+   "quantity": 1,
+   "name": "Santa's Choice Christmas Tree Decorations 24-piece",
+   "read": "2026-12-01",
+   "seconds": 20
+  },
+  "K24.99 Scripto Scholar Pack Sp E Eset": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Scripto Scholar Pack 5-Piece Per Set",
+   "read": "2026-12-01",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

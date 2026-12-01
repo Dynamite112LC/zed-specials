@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K699.99 or K699.90 Jameson Caskmates Stout Edition Irish Whiskey 750ml": {
+   "price": 699.99,
+   "quantity": 1,
+   "name": "Jameson Caskmates Stout Edition Irish Whiskey 750ml",
+   "read": "2026-12-01",
+   "seconds": 19
+  },
+  "K179.99 or K179.90 Hunter's Gold/dry Cider 6x330ml": {
+   "price": 179.99,
+   "quantity": 1,
+   "name": "Hunter's Gold/dry Cider 6x330ml",
+   "read": "2026-12-01",
+   "seconds": 18
+  },
+  "K50.00 Brutal Fruit (2 for K100)": {
+   "price": 100,
+   "quantity": 2,
+   "name": "Brutal Fruit",
+   "read": "2026-12-01",
+   "seconds": 17
+  },
+  "K69.00 or K249.99 Vat 69 Scotch Whisky 750ml": {
+   "price": 249.99,
+   "quantity": 1,
+   "name": "Vat 69 Scotch Whisky 750ml",
+   "read": "2026-12-01",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K59.99 Trinco Black Tea Tagless Teabags 100-Pack": {
+   "price": 59.99,
+   "quantity": 1,
+   "name": "Trinco Black Tea Tagless Teabags 100-Pack",
+   "read": "2026-12-01",
+   "seconds": 22
+  },
+  "K24.99 Rivonia Jam 500g Assorted": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Rivonia Jam 500 g Assorted",
+   "read": "2026-12-01",
+   "seconds": 22
+  },
+  "K25.99 Bisto Original Gravy Powder 225g": {
+   "price": 25.99,
+   "quantity": 1,
+   "name": "Bisto Original Gravy Powder",
+   "read": "2026-12-01",
+   "seconds": 21
+  },
+  "K104.99 Bigtree Full Cream Milk Powder": {
+   "price": 104.99,
+   "quantity": 1,
+   "name": "Bigtree Full Cream Milk Powder",
+   "read": "2026-12-01",
+   "seconds": 20
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

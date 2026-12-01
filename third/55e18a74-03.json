@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K49.99 or K499.99 Hot Wheels Energy Track Set": {
+   "price": 499.99,
+   "quantity": 1,
+   "name": "Hot Wheels Energy Track Set",
+   "read": "2026-12-01",
+   "seconds": 24
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

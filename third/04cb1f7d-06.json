@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K2199.00 Xssentials Black/whitemicrowave Oven 20": {
+   "price": 2199.99,
+   "quantity": 1,
+   "name": "Xssentials Black/whitemicrowave Oven 20\"",
+   "read": "2026-12-01",
+   "seconds": 24
+  },
+  "K2199.99 or K2199.00 Xssentials Mini Oven 24L": {
+   "price": 2199.99,
+   "quantity": 1,
+   "name": "Xssentials Mini Oven 24L",
+   "read": "2026-12-01",
+   "seconds": 25
+  },
+  "K449.99 Xssentials 3s Ssel Cordless Kettle 1leah": {
+   "price": 449.99,
+   "quantity": 1,
+   "name": "Xssentials 360° Stainless Steel Cordless Kettle",
+   "read": "2026-12-01",
+   "seconds": 20
+  },
+  "K149.99 or K1499.99 Ottimo Airryer Sach 5L": {
+   "price": 149.99,
+   "quantity": 1,
+   "name": "Ottimo Airryer Sach 5L",
+   "read": "2026-12-01",
+   "seconds": 26
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

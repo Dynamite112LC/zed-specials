@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K159.99 Moe/tesllted Butter": {
+   "price": 159.99,
+   "quantity": 1,
+   "name": "Mooiful Salted/Unsalted Butter Each",
+   "read": "2026-12-01",
+   "seconds": 18
+  },
+  "K666.99 or K999.99 Johnnie Walker Double Black Label Whisky Gift Pack": {
+   "price": 999.99,
+   "quantity": 1,
+   "name": "Johnnie Walker Double Black Label Whisky Gift Pack",
+   "read": "2026-12-01",
+   "seconds": 23
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

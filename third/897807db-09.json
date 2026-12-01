@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K12699.00 Triple Al camera Massive storag 8-808 RAM|2560 Superfast char": {
+   "price": 12699,
+   "quantity": 1,
+   "name": "Samsung Galaxy A37 5G",
+   "read": "2026-12-01",
+   "seconds": 20
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

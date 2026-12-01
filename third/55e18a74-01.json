@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K49.99 or K499.99 Nursery Rhyme Singing Doll Assorted 32cm": {
+   "price": 499.99,
+   "quantity": 1,
+   "name": "Nursery Rhyme Singing Doll Assorted 32cm",
+   "read": "2026-12-01",
+   "seconds": 29
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

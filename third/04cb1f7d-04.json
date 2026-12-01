@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K24.99 or K19.99 Freehand Colour Base Stemless Glass Assorted": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Freehand Colour Base Stemless Glass Assorted",
+   "read": "2026-12-01",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K949.99 or K949.00 Johnnie Walker Black Label Blended Scotch Whisky Gift Pack 750ml": {
+   "price": 949.99,
+   "quantity": 1,
+   "name": "Johnnie Walker Black Label Blended Scotch Whisky Gift Pack 750ml",
+   "read": "2026-12-01",
+   "seconds": 28
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

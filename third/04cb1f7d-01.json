@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K399.99 or K399.00 Mx Racer Ride-on": {
+   "price": 399.99,
+   "quantity": 1,
+   "name": "Mx Racer Ride-on",
+   "read": "2026-12-01",
+   "seconds": 29
+  },
+  "K399.99 or K399.00 Bestmade Plush Bear 1m": {
+   "price": 399.99,
+   "quantity": 1,
+   "name": "Bestmade Plush Bear 1m",
+   "read": "2026-12-01",
+   "seconds": 30
+  },
+  "K349.99 or K349.00 Black/white Auto Kettle Essentials Teah 1.7L": {
+   "price": 349.99,
+   "quantity": 1,
+   "name": "Black/white Auto Kettle Essentials Teah 1.7L",
+   "read": "2026-12-01",
+   "seconds": 32
+  },
+  "K139.99 or K139.00 Bistro Flute/ Winegagset 4-piece": {
+   "price": 139.99,
+   "quantity": 1,
+   "name": "Bistro Flute/ Winegagset 4-piece",
+   "read": "2026-12-01",
+   "seconds": 29
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

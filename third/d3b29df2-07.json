@@ -1,0 +1,47 @@
+{
+ "items": {
+  "K99.99 Jack Collins Perfumes Assorted 1oooeach": {
+   "price": 99.99,
+   "quantity": 1,
+   "name": "Jack Collins Perfumes Assorted 100ml each",
+   "read": "2026-12-01",
+   "seconds": 21
+  },
+  "K24.99 Pantyliners 2orpack": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Kotex Pantyliners 20 per pack",
+   "read": "2026-12-01",
+   "seconds": 17
+  },
+  "K99.99 or K99.90 Jolly Tots Gripper Cup with Straw": {
+   "price": 99.99,
+   "quantity": 1,
+   "name": "Jolly Tots Gripper Cup with Straw Each",
+   "read": "2026-12-01",
+   "seconds": 16
+  },
+  "K85.00 Oh So Heavenly Body Lotion Assorted 375ml": {
+   "price": 85,
+   "quantity": 2,
+   "name": "Oh So Heavenly Body Lotion Assorted 375ml",
+   "read": "2026-12-01",
+   "seconds": 18
+  },
+  "K108.99 or K108.00 Comfort Care Gold Disposable Nappies 36/40/42/48": {
+   "price": 108.99,
+   "quantity": 1,
+   "name": "Comfort Care Gold Disposable Nappies 36/40/42/48",
+   "read": "2026-12-01",
+   "seconds": 28
+  },
+  "K40.00 Romeo Liquid Soap Assorted 450ml + Hi-life Bath Soap Assorted": {
+   "price": 40,
+   "quantity": 2,
+   "name": "Romeo Liquid Soap Assorted 450ml + Hi-life Bath Soap Assorted",
+   "read": "2026-12-01",
+   "seconds": 20
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}
