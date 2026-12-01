@@ -593,7 +593,20 @@ Map<OcrLine, (double, bool)> _shopriteValues(
     if (raised != null) {
       // The raised "99" is small and often comes back as "66".
       final ngwee = raised.t == '66' ? 99 : int.parse(raised.t);
-      out[p] = (double.parse(digits) + ngwee / 100, true);
+      // The big box sometimes takes in the first raised digit as well:
+      // "K62" with a raised "99" comes back as "K629" and "99". The box is
+      // then no wider than "K62" is, far too narrow for three full digits.
+      var kwacha = digits;
+      final first = '$ngwee'.padLeft(2, '0')[0];
+      final last = digits[digits.length - 1];
+      if (digits.length >= 3 && (last == first || raised.t[0] == last)) {
+        final ratio = p.w / p.th;
+        final rest = digits.substring(0, digits.length - 1);
+        final without = kOf(p) + bigWidth(rest);
+        final whole = kOf(p) + bigWidth(digits);
+        if (ratio < without + 0.4 * (whole - without)) kwacha = rest;
+      }
+      out[p] = (double.parse(kwacha) + ngwee / 100, true);
     } else if (digits.length >= 4 && looksRaised(p, digits)) {
       out[p] = (
         double.parse(digits.substring(0, digits.length - 2)) +

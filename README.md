@@ -251,6 +251,40 @@ python tool/second_reader.py --server http://127.0.0.1:11434 --model qwen3.5:4b
 dart run tool/update_feed.dart
 ```
 
+### The cut-out reader
+
+What the first two readings leave open — a price they differ on, or an item
+the second reader did not name — is read a third time. A larger open model
+(Qwen3.5 9B, Apache 2.0, run the same way on the scheduled job's machine)
+is shown a cut-out of just that one item and asked for its price
+(`tool/third_reader.py`). Looking at one item instead of a whole page it
+reads well: of 59 prices checked by eye it had 58 right, where the first
+two readers together had 52, and the smaller model had 52 to 53. A cut-out
+takes about half a minute. The job reads them in the run after the page's
+second reading, saves them in `third/` on the `data` branch, and starts a
+run that builds the feed with them.
+
+A cut-out shows the neighbouring items too, and now and then the model
+reads one of theirs, so it settles a price only together with another
+reader (`tool/src/third_reader.dart`):
+
+- It gives the price shown: that price is agreed.
+- It gives the price the other reader gave: that one is shown, as agreed.
+- The kwacha agree and it gives ngwee another reader missed ("K2199" for a
+  printed K2199.99): the price with the ngwee is shown, as agreed. Ngwee it
+  leaves out change nothing.
+- It gives a deal for several ("K224 for 2") at the price the second reader
+  gave: the item becomes that deal. A deal the first reader saw and neither
+  of the others does is dropped.
+- It gives a price nobody else has: a disagreement stays as it was, and an
+  item not in doubt before is marked for you to check.
+- Two readings one digit apart (K149.99 and K1499.99) stay in doubt even
+  when it sides with one: a digit half hidden behind the "K" is lost by two
+  readers the same way.
+
+`tool/eval_readers.dart` scores readers against each other on cached pages,
+for trying another OCR model or setting without checking pages by eye.
+
 ### Corrections
 
 When a reading is wrong, "Fix this reading" in the app takes the right

@@ -172,4 +172,21 @@ void main() {
       }
     });
   });
+
+  group('Shoprite Christmas page: white prices on dark boxes', () {
+    final items = read('shoprite', 'shoprite-christmas');
+
+    test('a raised digit read into the big number is taken out again', () {
+      // "K62" with a raised "99" comes back from OCR as "K629" and "99".
+      expect(priceOf(items, 'flora regular fat spread'), 62.99);
+      expect(priceOf(items, 'bakers cream crackers'), 44.99);
+      expect(priceOf(items, "flanagan's kettle fried chips"), 44.99);
+    });
+
+    test('three real digits stay three', () {
+      expect(priceOf(items, 'corona extra beer'), 199.99);
+      expect(priceOf(items, 'lucky star tuna'), 49.99);
+      expect(priceOf(items, 'castle lite beer'), 119.99);
+    });
+  });
 }
