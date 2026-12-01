@@ -7,10 +7,10 @@
     "retailer": "shoprite",
     "title": "Festive Season",
     "sourceUrl": "https://specials.shoprite.co.zm/deals/zmfestivesavings23nov06dec2026/index.html",
-    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/nov/ZMFOSRDWXT_CP.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/nov/ZMFOSRDWXT.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
     "validFrom": "2026-11-23T00:00:00.000",
     "validTo": "2026-12-06T00:00:00.000",
-    "stores": "All Shoprite supermarkets",
+    "stores": "All Shoprite stores",
     "viewImageUrls": [
      "https://specials.shoprite.co.zm/deals/zmfestivesavings23nov06dec2026/files/assets/common/page-html5-substrates/page0001_3.jpg",
      "https://specials.shoprite.co.zm/deals/zmfestivesavings23nov06dec2026/files/assets/common/page-html5-substrates/page0002_3.jpg",
@@ -48,7 +48,8 @@
      "298|Shoprite Select",
      "304|Shoprite Select",
      "303|Shoprite Select",
-     "305|Shoprite"
+     "305|Shoprite",
+     "301|Shoprite LiquorShop"
     ]
    },
    {

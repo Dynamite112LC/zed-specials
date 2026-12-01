@@ -1,0 +1,986 @@
+[
+ {
+  "key": "d3b29df2-01",
+  "image": "pages/d3b29df2-01.jpg",
+  "items": [
+   {
+    "id": "K299.00 Crearbell Full Cream Milk",
+    "name": "Crearbell Full Cream Milk",
+    "box": [
+     0.1582,
+     0.5593,
+     0.2803,
+     0.2568
+    ]
+   },
+   {
+    "id": "K47.99 Rhodes 100% Fruit Juice Blend Assorted 1each",
+    "name": "Rhodes 100% Fruit Juice Blend Assorted 1each",
+    "box": [
+     0.6916,
+     0.006,
+     0.2698,
+     0.1723
+    ]
+   },
+   {
+    "id": "K24.99 Coca-cola/fanta Sprite Soft Drink Assorted 2each",
+    "name": "Coca-cola/fanta Sprite Soft Drink Assorted 2each",
+    "box": [
+     0.0,
+     0.2518,
+     0.3228,
+     0.1846
+    ]
+   }
+  ]
+ },
+ {
+  "key": "d3b29df2-02",
+  "image": "pages/d3b29df2-02.jpg",
+  "items": [
+   {
+    "id": "K36.00 Tangy Street Style Redoded Dil Mayonnaise",
+    "name": "Tangy Street Style Redoded Dil Mayonnaise",
+    "box": [
+     0.0,
+     0.5313,
+     0.3705,
+     0.2551
+    ]
+   },
+   {
+    "id": "K25.99 or K25.00 Fatti's & Moni's Macaroni/spaghetti 500g",
+    "name": "Fatti's & Moni's Macaroni/spaghetti 500g",
+    "box": [
+     0.0,
+     0.0,
+     0.2954,
+     0.2479
+    ]
+   },
+   {
+    "id": "K57.00 Golden Foods Peanutbuter 1kg",
+    "name": "Golden Foods Peanutbuter 1kg",
+    "box": [
+     0.2425,
+     0.0,
+     0.3241,
+     0.2454
+    ]
+   },
+   {
+    "id": "K78.99 or K78.00 Cremora Coffee & Tea Creamer Tsos",
+    "name": "Cremora Coffee & Tea Creamer Tsos",
+    "box": [
+     0.4576,
+     0.0,
+     0.3241,
+     0.2424
+    ]
+   }
+  ]
+ },
+ {
+  "key": "d3b29df2-03",
+  "image": "pages/d3b29df2-03.jpg",
+  "items": [
+   {
+    "id": "K1.00 Jelly Tots",
+    "name": "Jelly Tots",
+    "box": [
+     0.0713,
+     0.372,
+     0.2901,
+     0.2135
+    ]
+   }
+  ]
+ },
+ {
+  "key": "d3b29df2-05",
+  "image": "pages/d3b29df2-05.jpg",
+  "items": [
+   {
+    "id": "K53.99 or K53.90 Parmalat Cheese Slices Assorted 200g",
+    "name": "Parmalat Cheese Slices Assorted 200g",
+    "box": [
+     0.5916,
+     0.3784,
+     0.1986,
+     0.1617
+    ]
+   },
+   {
+    "id": "K62.99 Creambell Lacto Mabisi Cl Mutu Mlch",
+    "name": "Creambell Lacto Mabisi Cl Mutu Mlch",
+    "box": [
+     0.6602,
+     0.2629,
+     0.1986,
+     0.1613
+    ]
+   }
+  ]
+ },
+ {
+  "key": "d3b29df2-06",
+  "image": "pages/d3b29df2-06.jpg",
+  "items": [
+   {
+    "id": "K699.99 or K699.90 Jameson Caskmates Stout Edition Irish Whiskey 750ml",
+    "name": "Jameson Caskmates Stout Edition Irish Whiskey 750ml",
+    "box": [
+     0.621,
+     0.7814,
+     0.2182,
+     0.1409
+    ]
+   },
+   {
+    "id": "K179.99 or K179.90 Hunter's Gold/dry Cider 6x330ml",
+    "name": "Hunter's Gold/dry Cider 6x330ml",
+    "box": [
+     0.087,
+     0.2714,
+     0.2064,
+     0.1392
+    ]
+   },
+   {
+    "id": "K50.00 Brutal Fruit (2 for K100)",
+    "name": "Brutal Fruit",
+    "box": [
+     0.4517,
+     0.0,
+     0.2659,
+     0.222
+    ]
+   },
+   {
+    "id": "K69.00 or K249.99 Vat 69 Scotch Whisky 750ml",
+    "name": "Vat 69 Scotch Whisky 750ml",
+    "box": [
+     0.1177,
+     0.7249,
+     0.2417,
+     0.1634
+    ]
+   }
+  ]
+ },
+ {
+  "key": "d3b29df2-07",
+  "image": "pages/d3b29df2-07.jpg",
+  "items": [
+   {
+    "id": "K99.99 Jack Collins Perfumes Assorted 1oooeach",
+    "name": "Jack Collins Perfumes Assorted 1oooeach",
+    "box": [
+     0.3654,
+     0.5988,
+     0.2084,
+     0.1502
+    ]
+   },
+   {
+    "id": "K24.99 Pantyliners 2orpack",
+    "name": "Pantyliners 2orpack",
+    "box": [
+     0.5399,
+     0.8378,
+     0.2031,
+     0.1464
+    ]
+   },
+   {
+    "id": "K99.99 or K99.90 Jolly Tots Gripper Cup with Straw",
+    "name": "Jolly Tots Gripper Cup with Straw",
+    "box": [
+     0.4406,
+     0.2102,
+     0.2012,
+     0.1634
+    ]
+   },
+   {
+    "id": "K85.00 Oh So Heavenly Body Lotion Assorted 375ml",
+    "name": "Oh So Heavenly Body Lotion Assorted 375ml",
+    "box": [
+     0.7981,
+     0.6268,
+     0.1861,
+     0.1515
+    ]
+   },
+   {
+    "id": "K108.99 or K108.00 Comfort Care Gold Disposable Nappies 36/40/42/48",
+    "name": "Comfort Care Gold Disposable Nappies 36/40/42/48",
+    "box": [
+     0.5733,
+     0.0039,
+     0.4018,
+     0.2984
+    ]
+   },
+   {
+    "id": "K40.00 Romeo Liquid Soap Assorted 450ml + Hi-life Bath Soap Assorted",
+    "name": "Romeo Liquid Soap Assorted 450ml + Hi-life Bath Soap Assorted",
+    "box": [
+     0.6256,
+     0.4073,
+     0.2404,
+     0.1986
+    ]
+   }
+  ]
+ },
+ {
+  "key": "d3b29df2-08",
+  "image": "pages/d3b29df2-08.jpg",
+  "items": [
+   {
+    "id": "K109.99 Cobra/dettol All Purpose Cleaner Assorted Itsah 1.5L",
+    "name": "Cobra/dettol All Purpose Cleaner Assorted Itsah 1.5L",
+    "box": [
+     0.1373,
+     0.4612,
+     0.2208,
+     0.1507
+    ]
+   },
+   {
+    "id": "K2199.99 Essentials Manual Microwave Oven 20w",
+    "name": "Essentials Manual Microwave Oven 20w",
+    "box": [
+     0.6844,
+     0.7899,
+     0.2933,
+     0.1456
+    ]
+   },
+   {
+    "id": "K399.99 Carbon Steel Cookware Set 7-piece",
+    "name": "Carbon Steel Cookware Set 7-piece",
+    "box": [
+     0.0138,
+     0.7962,
+     0.2705,
+     0.146
+    ]
+   },
+   {
+    "id": "K67.99 Softex 2-ply Toilet Rolls 10",
+    "name": "Softex 2-ply Toilet Rolls 10",
+    "box": [
+     0.2569,
+     0.2913,
+     0.211,
+     0.1757
+    ]
+   },
+   {
+    "id": "K449.99 Essentials Glass Cordless Kettle Tleah 1.7L",
+    "name": "Essentials Glass Cordless Kettle Tleah 1.7L",
+    "box": [
+     0.2831,
+     0.7903,
+     0.2561,
+     0.1502
+    ]
+   },
+   {
+    "id": "K549.99 Platinum Iron Steam 2000w",
+    "name": "Platinum Iron Steam 2000w",
+    "box": [
+     0.4667,
+     0.792,
+     0.2593,
+     0.1413
+    ]
+   },
+   {
+    "id": "K47.99 Mr. Sheen Multi Surface Cleaner Assorted 300ml",
+    "name": "Mr. Sheen Multi Surface Cleaner Assorted 300ml",
+    "box": [
+     0.6399,
+     0.4374,
+     0.2058,
+     0.1485
+    ]
+   },
+   {
+    "id": "K56.99 Assorted Isah",
+    "name": "Assorted Isah",
+    "box": [
+     0.1484,
+     0.0896,
+     0.2084,
+     0.1511
+    ]
+   },
+   {
+    "id": "K54.99 Airoma Deoblock Freshener Assorted 20oeach",
+    "name": "Airoma Deoblock Freshener Assorted 20oeach",
+    "box": [
+     0.4608,
+     0.4327,
+     0.2123,
+     0.1511
+    ]
+   },
+   {
+    "id": "K34.99 Assorted 7TSO",
+    "name": "Assorted 7TSO",
+    "box": [
+     0.4615,
+     0.2939,
+     0.211,
+     0.1524
+    ]
+   },
+   {
+    "id": "K38.99 Harpic Toilet Cleaner Assorted 750ml Eeach",
+    "name": "Harpic Toilet Cleaner Assorted 750ml Eeach",
+    "box": [
+     0.8131,
+     0.2986,
+     0.1869,
+     0.1524
+    ]
+   },
+   {
+    "id": "K69.99 Sta-soft Fabric Softener Assorted 2L",
+    "name": "Sta-soft Fabric Softener Assorted 2L",
+    "box": [
+     0.3249,
+     0.0901,
+     0.2103,
+     0.1507
+    ]
+   },
+   {
+    "id": "K32.99 Air Scents Air Freshener Assorted 200ml",
+    "name": "Air Scents Air Freshener Assorted 200ml",
+    "box": [
+     0.2785,
+     0.4612,
+     0.211,
+     0.1524
+    ]
+   },
+   {
+    "id": "K34.99 Ritebrand Non-scratch All Purpose Cleaner Assorted 750ml Ach",
+    "name": "Ritebrand Non-scratch All Purpose Cleaner Assorted 750ml Ach",
+    "box": [
+     0.6125,
+     0.2952,
+     0.2142,
+     0.1507
+    ]
+   },
+   {
+    "id": "K94.99 Sunlight sin1 Washing Powder Assorted 2kg",
+    "name": "Sunlight sin1 Washing Powder Assorted 2kg",
+    "box": [
+     0.5105,
+     0.0905,
+     0.2306,
+     0.1485
+    ]
+   },
+   {
+    "id": "K42.99 Nugget Black Shoe Polish 100ml",
+    "name": "Nugget Black Shoe Polish 100ml",
+    "box": [
+     0.2739,
+     0.1839,
+     0.2058,
+     0.174
+    ]
+   },
+   {
+    "id": "K49.99 Ultra Compact Kitchen Towel Roll",
+    "name": "Ultra Compact Kitchen Towel Roll",
+    "box": [
+     0.8014,
+     0.4387,
+     0.1986,
+     0.1485
+    ]
+   },
+   {
+    "id": "K39.99 Doom Insecticide Assorted 300ml",
+    "name": "Doom Insecticide Assorted 300ml",
+    "box": [
+     0.1027,
+     0.6107,
+     0.2058,
+     0.1485
+    ]
+   }
+  ]
+ },
+ {
+  "key": "04cb1f7d-01",
+  "image": "pages/04cb1f7d-01.jpg",
+  "items": [
+   {
+    "id": "K399.99 or K399.00 Mx Racer Ride-on",
+    "name": "Mx Racer Ride-on",
+    "box": [
+     0.0,
+     0.2402,
+     0.3698,
+     0.3622
+    ]
+   },
+   {
+    "id": "K399.99 or K399.00 Bestmade Plush Bear 1m",
+    "name": "Bestmade Plush Bear 1m",
+    "box": [
+     0.0,
+     0.4575,
+     0.3757,
+     0.366
+    ]
+   },
+   {
+    "id": "K349.99 or K349.00 Black/white Auto Kettle Essentials Teah 1.7L",
+    "name": "Black/white Auto Kettle Essentials Teah 1.7L",
+    "box": [
+     0.2981,
+     0.4656,
+     0.4121,
+     0.3681
+    ]
+   },
+   {
+    "id": "K139.99 or K139.00 Bistro Flute/ Winegagset 4-piece",
+    "name": "Bistro Flute/ Winegagset 4-piece",
+    "box": [
+     0.6513,
+     0.4732,
+     0.3487,
+     0.3626
+    ]
+   }
+  ]
+ },
+ {
+  "key": "04cb1f7d-04",
+  "image": "pages/04cb1f7d-04.jpg",
+  "items": [
+   {
+    "id": "K24.99 or K19.99 Freehand Colour Base Stemless Glass Assorted",
+    "name": "Freehand Colour Base Stemless Glass Assorted",
+    "box": [
+     0.2546,
+     0.1196,
+     0.2625,
+     0.1525
+    ]
+   }
+  ]
+ },
+ {
+  "key": "04cb1f7d-06",
+  "image": "pages/04cb1f7d-06.jpg",
+  "items": [
+   {
+    "id": "K2199.00 Xssentials Black/whitemicrowave Oven 20",
+    "name": "Xssentials Black/whitemicrowave Oven 20",
+    "box": [
+     0.6942,
+     0.0,
+     0.2994,
+     0.2611
+    ]
+   },
+   {
+    "id": "K2199.99 or K2199.00 Xssentials Mini Oven 24L",
+    "name": "Xssentials Mini Oven 24L",
+    "box": [
+     0.4694,
+     0.6748,
+     0.2994,
+     0.273
+    ]
+   },
+   {
+    "id": "K449.99 Xssentials 3s Ssel Cordless Kettle 1leah",
+    "name": "Xssentials 3s Ssel Cordless Kettle 1leah",
+    "box": [
+     0.2059,
+     0.348,
+     0.2208,
+     0.1504
+    ]
+   },
+   {
+    "id": "K149.99 or K1499.99 Ottimo Airryer Sach 5L",
+    "name": "Ottimo Airryer Sach 5L",
+    "box": [
+     0.0,
+     0.6617,
+     0.3311,
+     0.2942
+    ]
+   }
+  ]
+ },
+ {
+  "key": "04cb1f7d-08",
+  "image": "pages/04cb1f7d-08.jpg",
+  "items": [
+   {
+    "id": "K99.99 Santa's Choice Fairy Battery-operated LED Lights 2or Pack",
+    "name": "Santa's Choice Fairy Battery-operated LED Lights 2or Pack",
+    "box": [
+     0.6895,
+     0.0,
+     0.2994,
+     0.2322
+    ]
+   },
+   {
+    "id": "K69.99 Christmas Wrapping Assorted 3-piece",
+    "name": "Christmas Wrapping Assorted 3-piece",
+    "box": [
+     0.578,
+     0.0802,
+     0.1891,
+     0.1508
+    ]
+   },
+   {
+    "id": "K99.99 Santa's Choice Christmas Tree Decorations 24-piece",
+    "name": "Santa's Choice Christmas Tree Decorations 24-piece",
+    "box": [
+     0.3603,
+     0.0802,
+     0.2537,
+     0.1521
+    ]
+   },
+   {
+    "id": "K24.99 Scripto Scholar Pack Sp E Eset",
+    "name": "Scripto Scholar Pack Sp E Eset",
+    "box": [
+     0.2799,
+     0.6027,
+     0.2425,
+     0.1525
+    ]
+   }
+  ]
+ },
+ {
+  "key": "55e18a74-01",
+  "image": "pages/55e18a74-01.jpg",
+  "items": [
+   {
+    "id": "K49.99 or K499.99 Nursery Rhyme Singing Doll Assorted 32cm",
+    "name": "Nursery Rhyme Singing Doll Assorted 32cm",
+    "box": [
+     0.2735,
+     0.0792,
+     0.3398,
+     0.3318
+    ]
+   }
+  ]
+ },
+ {
+  "key": "55e18a74-03",
+  "image": "pages/55e18a74-03.jpg",
+  "items": [
+   {
+    "id": "K49.99 or K499.99 Hot Wheels Energy Track Set",
+    "name": "Hot Wheels Energy Track Set",
+    "box": [
+     0.1416,
+     0.2078,
+     0.2979,
+     0.2851
+    ]
+   }
+  ]
+ },
+ {
+  "key": "55e18a74-04",
+  "image": "pages/55e18a74-04.jpg",
+  "items": [
+   {
+    "id": "K9.99 or K1199.99 Bushbaby Kettle Braai 45cm",
+    "name": "Bushbaby Kettle Braai 45cm",
+    "box": [
+     0.124,
+     0.4515,
+     0.2681,
+     0.2567
+    ]
+   }
+  ]
+ },
+ {
+  "key": "c91f7873-02",
+  "image": "pages/c91f7873-02.jpg",
+  "items": [
+   {
+    "id": "K79.99 Lancewood Plas Cd Soth Cote E Ach",
+    "name": "Lancewood Plas Cd Soth Cote E Ach",
+    "box": [
+     0.4089,
+     0.2284,
+     0.2383,
+     0.1943
+    ]
+   },
+   {
+    "id": "K15.99 Farm Fresh Promise",
+    "name": "Farm Fresh Promise",
+    "box": [
+     0.26,
+     0.6066,
+     0.2429,
+     0.2232
+    ]
+   },
+   {
+    "id": "K79.99 Mushrooms White Button",
+    "name": "Mushrooms White Button",
+    "box": [
+     0.6611,
+     0.6885,
+     0.2527,
+     0.1977
+    ]
+   },
+   {
+    "id": "K66.99 or K99.99 Class 1 White/red Seedless Grapes",
+    "name": "Class 1 White/red Seedless Grapes",
+    "box": [
+     0.2789,
+     0.8112,
+     0.2207,
+     0.1744
+    ]
+   },
+   {
+    "id": "K39.99 2 per Bag",
+    "name": "2 per Bag",
+    "box": [
+     0.4135,
+     0.7971,
+     0.2403,
+     0.1748
+    ]
+   }
+  ]
+ },
+ {
+  "key": "c91f7873-03",
+  "image": "pages/c91f7873-03.jpg",
+  "items": [
+   {
+    "id": "K159.99 Moe/tesllted Butter",
+    "name": "Moe/tesllted Butter",
+    "box": [
+     0.0,
+     0.2029,
+     0.2129,
+     0.1994
+    ]
+   },
+   {
+    "id": "K666.99 or K999.99 Johnnie Walker Double Black Label Whisky Gift Pack",
+    "name": "Johnnie Walker Double Black Label Whisky Gift Pack",
+    "box": [
+     0.6049,
+     0.7713,
+     0.2429,
+     0.1909
+    ]
+   }
+  ]
+ },
+ {
+  "key": "69e74347-01",
+  "image": "pages/69e74347-01.jpg",
+  "items": [
+   {
+    "id": "K949.99 or K949.00 Johnnie Walker Black Label Blended Scotch Whisky Gift Pack 750ml",
+    "name": "Johnnie Walker Black Label Blended Scotch Whisky Gift Pack 750ml",
+    "box": [
+     0.6427,
+     0.1283,
+     0.3363,
+     0.3214
+    ]
+   }
+  ]
+ },
+ {
+  "key": "69e74347-02",
+  "image": "pages/69e74347-02.jpg",
+  "items": [
+   {
+    "id": "K86.99 Autumn Harvest Crackling Rosé/white Wine 750ml",
+    "name": "Autumn Harvest Crackling Rosé/white Wine 750ml",
+    "box": [
+     0.794,
+     0.0,
+     0.206,
+     0.1796
+    ]
+   },
+   {
+    "id": "K124.99 or K124.00 Papillon Non-alcoholic 100% Red/white Grape Wine 750ml",
+    "name": "Papillon Non-alcoholic 100% Red/white Grape Wine 750ml",
+    "box": [
+     0.4817,
+     0.2701,
+     0.221,
+     0.2063
+    ]
+   },
+   {
+    "id": "K849.99 or K849.00 Blended Malt Scotch Monkey Shoulder Whisky 750ml",
+    "name": "Blended Malt Scotch Monkey Shoulder Whisky 750ml",
+    "box": [
+     0.0,
+     0.0,
+     0.3477,
+     0.2628
+    ]
+   },
+   {
+    "id": "K125.00 Four Cousins Wine Assorted 750ml (2 for K250)",
+    "name": "Four Cousins Wine Assorted 750ml",
+    "box": [
+     0.4775,
+     0.0098,
+     0.3056,
+     0.2598
+    ]
+   },
+   {
+    "id": "K135.00 Robertson Old Chapel Winery Wine Assorted (2 for K270)",
+    "name": "Robertson Old Chapel Winery Wine Assorted",
+    "box": [
+     0.6361,
+     0.0,
+     0.3237,
+     0.2671
+    ]
+   },
+   {
+    "id": "K13.99 or K139.99 Drostdy HOF Wine Assorted 750ml",
+    "name": "Drostdy HOF Wine Assorted 750ml",
+    "box": [
+     0.594,
+     0.2204,
+     0.287,
+     0.2564
+    ]
+   },
+   {
+    "id": "K30.00 or K16.00 1. Glass Tumbler 325ml (2 for K60)",
+    "name": "1. Glass Tumbler 325ml",
+    "box": [
+     0.7165,
+     0.3703,
+     0.2835,
+     0.3206
+    ]
+   }
+  ]
+ },
+ {
+  "key": "897807db-01",
+  "image": "pages/897807db-01.jpg",
+  "items": [
+   {
+    "id": "K189.99 Surf Hand Washing Powder 5kg",
+    "name": "Surf Hand Washing Powder 5kg",
+    "box": [
+     0.84,
+     0.2283,
+     0.16,
+     0.2046
+    ]
+   },
+   {
+    "id": "K109.99 Boom Washing Powder 2.7kg",
+    "name": "Boom Washing Powder 2.7kg",
+    "box": [
+     0.6461,
+     0.2275,
+     0.2039,
+     0.2042
+    ]
+   },
+   {
+    "id": "K62.99 Whitespoon Household White Sugar 2kg",
+    "name": "Whitespoon Household White Sugar 2kg",
+    "box": [
+     0.2606,
+     0.2325,
+     0.2039,
+     0.1993
+    ]
+   },
+   {
+    "id": "K26.99 Fruitop Fruit Juice Blend 1.5L Assorted",
+    "name": "Fruitop Fruit Juice Blend 1.5L Assorted",
+    "box": [
+     0.0506,
+     0.2237,
+     0.2039,
+     0.2084
+    ]
+   },
+   {
+    "id": "K209.99 Soyola Pure Refine Oil 5L",
+    "name": "Soyola Pure Refine Oil 5L",
+    "box": [
+     0.455,
+     0.2246,
+     0.2144,
+     0.2084
+    ]
+   }
+  ]
+ },
+ {
+  "key": "897807db-02",
+  "image": "pages/897807db-02.jpg",
+  "items": [
+   {
+    "id": "K59.99 Trinco Black Tea Tagless Teabags 100-Pack",
+    "name": "Trinco Black Tea Tagless Teabags 100-Pack",
+    "box": [
+     0.7089,
+     0.2835,
+     0.285,
+     0.1876
+    ]
+   },
+   {
+    "id": "K24.99 Rivonia Jam 500g Assorted",
+    "name": "Rivonia Jam 500g Assorted",
+    "box": [
+     0.4761,
+     0.2756,
+     0.2739,
+     0.1939
+    ]
+   },
+   {
+    "id": "K25.99 Bisto Original Gravy Powder 225g",
+    "name": "Bisto Original Gravy Powder 225g",
+    "box": [
+     0.3433,
+     0.235,
+     0.2372,
+     0.2341
+    ]
+   },
+   {
+    "id": "K104.99 Bigtree Full Cream Milk Powder",
+    "name": "Bigtree Full Cream Milk Powder",
+    "box": [
+     0.8072,
+     0.0046,
+     0.1928,
+     0.2333
+    ]
+   }
+  ]
+ },
+ {
+  "key": "897807db-04",
+  "image": "pages/897807db-04.jpg",
+  "items": [
+   {
+    "id": "K19.99 or K19.00 Dettol Hygiene Soap 175g Assorted",
+    "name": "Dettol Hygiene Soap 175g Assorted",
+    "box": [
+     0.0,
+     0.3979,
+     0.2422,
+     0.1853
+    ]
+   }
+  ]
+ },
+ {
+  "key": "897807db-05",
+  "image": "pages/897807db-05.jpg",
+  "items": [
+   {
+    "id": "K5900.00 Jabulani 4-Piece Patio Set Graphite",
+    "name": "Jabulani 4-Piece Patio Set Graphite",
+    "box": [
+     0.3894,
+     0.5441,
+     0.2144,
+     0.2334
+    ]
+   },
+   {
+    "id": "K449.00 Aiuns Small Table Plus 2 Armless Chair Junior",
+    "name": "Aiuns Small Table Plus 2 Armless Chair Junior",
+    "box": [
+     0.1383,
+     0.658,
+     0.2272,
+     0.2434
+    ]
+   }
+  ]
+ },
+ {
+  "key": "897807db-07",
+  "image": "pages/897807db-07.jpg",
+  "items": [
+   {
+    "id": "K499.00 Wahl 11-Piece Easy Cut Hair Clipper Kit (9633-616)",
+    "name": "Wahl 11-Piece Easy Cut Hair Clipper Kit (9633-616)",
+    "box": [
+     0.3483,
+     0.0,
+     0.2144,
+     0.1362
+    ]
+   },
+   {
+    "id": "K349.00 Wahl HomePro Basic Hair Cutting Kit",
+    "name": "Wahl HomePro Basic Hair Cutting Kit",
+    "box": [
+     0.5889,
+     0.0,
+     0.2039,
+     0.1353
+    ]
+   }
+  ]
+ },
+ {
+  "key": "897807db-09",
+  "image": "pages/897807db-09.jpg",
+  "items": [
+   {
+    "id": "K12699.00 Triple Al camera Massive storag 8-808 RAM|2560 Superfast char",
+    "name": "Triple Al camera Massive storag 8-808 RAM|2560 Superfast char",
+    "box": [
+     0.7894,
+     0.0,
+     0.2106,
+     0.1829
+    ]
+   }
+  ]
+ }
+]
