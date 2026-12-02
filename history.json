@@ -917,6 +917,8 @@
   {"retailer":"shoprite","name":"Nursery Rhyme Singing Doll Assorted 32cm","prices":{"55e18a74":499.99}},
   {"retailer":"shoprite","name":"Hot Wheels Energy Track Set","prices":{"55e18a74":499.99}},
   {"retailer":"shoprite","name":"Bushbaby Kettle Braai 45cm","prices":{"55e18a74":1199.99}},
-  {"retailer":"shoprite","name":"1. Glass Tumbler 325ml","prices":{"69e74347":16.99}}
+  {"retailer":"shoprite","name":"1. Glass Tumbler 325ml","prices":{"69e74347":16.99}},
+  {"retailer":"picknpay","name":"Hungarian & Chips + Fruta Juice Assorted 430ml","prices":{"63b1ddcc":45.0}},
+  {"retailer":"picknpay","name":"Chicken or Pepper Steak Pie + Sprite 500ml","prices":{"63b1ddcc":45.0}}
  ]
 }
