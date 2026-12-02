@@ -393,6 +393,7 @@ class PriceRow extends StatelessWidget {
         item.cardDeal == null ? 'card price' : 'card price, ${item.cardDeal}'
       else if (item.cardPrice != null)
         cardNote(item, short: true),
+      if (item.multiBuy != null) dealNote(item, short: true),
     ].join(', ');
 
     return InkWell(

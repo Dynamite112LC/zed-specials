@@ -202,6 +202,8 @@ class DealItem {
     this.shelfPrice,
     this.per100g = false,
     this.cardQty,
+    this.dealPrice,
+    this.dealQty,
   });
 
   final String id;
@@ -277,6 +279,26 @@ class DealItem {
   /// when the card price is for one.
   final int? cardQty;
 
+  /// What each costs when several are bought together, where the leaflet
+  /// prints such a deal beside the price of one: 6.00 for "Buy any 2 for
+  /// 12.00". For everyone, card or no card.
+  final double? dealPrice;
+
+  /// How many have to be bought together to get [dealPrice] on each.
+  final int? dealQty;
+
+  /// "2 for K12": the deal for several in words, when there is one that
+  /// beats the price shown.
+  String? get multiBuy {
+    final many = dealQty, each = dealPrice;
+    if (many == null || each == null || each >= price) return null;
+    final total = double.parse((each * many).toStringAsFixed(2));
+    final amount = total == total.roundToDouble()
+        ? total.toStringAsFixed(0)
+        : total.toStringAsFixed(2);
+    return '$many for K$amount';
+  }
+
   /// "10 for K50": the card deal in words, when there is one.
   String? get cardDeal {
     final many = cardQty;
@@ -330,6 +352,8 @@ class DealItem {
     cardPrice: cardPrice,
     shelfPrice: shelf,
     cardQty: cardQty,
+    dealPrice: dealPrice,
+    dealQty: dealQty,
   );
 
   /// Worth checking against the leaflet: the readers differ and nobody has
@@ -446,6 +470,8 @@ class DealItem {
         : null,
     shelfPrice: shelfPrice,
     cardQty: cardQty,
+    dealPrice: dealPrice,
+    dealQty: dealQty,
   );
 
   Map<String, dynamic> toJson() => {
@@ -472,6 +498,8 @@ class DealItem {
     if (firstName != null) 'firstName': firstName,
     if (cardPrice != null) 'cardPrice': cardPrice,
     if (cardQty != null) 'cardQty': cardQty,
+    if (dealPrice != null) 'dealPrice': dealPrice,
+    if (dealQty != null) 'dealQty': dealQty,
   };
 
   factory DealItem.fromJson(Map<String, dynamic> j) => DealItem(
@@ -501,6 +529,8 @@ class DealItem {
     firstName: j['firstName'] as String?,
     cardPrice: (j['cardPrice'] as num?)?.toDouble(),
     cardQty: j['cardQty'] as int?,
+    dealPrice: (j['dealPrice'] as num?)?.toDouble(),
+    dealQty: j['dealQty'] as int?,
   );
 }
 

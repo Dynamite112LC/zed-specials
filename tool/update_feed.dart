@@ -442,6 +442,8 @@ Future<void> main(List<String> args) async {
             firstName: e.firstName,
             cardPrice: e.cardPrice,
             cardQty: e.cardQty,
+            dealPrice: e.dealPrice,
+            dealQty: e.dealQty,
             box: () {
               final r = e.regionOn(reading.width, reading.height);
               double part(num v, int of) =>

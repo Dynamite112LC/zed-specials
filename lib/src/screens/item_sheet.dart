@@ -157,6 +157,15 @@ class _ItemSheet extends StatelessWidget {
                             color: p.ink,
                           ),
                         ),
+                      if (item.multiBuy != null)
+                        Text(
+                          dealNote(item),
+                          style: TextStyle(
+                            fontSize: 14.5,
+                            fontWeight: FontWeight.w600,
+                            color: p.ink,
+                          ),
+                        ),
                       if (unit != null && !item.perKg)
                         Text(
                           'Works out to ${formatPrice(double.parse(unit.toStringAsFixed(2)))} ${item.unitPriceLabel}',

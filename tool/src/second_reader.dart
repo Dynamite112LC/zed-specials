@@ -302,6 +302,14 @@ final _multiBuyNote = RegExp(r'\((\d+) for K(\d+(?:\.\d+)?)\)');
       }
     }
   }
+  // Nor is the price for several in a starburst over it ("BUY ANY 2 FOR").
+  final each = mine.dealPrice;
+  if (each != null) {
+    final deal = each * (mine.dealQty ?? 1);
+    if ((deal - theirs).abs() < 0.01 || (deal * 100 - theirs).abs() < 1) {
+      return unsure;
+    }
+  }
 
   // "2 for K70" is shown as K35 each; the second reader gives the K70.
   final deal = _multiBuyNote.firstMatch(mine.name);

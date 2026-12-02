@@ -203,6 +203,20 @@ With "I have a Smart Shopper card" turned on in the settings, the card
 price is the one shown, sorted and compared, and the price without the
 card is noted instead. The price history keeps to the price for everyone.
 
+### Pick n Pay's starbursts
+
+Pick n Pay also prints deals in a yellow starburst over a product's
+picture. "BUY ANY 2 FOR 12.00" over biscuits that are 6.49 each is kept on
+that item as a deal for several (`dealPrice`, the price of one in the deal,
+and `dealQty`, how many must be bought), and the app notes "2 for K12"
+beside the price of one. It goes to the price right under the starburst,
+and only when it makes each a little cheaper than that price. Unlike a
+Smart Shopper price it is for everyone, so it is shown card or no card.
+
+A starburst that names two products ("Buy Chicken or Pepper Steak Pie +
+Sprite 500ml", 45.00) has no price label under it: it becomes an item of
+its own, named from the starburst.
+
 ### The second reader
 
 Pages read by OCR are read a second time by a vision model that looks at

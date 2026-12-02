@@ -178,6 +178,10 @@ ExtractedItem? _settle(ExtractedItem i, ThirdReading t) {
     if (_same(said, card) || _same(said, card * (i.cardQty ?? 1))) return null;
   }
 
+  // So is the price for several in a starburst over it.
+  final each = i.dealPrice;
+  if (each != null && _same(said, each * (i.dealQty ?? 1))) return null;
+
   // "2 for K70", shown as K35 each.
   final deal = _multiBuyNote.firstMatch(i.name);
   if (deal != null) {

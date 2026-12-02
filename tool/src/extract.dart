@@ -128,7 +128,18 @@ class ExtractedItem {
     this.cardPrice,
     this.cardQty,
     this.per100g = false,
+    this.dealPrice,
+    this.dealQty,
   });
+
+  /// What each costs when several are bought together, where the leaflet
+  /// prints such a deal beside the price of one: 6.00 for "BUY ANY 2 FOR
+  /// 12.00" on biscuits that are 6.49 each. Open to everyone, unlike
+  /// [cardPrice].
+  final double? dealPrice;
+
+  /// How many have to be bought together to get [dealPrice] on each.
+  final int? dealQty;
 
   /// How many have to be bought together to get [cardPrice] on each, when
   /// the card price is a deal: 10 for "50.00 FOR 10" (K5 each).
@@ -185,6 +196,8 @@ class ExtractedItem {
     cardPrice: cardPrice,
     cardQty: cardQty,
     per100g: per100g,
+    dealPrice: dealPrice,
+    dealQty: dealQty,
   );
 
   final String name;
@@ -1077,6 +1090,120 @@ class _PnpPrice {
   double get cx => (left + right) / 2;
 }
 
+/// A starburst printed over a product's picture: a few words starting with
+/// "Buy", and a price under them.
+class _PnpBurst {
+  _PnpBurst(this.text, this.price, this.ngwee, this.words, this.many);
+
+  /// The words, without "Buy" and "for".
+  final String text;
+  final OcrLine price, ngwee;
+  final List<OcrLine> words;
+
+  /// How many the price is for: 2 for "BUY ANY 2 FOR". Null when the price
+  /// is for different products together ("Buy pie + Sprite").
+  final int? many;
+
+  double get value => double.parse(price.t) + int.parse(ngwee.t) / 100;
+  double get right => ngwee.right;
+  double get cx => (price.x + ngwee.right) / 2;
+  List<OcrLine> get parts => [...words, price, ngwee];
+}
+
+final _buyMany = RegExp(
+  r'^buy\s?(?:any\s?)?(\d{1,2})\s?for$',
+  caseSensitive: false,
+);
+
+/// Pick n Pay's starbursts: "BUY ANY 2 FOR" over a price for the two, or
+/// "Buy Hungarian & chips + Fruta juice for" over the price of both.
+///
+/// A PDF gives the words of one row apart ("BUY ANY", "2", "FOR"), OCR as
+/// one line; the rows of a longer one come one under the other.
+List<_PnpBurst> _pnpBursts(
+  List<OcrLine> lines,
+  List<OcrLine> digitLines,
+  double body,
+  OcrLine? Function(OcrLine) ngweeOf,
+) {
+  final ngwee = <OcrLine, OcrLine>{};
+  for (final d in digitLines) {
+    final n = ngweeOf(d);
+    if (n != null) ngwee[d] = n;
+  }
+  final raised = ngwee.values.toSet();
+  final starts = RegExp(r'^buy\b', caseSensitive: false);
+
+  final out = <_PnpBurst>[];
+  for (final first in lines) {
+    if (!starts.hasMatch(first.t) || first.th > 1.6 * body) continue;
+    final th = math.max(first.th, body);
+
+    // The words: what follows on in the same row, and the rows under it.
+    final words = [first];
+    for (var grew = true; grew && words.length < 8;) {
+      grew = false;
+      final left = words.map((w) => w.x).reduce(math.min);
+      final right = words.map((w) => w.right).reduce(math.max);
+      final bottom = words.map((w) => w.bottom).reduce(math.max);
+      for (final l in lines) {
+        if (words.contains(l) || ngwee.containsKey(l) || raised.contains(l)) {
+          continue;
+        }
+        if (l.th > 1.6 * th || l.th < 0.6 * th) continue;
+        final sameRow = words.any(
+          (w) =>
+              (w.cy - l.cy).abs() < 0.6 * th &&
+              l.x > w.x &&
+              l.x - w.right < 0.8 * th,
+        );
+        final under =
+            l.y > first.y &&
+            l.y - bottom < 0.5 * th &&
+            l.bottom > bottom &&
+            l.cx > left - th &&
+            l.cx < right + th;
+        if (sameRow || under) {
+          words.add(l);
+          grew = true;
+          break;
+        }
+      }
+    }
+
+    // The price right under the words.
+    final left = words.map((w) => w.x).reduce(math.min);
+    final right = words.map((w) => w.right).reduce(math.max);
+    final bottom = words.map((w) => w.bottom).reduce(math.max);
+    OcrLine? price;
+    for (final d in ngwee.keys) {
+      if (d.th < 1.5 * th) continue;
+      if (d.cy < bottom - 0.3 * th || d.y - bottom > 0.8 * d.th) continue;
+      if (ngwee[d]!.right < left || d.x > right) continue;
+      if (price == null || d.y < price.y) price = d;
+    }
+    if (price == null) continue;
+
+    final said = _joinLines(words).replaceAll(RegExp(r'\s+'), ' ').trim();
+    final many = _buyMany.firstMatch(said);
+    if (many != null) {
+      final n = int.parse(many.group(1)!);
+      if (n < 2) continue;
+      out.add(_PnpBurst('', price, ngwee[price]!, words, n));
+      continue;
+    }
+    // Different products together are joined with "+" or "&".
+    final what = said
+        .replaceFirst(starts, '')
+        .replaceFirst(RegExp(r'\bfor$', caseSensitive: false), '')
+        .trim();
+    if (!RegExp(r'[+&]').hasMatch(what)) continue;
+    if (RegExp(r'[A-Za-z]{3,}').allMatches(what).length < 2) continue;
+    out.add(_PnpBurst(what, price, ngwee[price]!, words, null));
+  }
+  return out;
+}
+
 /// Width a string of big digits should take, in multiples of its height.
 double _digitsWidth(String digits) {
   var w = 0.0;
@@ -1109,9 +1236,8 @@ List<ExtractedItem> _readPicknPay(OcrPage page, List<OcrLine> lines) {
       .where((l) => l.th >= 2.4 * body && !isSaveNumber(l))
       .toList();
 
-  final prices = <_PnpPrice>[];
-  for (final b in big) {
-    // Raised ngwee: two small digits at the top right of the big ones.
+  // Raised ngwee: two small digits at the top right of the big ones.
+  OcrLine? ngweeOf(OcrLine b) {
     OcrLine? ngwee;
     for (final l in digitLines) {
       if (identical(l, b) || l.t.length != 2) continue;
@@ -1120,6 +1246,16 @@ List<ExtractedItem> _readPicknPay(OcrPage page, List<OcrLine> lines) {
       if (l.y < b.y - 0.3 * b.th || l.cy > b.cy + 0.1 * b.th) continue;
       ngwee = l;
     }
+    return ngwee;
+  }
+
+  final bursts = _pnpBursts(lines, digitLines, body, ngweeOf);
+  final inBurst = {for (final b in bursts) ...b.parts};
+
+  final prices = <_PnpPrice>[];
+  for (final b in big) {
+    if (inBurst.contains(b)) continue;
+    final ngwee = ngweeOf(b);
     var digits = b.t;
     if (ngwee != null) {
       // The big box sometimes swallows one raised digit ("129" read as
@@ -1161,7 +1297,7 @@ List<ExtractedItem> _readPicknPay(OcrPage page, List<OcrLine> lines) {
 
   final priceLines = {for (final p in prices) p.main};
   final desc = lines.where((l) {
-    if (priceLines.contains(l)) return false;
+    if (priceLines.contains(l) || inBurst.contains(l)) return false;
     if (l.th < 0.7 * body || l.th > 1.45 * body) return false;
     if (_letters(l.t) < 2 && parseSize(l.t) == null) return false;
     // Descriptions are in normal case; capitals are section headings and
@@ -1273,12 +1409,72 @@ List<ExtractedItem> _readPicknPay(OcrPage page, List<OcrLine> lines) {
     return best;
   }
 
+  // "BUY ANY 2 FOR 12.00" in a starburst belongs to the price right under
+  // it, and is a little less on each than that price.
+  final dealOf = <_PnpPrice, _PnpBurst>{};
+  for (final burst in bursts.where((b) => b.many != null)) {
+    _PnpPrice? nearest;
+    var least = double.infinity;
+    for (final p in prices) {
+      if (byPrice[p]!.isEmpty) continue;
+      final th = p.main.th;
+      final dy = p.main.y - burst.price.bottom;
+      final dx = (p.cx - burst.cx).abs();
+      if (dy < -0.2 * th || dy > 3 * th || dx > 1.5 * th) continue;
+      final each = burst.value / burst.many!;
+      if (each >= p.value || each < 0.5 * p.value) continue;
+      if (dy + dx < least) {
+        least = dy + dx;
+        nearest = p;
+      }
+    }
+    if (nearest == null) continue;
+    final earlier = dealOf[nearest];
+    if (earlier == null || earlier.price.y < burst.price.y) {
+      dealOf[nearest] = burst;
+    }
+  }
+
   final items = <ExtractedItem>[];
+
+  // "Buy Hungarian & chips + Fruta juice for 45.00": two products for one
+  // price, with no price label of their own.
+  for (final burst in bursts.where((b) => b.many == null)) {
+    final name = cleanName(burst.text);
+    final words = burst.parts.where((l) => _letters(l.t) >= 2).toList();
+    final left = words.map((l) => l.x).reduce(math.min);
+    final top = words.map((l) => l.y).reduce(math.min);
+    final right = math.max(
+      words.map((l) => l.right).reduce(math.max),
+      burst.right,
+    );
+    // The picture fills the cell to the right of the starburst and under
+    // it.
+    final side = 2.0 * (right - left);
+    items.add(
+      ExtractedItem(
+        name: name,
+        price: burst.value,
+        bundle: true,
+        parts: burst.parts,
+        confidence: _confidence(burst.price, words),
+        crop: _cropAround(
+          page,
+          left - 0.08 * side,
+          top - 0.05 * side,
+          side,
+          side,
+        ),
+      ),
+    );
+  }
+
   for (final p in prices) {
     final own = byPrice[p]!;
     if (own.isEmpty) continue;
     final raw = _joinLines(own);
     final b = p.main;
+    final deal = dealOf[p];
 
     var price = p.value;
     var name = cleanName(raw);
@@ -1338,7 +1534,11 @@ List<ExtractedItem> _readPicknPay(OcrPage page, List<OcrLine> lines) {
             ? null
             : double.parse(card.each.toStringAsFixed(4)),
         cardQty: card?.many,
-        parts: [b, ...own, ?card?.box.main],
+        dealPrice: deal == null
+            ? null
+            : double.parse((deal.value / deal.many!).toStringAsFixed(4)),
+        dealQty: deal?.many,
+        parts: [b, ...own, ?card?.box.main, ...?deal?.parts],
         confidence: p.certain ? _confidence(b, own) : 0.8 * _confidence(b, own),
         // The product photo sits above and to the left of the price panel.
         crop: _cropAround(

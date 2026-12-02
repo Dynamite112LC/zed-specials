@@ -26,6 +26,15 @@ String cardNote(DealItem i, {bool short = false}) {
       : '$deal with a Smart Shopper card ($each each)';
 }
 
+/// A deal for several printed beside the price of one: "2 for K12", or in
+/// full "Buy 2 for K12 (K6 each)".
+String dealNote(DealItem i, {bool short = false}) {
+  final deal = i.multiBuy!;
+  if (short) return deal;
+  final each = formatPrice(double.parse(i.dealPrice!.toStringAsFixed(2)));
+  return 'Buy $deal ($each each)';
+}
+
 /// How a price's unit is read out: " per kilogram", " per 100 grams".
 String _spoken(String? unit) => switch (unit) {
   'kg' => ' per kilogram',
@@ -298,6 +307,7 @@ class DealTile extends StatelessWidget {
           '${item.name}, ${formatPrice(item.price)}'
           '${_spoken(item.priceUnit)} at ${item.retailer.name}'
           '${item.cardPrice == null ? '' : ', ${cardNote(item)}'}'
+          '${item.multiBuy == null ? '' : ', ${dealNote(item)}'}'
           '${drop == null ? '' : ', down ${formatPrice(drop)} since the last leaflet'}',
       excludeSemantics: true,
       child: Material(
@@ -330,8 +340,19 @@ class DealTile extends StatelessWidget {
                         right: 8,
                         child: _SaveBadge(item.save!),
                       ),
-                    if (item.cardPrice != null)
-                      Positioned(top: 8, left: 8, child: _CardBadge(item)),
+                    if (item.cardPrice != null || item.multiBuy != null)
+                      Positioned(
+                        top: 8,
+                        left: 8,
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          spacing: 4,
+                          children: [
+                            if (item.cardPrice != null) _CardBadge(item),
+                            if (item.multiBuy != null) _DealBadge(item),
+                          ],
+                        ),
+                      ),
                     if (drop != null)
                       Positioned(bottom: 8, right: 8, child: DropBadge(drop)),
                   ],
@@ -431,6 +452,34 @@ class _CardBadge extends StatelessWidget {
           fontSize: 11.5,
           fontWeight: FontWeight.w700,
           color: Color(0xFF14233F),
+          height: 1.1,
+        ),
+      ),
+    );
+  }
+}
+
+/// "2 for K12": a deal for several, in the red on yellow of the leaflet's
+/// own starburst.
+class _DealBadge extends StatelessWidget {
+  const _DealBadge(this.item);
+
+  final DealItem item;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+      decoration: BoxDecoration(
+        color: const Color(0xFFFFE23A),
+        borderRadius: BorderRadius.circular(8),
+      ),
+      child: Text(
+        dealNote(item, short: true),
+        style: const TextStyle(
+          fontSize: 11.5,
+          fontWeight: FontWeight.w700,
+          color: Color(0xFFA80F1F),
           height: 1.1,
         ),
       ),

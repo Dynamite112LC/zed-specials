@@ -164,6 +164,18 @@ class _ItemZoom extends StatelessWidget {
                           ),
                         ),
                       ),
+                    if (shown.multiBuy != null)
+                      Padding(
+                        padding: const EdgeInsets.only(top: 8),
+                        child: Text(
+                          '${dealNote(shown)}.',
+                          style: const TextStyle(
+                            fontSize: 13,
+                            color: Color(0xFFC9D6CE),
+                            height: 1.35,
+                          ),
+                        ),
+                      ),
                     if (shown.inDoubt || (shown.agreed && !shown.corrected))
                       Padding(
                         padding: const EdgeInsets.only(top: 10),
