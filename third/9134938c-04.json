@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K18.99 or K18.00 Great Value Foam Cups 10-Pack": {
+   "price": 18.99,
+   "quantity": 1,
+   "name": "Great Value Foam Cups 10-Pack",
+   "read": "2026-12-03",
+   "seconds": 12
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

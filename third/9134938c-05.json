@@ -1,0 +1,103 @@
+{
+ "items": {
+  "K14.99 Tonic Water": {
+   "price": 14.99,
+   "quantity": 1,
+   "name": "Tonic Water",
+   "read": "2026-12-03",
+   "seconds": 10
+  },
+  "K384.99 J&B Rare Blended Whisky 1x750ml": {
+   "price": 384.99,
+   "quantity": 1,
+   "name": "J&B Rare Blended Whisky 1x750ml",
+   "read": "2026-12-03",
+   "seconds": 12
+  },
+  "K199.99 Corona Extra Beer NRBs 6x355ml": {
+   "price": 199.99,
+   "quantity": 1,
+   "name": "Corona Extra Beer NRBs 6x355ml",
+   "read": "2026-12-03",
+   "seconds": 12
+  },
+  "K224.99 VAT 69 Blended Scotch Whisky 1x 750ml": {
+   "price": 224.99,
+   "quantity": 1,
+   "name": "VAT 69 Blended Scotch Whisky 1x 750ml",
+   "read": "2026-12-03",
+   "seconds": 12
+  },
+  "K164.99 Castle Lager Beer Cans 6 x500ml": {
+   "price": 164.99,
+   "quantity": 1,
+   "name": "Castle Lager Beer Cans 6 x 500 ml",
+   "read": "2026-12-03",
+   "seconds": 14
+  },
+  "K169.99 Brutalfruit Apple Ruby Spritzer Can 6 x 500ml": {
+   "price": 169.99,
+   "quantity": 1,
+   "name": "Brutal Fruit Apple Ruby Spritzer Can 6 x 500ml",
+   "read": "2026-12-03",
+   "seconds": 15
+  },
+  "K244.99 Three Ships Select Whisky 750ml": {
+   "price": 244.99,
+   "quantity": 1,
+   "name": "Three Ships Select Whisky 750ml",
+   "read": "2026-12-03",
+   "seconds": 12
+  },
+  "K94.99 Autumn Harvest Crackling Wine OR Rosé 1x750ml": {
+   "price": 94.99,
+   "quantity": 1,
+   "name": "Autumn Harvest Crackling Wine OR Rosé 1x750ml",
+   "read": "2026-12-03",
+   "seconds": 13
+  },
+  "K139.99 Royal Circle Premium Whisky 1x750ml": {
+   "price": 139.99,
+   "quantity": 1,
+   "name": "Royal Circle Premium Whisky 1x750ml",
+   "read": "2026-12-03",
+   "seconds": 12
+  },
+  "K219.99 Four Cousins Wine 1x 1.5L Assorted": {
+   "price": 219.99,
+   "quantity": 1,
+   "name": "Four Cousins Wine 1x 1.5L Assorted",
+   "read": "2026-12-03",
+   "seconds": 16
+  },
+  "K172.99 Windhoek Lager NRBs 6 x 330ml": {
+   "price": 172.99,
+   "quantity": 1,
+   "name": "Windhoek Lager NRBs 6 x 330ml",
+   "read": "2026-12-03",
+   "seconds": 13
+  },
+  "K102.99 4th Street Wine Range 1 x 750ml Assorted": {
+   "price": 102.99,
+   "quantity": 1,
+   "name": "4th STREET Wine Range",
+   "read": "2026-12-03",
+   "seconds": 13
+  },
+  "K119.99 VAN Loveren Papillon Non-Alcoholic Sparkling Wine 1 x 750ml Assorted": {
+   "price": 119.99,
+   "quantity": 1,
+   "name": "VAN Loveren Papillon Non-Alcoholic Sparkling Wine 1 x 750ml Assorted",
+   "read": "2026-12-03",
+   "seconds": 14
+  },
+  "K149.99 Carling BlackLabod 6x500ml": {
+   "price": 149.99,
+   "quantity": 1,
+   "name": "Carling Black Label Beer Cans 6 x 500 ml",
+   "read": "2026-12-03",
+   "seconds": 13
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

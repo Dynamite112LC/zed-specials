@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K290.00 or K49.00 BIC Firelighters LOW 24-Pack": {
+   "price": 49,
+   "quantity": 1,
+   "name": "BIC Firelighters 24-Pack",
+   "read": "2026-12-03",
+   "seconds": 14
+  },
+  "K3290.00 or K690.00 Raleigh 16\" OR 20\"\" Enduro Mountain Bicycle": {
+   "price": 3290,
+   "quantity": 1,
+   "name": "Raleigh 16\" OR 20\" Enduro Mountain Bicycle",
+   "read": "2026-12-03",
+   "seconds": 13
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

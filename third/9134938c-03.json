@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K8.99 or K8.00 Doritos Corn Chips 30g Assorted": {
+   "price": 8.99,
+   "quantity": 1,
+   "name": "Doritos Corn Chips 30 g Assorted",
+   "read": "2026-12-03",
+   "seconds": 12
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

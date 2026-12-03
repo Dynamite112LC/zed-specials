@@ -1,0 +1,26 @@
+{
+ "items": {
+  "K69.99 or K69.00 DON Peanut Butter 1kg": {
+   "price": 69.99,
+   "quantity": 1,
+   "name": "DON Peanut Butter",
+   "read": "2026-12-03",
+   "seconds": 11
+  },
+  "K64.99 Snowflake tos fresh ta fip easymix": {
+   "price": 64.99,
+   "quantity": 1,
+   "name": "Snowflake Easy Mix 1 kg Assorted",
+   "read": "2026-12-03",
+   "seconds": 14
+  },
+  "K149.99 Power Breaarast Phigh N Inengy": {
+   "price": 149.99,
+   "quantity": 1,
+   "name": "Kellogg's All Bran Flakes",
+   "read": "2026-12-03",
+   "seconds": 12
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}
