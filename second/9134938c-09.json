@@ -1,0 +1,47 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 216,
+ "items": [
+  {
+   "name": "Samsung Galaxy Tab A11",
+   "price": 2499
+  },
+  {
+   "name": "Redmi A7 4G Smartphone",
+   "price": 2799
+  },
+  {
+   "name": "Samsung Galaxy A18",
+   "price": 11799
+  },
+  {
+   "name": "Samsung Galaxy A37 5G",
+   "price": 11799
+  },
+  {
+   "name": "Samsung Galaxy A57 5G",
+   "price": 13299
+  },
+  {
+   "name": "Ultra-Link Interfoto 2.0 Multimedia Speakers",
+   "price": 590
+  },
+  {
+   "name": "Ultra-Link Wireless Keyboard and Mouse Combo",
+   "price": 660
+  },
+  {
+   "name": "Canon Pixma G3470 3-in-1 Colour Printer",
+   "price": 5199
+  },
+  {
+   "name": "HP Smart Tank 581 All-in-One Colour Printer",
+   "price": 7599
+  },
+  {
+   "name": "Epson EcoTank L3250 3-in-1 Colour Printer",
+   "price": 7599
+  }
+ ]
+}

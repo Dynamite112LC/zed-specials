@@ -1,0 +1,147 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 267,
+ "items": [
+  {
+   "name": "Tango 12-Piece Stainless Steel Cookware Set",
+   "price": 3499
+  },
+  {
+   "name": "Bennett Read 8-Piece Non-Stick Cookware Set",
+   "price": 2799
+  },
+  {
+   "name": "6-Piece Cast Iron Cookware Set",
+   "price": 1859
+  },
+  {
+   "name": "3-Piece Cast Iron Fry Pan Set",
+   "price": 599
+  },
+  {
+   "name": "Bennett Read Fusion Forged 6-Piece Cookware Set",
+   "price": 2238
+  },
+  {
+   "name": "2-Piece Rectangular Non-Stick Roaster Pans",
+   "price": 349
+  },
+  {
+   "name": "2-Piece Glass Roaster Set",
+   "price": 299
+  },
+  {
+   "name": "4-Piece Paring Knives Set",
+   "price": 105
+  },
+  {
+   "name": "1.8 L Vacuum Flask with Glass",
+   "price": 210
+  },
+  {
+   "name": "12-Piece White Porcelain Dinner Set",
+   "price": 429
+  },
+  {
+   "name": "12-Piece Coupe Edge Dinner Set",
+   "price": 489
+  },
+  {
+   "name": "12-Piece Scallop White Dinner Set",
+   "price": 549
+  },
+  {
+   "name": "Bread Bin PLUS Glass Canister Set",
+   "price": 469
+  },
+  {
+   "name": "3-Piece Tufted Duvet Cover Set Assorted",
+   "price": 629
+  },
+  {
+   "name": "Ball Fibre Quilted Standard Pillow",
+   "price": 139
+  },
+  {
+   "name": "Ball Fibre Standard Pillow",
+   "price": 119
+  },
+  {
+   "name": "Hollowfibre Standard Pillows 4-Pack",
+   "price": 185
+  },
+  {
+   "name": "Classic Pillow Wrapped",
+   "price": 769
+  },
+  {
+   "name": "Classic Pillow Premium",
+   "price": 999
+  },
+  {
+   "name": "Premium Contour Pillow",
+   "price": 999
+  },
+  {
+   "name": "HOLIDAY TIME Norway 180 cm Christmas Tree",
+   "price": 1099
+  },
+  {
+   "name": "Festive Tinsel Assorted",
+   "price": 30
+  },
+  {
+   "name": "Mesh Top Ironing Board",
+   "price": 789
+  },
+  {
+   "name": "AF Lucky Laundry Bin",
+   "price": 279
+  },
+  {
+   "name": "Clothes Dryer",
+   "price": 529
+  },
+  {
+   "name": "Clear Shoe Box Set 2-Pack",
+   "price": 219
+  },
+  {
+   "name": "30 L Regrid Storage Box",
+   "price": 199
+  },
+  {
+   "name": "2-Piece Grey Melange Luggage Set",
+   "price": 1889
+  },
+  {
+   "name": "Salvo High Back Office Chair",
+   "price": 3799
+  },
+  {
+   "name": "KOGA Remy 2-Pack Bar Stools",
+   "price": 2779
+  },
+  {
+   "name": "KOGA Toledo Desk",
+   "price": 2599
+  },
+  {
+   "name": "Kenzo Desk",
+   "price": 3425
+  },
+  {
+   "name": "BOSS 3-Division Recliner Couch",
+   "price": 30808
+  },
+  {
+   "name": "BOSS 2-Division Recliner Couch",
+   "price": 25199
+  },
+  {
+   "name": "BOSS Recliner Chair",
+   "price": 16485
+  }
+ ]
+}

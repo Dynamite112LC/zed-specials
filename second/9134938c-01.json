@@ -1,0 +1,75 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 233,
+ "items": [
+  {
+   "name": "JUST Fruit Juice Blend 3 x 2 L",
+   "price": 154.99
+  },
+  {
+   "name": "WHITESPOON Household White Sugar 2 kg",
+   "price": 62.99
+  },
+  {
+   "name": "SOYOLA Pure Refine Oil 5 L",
+   "price": 209.99
+  },
+  {
+   "name": "Surf Hand Wash Powder 5 KG",
+   "price": 189.99
+  },
+  {
+   "name": "BABY SOFT 2 Ply Toilet Tissue Rolls 24-Pack",
+   "price": 319.99
+  },
+  {
+   "name": "SKYWORTH 43\" QLED Smart Google TV (43Q5600K)",
+   "price": 9999
+  },
+  {
+   "name": "Hisense 65\" UHD Smart TV (65A6Q)",
+   "price": 13999
+  },
+  {
+   "name": "SAMSUNG Galaxy A07 64GB 4G Smartphone",
+   "price": 2799
+  },
+  {
+   "name": "Lenovo Slim 3 AMD Ryzen 3 Laptop",
+   "price": 16499
+  },
+  {
+   "name": "PHILIPS 1000 W Classic Dry Iron (HD1172/27)",
+   "price": 404
+  },
+  {
+   "name": "4-Piece Black/Red Luggage Set",
+   "price": 2399
+  },
+  {
+   "name": "Cafe Chair",
+   "price": 329
+  },
+  {
+   "name": "LOGIK 30 cm Desk Fan (TS07-30 LT-30D01)",
+   "price": 699
+  },
+  {
+   "name": "Hisense 223 L Titan Inox Bottom Freezer Fridge (H310BIT)",
+   "price": 6999
+  },
+  {
+   "name": "Picasso Sleeper Couch (PSC1)",
+   "price": 12899
+  },
+  {
+   "name": "TROJAN Multifunction Smith Machine",
+   "price": 27990
+  },
+  {
+   "name": "Baubles 50-Pack Assorted",
+   "price": 365
+  }
+ ]
+}

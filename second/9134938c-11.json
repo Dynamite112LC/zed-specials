@@ -1,0 +1,127 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 260,
+ "items": [
+  {
+   "name": "Raleigh 12-Piece Repair Kit",
+   "price": 69
+  },
+  {
+   "name": "Raleigh 16\" OR 20\" Enduro Mountain Bicycle",
+   "price": 690
+  },
+  {
+   "name": "Raleigh 26\" Sabre Mountain Bike",
+   "price": 4990
+  },
+  {
+   "name": "Raleigh 24\" Eclipse Mountain Bike",
+   "price": 4990
+  },
+  {
+   "name": "SLAM 4 Player Badminton Set",
+   "price": 490
+  },
+  {
+   "name": "Dunlop Pro Slam Swingball",
+   "price": 590
+  },
+  {
+   "name": "Shoot Volleyball Set",
+   "price": 429
+  },
+  {
+   "name": "Trojan Core Yoga Set",
+   "price": 490
+  },
+  {
+   "name": "Unicorn Eclipse Pro Dartboard",
+   "price": 2490
+  },
+  {
+   "name": "10 ft Trampoline with Steel Ring and Enclosed Safety Net",
+   "price": 6490
+  },
+  {
+   "name": "Trojan Aerobic Step Small",
+   "price": 490
+  },
+  {
+   "name": "Trojan 20 kg Chrome Dumbbell Set",
+   "price": 1190
+  },
+  {
+   "name": "Shoot Table Tennis (TT500)",
+   "price": 5990
+  },
+  {
+   "name": "Shoot Vegas Pool Table",
+   "price": 14900
+  },
+  {
+   "name": "WonderCore Pro Max Home Gym Machine",
+   "price": 4990
+  },
+  {
+   "name": "Trojan Pro Series Spinning Bike 2.0",
+   "price": 24900
+  },
+  {
+   "name": "CADAC 5 kg Empty Gas Cylinder (85/95)",
+   "price": 1190
+  },
+  {
+   "name": "ALVA 2-Burner Stainless Steel Gas Stove (8C504)",
+   "price": 790
+  },
+  {
+   "name": "Midl Charcoal Braai",
+   "price": 290
+  },
+  {
+   "name": "BIC Firelighters 24-Pack",
+   "price": 49
+  },
+  {
+   "name": "Nexgrill 2-Piece Brust Set",
+   "price": 149
+  },
+  {
+   "name": "Megamaster Potje Pot No 3",
+   "price": 1290
+  },
+  {
+   "name": "Total 2-Pot Boiling Table (08/200C)",
+   "price": 4590
+  },
+  {
+   "name": "Picnic Table with 2 Benches",
+   "price": 2790
+  },
+  {
+   "name": "Pinnacle Prudence 30 L Cooler Box with Wheels",
+   "price": 1290
+  },
+  {
+   "name": "Earth Master Queen Air Mattress with 2 Pillows PLUS Hand Pump Combo",
+   "price": 790
+  },
+  {
+   "name": "Adventure 200 Teal Camp Chair Twin Pack",
+   "price": 890
+  },
+  {
+   "name": "Camp Master Savannah Director Chair with Side Cooler and Table",
+   "price": 1990
+  },
+  {
+   "name": "Camp Master Chobe Dome Canvas Tent",
+   "price": 15900
+  },
+  {
+   "name": "Camp Master 3 x 4.5 m Gazebo",
+   "price": 3990
+  }
+ ]
+}

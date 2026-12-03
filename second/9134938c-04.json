@@ -1,0 +1,123 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 280,
+ "items": [
+  {
+   "name": "DOOM Insecticide 450 ml Assorted",
+   "price": 59.99
+  },
+  {
+   "name": "GREAT VALUE Foam Cups 10-Pack",
+   "price": 18.99
+  },
+  {
+   "name": "GREAT VALUE Paper Plates 50-Pack",
+   "price": 64.99
+  },
+  {
+   "name": "GREAT VALUE Bubble Bath 2 L Assorted",
+   "price": 99.99
+  },
+  {
+   "name": "GREAT VALUE 1 Ply White Serviettes 100-Pack",
+   "price": 24.99
+  },
+  {
+   "name": "TWINSAVER Kitchen White Roller Towels 4-Pack",
+   "price": 89.99
+  },
+  {
+   "name": "TWINSAVER 2 Ply Facial Tissues 180s",
+   "price": 59.99
+  },
+  {
+   "name": "TWINSAVER 2 Ply Facial Tissues 180s",
+   "price": 59.99
+  },
+  {
+   "name": "VANISH Liquid Fabric Stain Remover 500 ml",
+   "price": 89.99
+  },
+  {
+   "name": "OMO Superlift Auto Washing Powder 2 kg",
+   "price": 114.99
+  },
+  {
+   "name": "NUGGET Shoe Polish 200 ml Assorted",
+   "price": 49.99
+  },
+  {
+   "name": "AIR SCENTS Air Freshener Trigger 350 ml Assorted",
+   "price": 59.99
+  },
+  {
+   "name": "MOVITE Shampoo 1 L Assorted",
+   "price": 24.99
+  },
+  {
+   "name": "EASY WAVES Hair Food 150 ml Assorted",
+   "price": 45.99
+  },
+  {
+   "name": "MOVIT Radiant Olive Oil Hair Sheen Spray",
+   "price": 74.99
+  },
+  {
+   "name": "CLERE Body Cream 500 ml Assorted",
+   "price": 79.99
+  },
+  {
+   "name": "YARDLEY Body Lotion 400 ml Assorted",
+   "price": 84.99
+  },
+  {
+   "name": "REITZER'S Aqueous Cream 5x Glycerine 500 ml",
+   "price": 69.99
+  },
+  {
+   "name": "COLTNET Trolley Refuse Bags 10-Piece",
+   "price": 149.0
+  },
+  {
+   "name": "DENTITEX Mouth Wash 250 ml Assorted",
+   "price": 59.99
+  },
+  {
+   "name": "BIC 1 Sensitive OR Lady Disposable Razors 5-Pack",
+   "price": 34.99
+  },
+  {
+   "name": "DETTOL Antiseptic Liquid 750 ml",
+   "price": 139.99
+  },
+  {
+   "name": "LITTER BUG Bin Liners 20-Pack",
+   "price": 79.99
+  },
+  {
+   "name": "ROME0 Liquid Hand Wash 450 ml Assorted",
+   "price": 32.99
+  },
+  {
+   "name": "NIVEA / NIVEA MEN Shower Gel 500 ml Assorted",
+   "price": 139.99
+  },
+  {
+   "name": "LENTHERIC Deodorant Spray 150 ml Assorted",
+   "price": 54.99
+  },
+  {
+   "name": "GARNIER MEN Anti-Perspirant Roll-on 50 ml Assorted",
+   "price": 52.99
+  },
+  {
+   "name": "GREAT VALUE Maxi Sanitary Pads 8s Assorted",
+   "price": 13.99
+  },
+  {
+   "name": "LIL-LETS Maxi Sanitary Pads 16s OR 20s Assorted",
+   "price": 59.99
+  }
+ ]
+}

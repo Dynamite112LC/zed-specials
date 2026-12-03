@@ -1,0 +1,59 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 221,
+ "items": [
+  {
+   "name": "Multifunction Ladder (Tool1254)",
+   "price": 3200
+  },
+  {
+   "name": "TROPICAL 4-Way Multi Adaptor",
+   "price": 199
+  },
+  {
+   "name": "TROPICAL 4-Way Extension Adaptor 3 m Cable",
+   "price": 469
+  },
+  {
+   "name": "HTH Super Shock-It Pool Water 600 g",
+   "price": 200
+  },
+  {
+   "name": "PARAMOUNT 20 L Plaster Primer",
+   "price": 1350
+  },
+  {
+   "name": "20 L Textured Paint",
+   "price": 1200
+  },
+  {
+   "name": "magneto E27 LED Rechargeable Bulb",
+   "price": 189
+  },
+  {
+   "name": "magneto 2-Way High Surge Protector Adaptor",
+   "price": 320
+  },
+  {
+   "name": "STRAMM 300 mm Hacksaw (SHMB012)",
+   "price": 160
+  },
+  {
+   "name": "BOSCH 18 V Impact Cordless Drill Plus Battery (GSB183)",
+   "price": 3800
+  },
+  {
+   "name": "RYOBI 650 W Angle Grinder 115mm (HG-655)",
+   "price": 550
+  },
+  {
+   "name": "TRIMTECH 52 cc Petrol Brush Cutter",
+   "price": 3199
+  },
+  {
+   "name": "TRIMTECH 1300 W Electric Lawnmower",
+   "price": 5300
+  }
+ ]
+}

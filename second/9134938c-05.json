@@ -1,0 +1,147 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 290,
+ "items": [
+  {
+   "name": "McKANE Non-Alcoholic Mixers 300 ml Assorted",
+   "price": 1499
+  },
+  {
+   "name": "VAT 69 Blended Scotch Whisky 1 x 750 ml",
+   "price": 22499
+  },
+  {
+   "name": "THREE SHIPS Select Whisky 750 ml",
+   "price": 24499
+  },
+  {
+   "name": "J&B Rare Blended Whisky 1 x 750 ml",
+   "price": 38499
+  },
+  {
+   "name": "ROYAL CIRCLE Premium Whisky 1 x 750 ml",
+   "price": 13999
+  },
+  {
+   "name": "AUTUMN HARVEST Cracking Wine OR Rosé 1 x 750 ml",
+   "price": 9499
+  },
+  {
+   "name": "4th STREET Wine Range 1 x 750 ml Assorted",
+   "price": 10299
+  },
+  {
+   "name": "FOUR COUSINS Wine 1 x 1.5 L Assorted",
+   "price": 21999
+  },
+  {
+   "name": "VAN LOVEREN Papillon Non-Alcoholic Sparkling Wine 1 x 750 ml Assorted",
+   "price": 11999
+  },
+  {
+   "name": "CARLING Black Label Beer Cans 6 x 500 ml",
+   "price": 14999
+  },
+  {
+   "name": "CASTLE LAGER Beer Cans 6 x 500 ml",
+   "price": 16499
+  },
+  {
+   "name": "BRUTAL FRUIT Apple Ruby Spritzer Can 6 x 500 ml",
+   "price": 16999
+  },
+  {
+   "name": "SAVANNA Dry Premium Cider NRBs 6 x 330 ml",
+   "price": 152
+  },
+  {
+   "name": "WINDHOEK Lager NRBs 6 x 330 ml",
+   "price": 17299
+  },
+  {
+   "name": "CORONA Extra Beer NRBs 6 x 355 ml",
+   "price": 19999
+  },
+  {
+   "name": "DH Ball 7-Piece Outdoor Dining Set",
+   "price": 8490
+  },
+  {
+   "name": "Go Anywhere Table Black",
+   "price": 529
+  },
+  {
+   "name": "Cantilever Umbrella",
+   "price": 2690
+  },
+  {
+   "name": "terraceleisure Opal Gravity Lounger Assorted",
+   "price": 2990
+  },
+  {
+   "name": "DH Safari Plastic Chair Assorted",
+   "price": 390
+  },
+  {
+   "name": "RGS GROUP Chess Masters Board Game",
+   "price": 290
+  },
+  {
+   "name": "30 SECONDS Board Game",
+   "price": 890
+  },
+  {
+   "name": "230-Piece Building Blocks",
+   "price": 390
+  },
+  {
+   "name": "I-PLAY GLOW PRO CAR",
+   "price": 349
+  },
+  {
+   "name": "RGS GROUP Word Scramble English",
+   "price": 490
+  },
+  {
+   "name": "RGS GROUP 1000-Piece Puzzle",
+   "price": 290
+  },
+  {
+   "name": "Sunny Plastic Shell Pit",
+   "price": 390
+  },
+  {
+   "name": "Sunny Storage Stool with Lid",
+   "price": 149
+  },
+  {
+   "name": "Racing Scooter Black/Pink",
+   "price": 390
+  },
+  {
+   "name": "MOVELO Kids Trike Assorted",
+   "price": 690
+  },
+  {
+   "name": "I-Play InstaPix Instant Printing Camera",
+   "price": 1590
+  },
+  {
+   "name": "little one Feeding Chair Fruity",
+   "price": 1190
+  },
+  {
+   "name": "little one Paris Baby Walker",
+   "price": 1190
+  },
+  {
+   "name": "little one Deluxe 3-Wheel Jogger",
+   "price": 3990
+  },
+  {
+   "name": "little one Quilt Dream Camp Cot",
+   "price": 3490
+  }
+ ]
+}

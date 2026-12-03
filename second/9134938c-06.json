@@ -1,0 +1,79 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-03",
+ "seconds": 245,
+ "items": [
+  {
+   "name": "50 cm 3-Plate Compact Stove (DSS553)",
+   "price": 8499
+  },
+  {
+   "name": "Hisense 20 L Solo Digital Microwave Oven (H20M05B15)",
+   "price": 1599
+  },
+  {
+   "name": "DEFY 20 L Solo Microwave Oven (DM0381)",
+   "price": 1899
+  },
+  {
+   "name": "Russell Hobbs 30 L Electronic Microwave Oven (RHEM31L)",
+   "price": 2999
+  },
+  {
+   "name": "DEFY 60 cm Black Cooker Hood (DCH60B)",
+   "price": 1999
+  },
+  {
+   "name": "DEFY Slimline Box Set (DCB822E)",
+   "price": 10999
+  },
+  {
+   "name": "DEFY Slimline Box Set (DCB866E)",
+   "price": 13999
+  },
+  {
+   "name": "DEFY 15 kg Twin Tub Washer Metallic (DTT151)",
+   "price": 8299
+  },
+  {
+   "name": "DEFY 14 kg Top Loader Washing Machine (DTL160)",
+   "price": 11999
+  },
+  {
+   "name": "Hisense 13-Place Dishwasher (H13DETG)",
+   "price": 13999
+  },
+  {
+   "name": "DEFY 90 L White Bar Fridge (DBF90W)",
+   "price": 3899
+  },
+  {
+   "name": "DEFY 481 L White Chest Freezer (DMF456)",
+   "price": 12499
+  },
+  {
+   "name": "KCC 575 L White Chest Freezer (KCG575)",
+   "price": 16999
+  },
+  {
+   "name": "DEFY 195 L White Chest Freezer (DMF470)",
+   "price": 5999
+  },
+  {
+   "name": "DEFY 245 L Satin Metallic Freezer Fridge with Water Dispenser (DAC449)",
+   "price": 11999
+  },
+  {
+   "name": "SAMSUNG 321 L Bottom Freezer Fridge with Water Dispenser and Cool Pack (RB333J5611B9)",
+   "price": 23999
+  },
+  {
+   "name": "Hisense 631 L Side-by-Side Freezer Fridge (H800SB-WD)",
+   "price": 28999
+  },
+  {
+   "name": "DEFY 496 L Side-by-Side Glass Door Black Freezer Fridge with Water Dispenser (DFF456)",
+   "price": 32999
+  }
+ ]
+}
