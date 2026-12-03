@@ -1061,7 +1061,6 @@
   {"retailer":"game","name":"Cadac 5kg Empty Gas Cylinder","sizeQty":5000.0,"sizeUnit":"g","prices":{"9134938c":1190.0}},
   {"retailer":"game","name":"Dunlop Pro Slam Swingball","prices":{"9134938c":590.0}},
   {"retailer":"game","name":"Slam 4 Player Badminton Set","prices":{"9134938c":490.0}},
-  {"retailer":"game","name":"BIC Firelighters LOW","prices":{"9134938c":290.0}},
   {"retailer":"game","name":"Camp master 3 x 4.5 m Gazebo","prices":{"9134938c":3990.0}},
   {"retailer":"game","name":"Raleigh 16\" OR 20\"\" Enduro Mountain Bicycle","prices":{"9134938c":3290.0}},
   {"retailer":"game","name":"Master Savannah Director Chair with Side Cooler and Table","prices":{"9134938c":1990.0}},
@@ -1097,6 +1096,7 @@
   {"retailer":"game","name":"55\" Mini-LED TV 4k (65m7qh)","prices":{"9134938c":15999.0}},
   {"retailer":"game","name":"3-Piece Tufted Duvet Cover Set Assorted","prices":{"9134938c":629.0}},
   {"retailer":"game","name":"Festive Tinsel Assorted","prices":{"9134938c":30.0}},
-  {"retailer":"game","name":"AF Lucky Laundry Bin","prices":{"9134938c":279.0}}
+  {"retailer":"game","name":"AF Lucky Laundry Bin","prices":{"9134938c":279.0}},
+  {"retailer":"game","name":"BIC Firelighters LOW 24-Pack","prices":{"9134938c":49.0}}
  ]
 }
