@@ -828,7 +828,7 @@
   {"retailer":"shoprite","name":"Baby Love Drink & Wet Doll","prices":{"55e18a74":699.99}},
   {"retailer":"shoprite","name":"Platinum Comfort Steam Iron 2200w","prices":{"55e18a74":599.99}},
   {"retailer":"shoprite","name":"Platinum Mirror Finish Digital Microwave Oven 20","prices":{"55e18a74":2799.99}},
-  {"retailer":"shoprite","name":"Ottimo 2 Slice Sandwich Maker","prices":{"55e18a74":599.99,"c91f7873":599.99}},
+  {"retailer":"shoprite","name":"Ottimo 2 Slice Sandwich Maker","prices":{"c91f7873":599.99,"55e18a74":599.99}},
   {"retailer":"shoprite","name":"Morphy Richard's Sport Blender","prices":{"55e18a74":799.99}},
   {"retailer":"shoprite","name":"Morphy Richard's Total Control Hand Blender Set","prices":{"55e18a74":999.99}},
   {"retailer":"shoprite","name":"Ottimo Electric Frying Pan with Glass Lid","prices":{"55e18a74":799.99}},
