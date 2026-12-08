@@ -1,0 +1,139 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 274,
+ "items": [
+  {
+   "name": "LOVIES SCENTED/UNSCENTED BABY WIPES EACH",
+   "price": 44.99
+  },
+  {
+   "name": "JOHNSON'S BABY SOAP ALL VARIANTS EACH",
+   "price": 39.99
+  },
+  {
+   "name": "JOHNSON'S BABY OIL ALL VARIANTS EACH",
+   "price": 99.99
+  },
+  {
+   "name": "JOHNSON'S BABY LOTION EACH",
+   "price": 99.99
+  },
+  {
+   "name": "PAMPERS ACTIVE BABY DISPOSABLE PANTS 35/40/48 PER PACK",
+   "price": 349.99
+  },
+  {
+   "name": "COLGATE TOTAL TOOTHPASTE ALL VARIANTS EACH",
+   "price": 39.99
+  },
+  {
+   "name": "DOVE BATH SOAP ALL VARIANTS EACH",
+   "price": 24.99
+  },
+  {
+   "name": "OH SO HEAVENLY HAND CREAM ALL VARIANTS EACH",
+   "price": 52.99
+  },
+  {
+   "name": "SANEX SHOWER GEL ALL VARIANTS EACH",
+   "price": 89.99
+  },
+  {
+   "name": "TRESemmE SHAMPOO/CONDITIONER ALL VARIANTS EACH",
+   "price": 169.99
+  },
+  {
+   "name": "OH SO HEAVENLY ROLL-ON FOR LADIES ALL VARIANTS EACH",
+   "price": 39.99
+  },
+  {
+   "name": "NIVEA ROLL-ON FOR LADIES/MEN ALL VARIANTS EACH",
+   "price": 59.99
+  },
+  {
+   "name": "OH SO HEAVENLY BODY SPRITZER ALL VARIANTS EACH",
+   "price": 39.99
+  },
+  {
+   "name": "NIVEA DEODORANT FOR LADIES/MEN ALL VARIANTS EACH",
+   "price": 99.99
+  },
+  {
+   "name": "VASELINE BLUE SEAL PETROLEUM JELLY ALL VARIANTS EACH",
+   "price": 49.99
+  },
+  {
+   "name": "VASELINE CERA-GLOW BODY LOTION/CREAM ALL VARIANTS EACH",
+   "price": 124.99
+  },
+  {
+   "name": "VASELINE BODY OIL ALL VARIANTS EACH",
+   "price": 199.99
+  },
+  {
+   "name": "OH SO HEAVENLY BODY WASH ALL VARIANTS EACH",
+   "price": 84.99
+  },
+  {
+   "name": "NIVEA BODY LOTION/CREAM ALL VARIANTS EACH",
+   "price": 189.99
+  },
+  {
+   "name": "KOTEX PANTYLINERS ALL VARIANTS PER PACK",
+   "price": 24.99
+  },
+  {
+   "name": "KOTEX MAXI SUPER/THICK SANITARY PADS PER PACK",
+   "price": 24.99
+  },
+  {
+   "name": "KOTEX TAMPONS ALL VARIANTS PER PACK",
+   "price": 49.99
+  },
+  {
+   "name": "BABY SOFT FRESH WHITE BABY 2-PLY TOILET ROLLS PER PACK",
+   "price": 214.99
+  },
+  {
+   "name": "TIDE GEL CLEAN & FRESH/LAVENDER/DOWNY AUTOMATIC LIQUID DETERGENT EACH",
+   "price": 399.99
+  },
+  {
+   "name": "OPTIMO 3-IN-1 AUTO LAUNDRY CAPSULES",
+   "price": 199.99
+  },
+  {
+   "name": "SIMPLE TRUTH LAUNDRY LIQUID CONCENTRATE EACH",
+   "price": 119.99
+  },
+  {
+   "name": "MR. SHEEN 5-IN-1 TILE CLEANER ALL VARIANTS EACH",
+   "price": 64.99
+  },
+  {
+   "name": "VANISH STAIN REMOVER LIQUID EACH",
+   "price": 189.99
+  },
+  {
+   "name": "OTTIMO 2-SLICE SANDWICH MAKER EACH",
+   "price": 579.99
+  },
+  {
+   "name": "PLATINUM COMFORT STEAM IRON 2200W EACH",
+   "price": 579.99
+  },
+  {
+   "name": "OTTIMO ELECTRIC BBQ GRILL 2200W 80-228 EACH",
+   "price": 599.99
+  },
+  {
+   "name": "OTTIMO ELECTRIC FRYPAN EACH",
+   "price": 699.99
+  },
+  {
+   "name": "NESPRESSO INISSIA COFFEE MAKER EACH",
+   "price": 5999.99
+  }
+ ]
+}

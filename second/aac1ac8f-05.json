@@ -1,0 +1,71 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 211,
+ "items": [
+  {
+   "name": "KWV 3-YEAR-OLD BRANDY",
+   "price": 159.99
+  },
+  {
+   "name": "OLD BUCK DRY GIN",
+   "price": 179.99
+  },
+  {
+   "name": "WILD AFRICA LIQUEUR",
+   "price": 279.99
+  },
+  {
+   "name": "OLMECA SILVER TEQUILA",
+   "price": 599.99
+  },
+  {
+   "name": "KONYAGI GIN",
+   "price": 159.99
+  },
+  {
+   "name": "FRUIT LAGOON COCKTAIL BASE",
+   "price": 169.99
+  },
+  {
+   "name": "RED SQUARE VODKA",
+   "price": 169.99
+  },
+  {
+   "name": "RUSSIAN BEAR ORIGINAL PREMIUM VODKA",
+   "price": 179.99
+  },
+  {
+   "name": "DOUBLE SHOT GIN",
+   "price": 200.0
+  },
+  {
+   "name": "GORDON'S PINK BERRY SPIRIT APERITIF",
+   "price": 299.99
+  },
+  {
+   "name": "IMAGIN ORIGINAL LONDON DRY/CITRUS GIN",
+   "price": 229.99
+  },
+  {
+   "name": "BEEFEATER LONDON DRY GIN",
+   "price": 399.99
+  },
+  {
+   "name": "HASSENBRACHE HERBAL LIQUEUR",
+   "price": 319.99
+  },
+  {
+   "name": "AMARULA PREMIUM AFRICAN GIN",
+   "price": 499.99
+  },
+  {
+   "name": "ALVEARIUM ZAMBIAN GIN",
+   "price": 649.99
+  },
+  {
+   "name": "HENDRICK'S GIN",
+   "price": 899.99
+  }
+ ]
+}

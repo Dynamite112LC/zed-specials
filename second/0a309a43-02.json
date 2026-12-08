@@ -1,0 +1,191 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 295,
+ "items": [
+  {
+   "name": "GOURMET RUMP ROAST",
+   "price": 229.99
+  },
+  {
+   "name": "FARMER'S CHOICE 100 MIXED CHICKEN PORTIONS EACH",
+   "price": 309.99
+  },
+  {
+   "name": "MASTER PORK BACK BACON EACH",
+   "price": 64.99
+  },
+  {
+   "name": "MASTER PORK CHICKEN HUNGARIAN SAUSAGES EACH",
+   "price": 129.99
+  },
+  {
+   "name": "STEAKHOUSE CLASSIC SIRLOIN STEAK ON THE BONE",
+   "price": 192.99
+  },
+  {
+   "name": "STEAKHOUSE CLASSIC SIRLOIN STEAK",
+   "price": 289.99
+  },
+  {
+   "name": "BONELESS GAMMON",
+   "price": 198.99
+  },
+  {
+   "name": "EXTRA LEAN BEEF MINCE",
+   "price": 154.99
+  },
+  {
+   "name": "LANCEWOOD GOUDA",
+   "price": 219.99
+  },
+  {
+   "name": "KEFALOS LAZY DAIRY CHEESE SLICES EACH",
+   "price": 59.99
+  },
+  {
+   "name": "KEFALOS CHEESE ALL VARIANTS EACH",
+   "price": 79.99
+  },
+  {
+   "name": "LANCEWOOD COTTAGE CHEESE ALL VARIANTS EACH",
+   "price": 79.99
+  },
+  {
+   "name": "LANCEWOOD MASCARPONE CHEESE EACH",
+   "price": 99.99
+  },
+  {
+   "name": "CLOVER FETA STYLE CHEESE ALL VARIANTS EACH",
+   "price": 124.99
+  },
+  {
+   "name": "LANCEWOOD FRESH SOUR CREAM EACH",
+   "price": 69.99
+  },
+  {
+   "name": "LANCEWOOD CHEDDAR/ GOUDA CHEESE EACH",
+   "price": 299.99
+  },
+  {
+   "name": "FAIRVIEW PARMESAN FLAVOURED DAIRY FREE CHEESE 100g",
+   "price": 180.0
+  },
+  {
+   "name": "FAIRVIEW DAIRY FREE CHEDDAR/ FROZ-ARELLA CHEESE 200g",
+   "price": 180.0
+  },
+  {
+   "name": "FAIRVIEW SOUTH AFRICAN FETA CHEESE 100g",
+   "price": 55.0
+  },
+  {
+   "name": "DESSERT TOPPING DOUGHNUT EACH",
+   "price": 9.99
+  },
+  {
+   "name": "FARMSTYLE SEED BREAD EACH",
+   "price": 39.99
+  },
+  {
+   "name": "FESTIVE BREAD LOAF EACH",
+   "price": 49.99
+  },
+  {
+   "name": "ITALIAN BREAD EACH",
+   "price": 59.99
+  },
+  {
+   "name": "LANDBROT BREAD EACH",
+   "price": 69.99
+  },
+  {
+   "name": "GERMAN SEED BREAD EACH",
+   "price": 89.99
+  },
+  {
+   "name": "SWEET CHOCOLATE DESSERT TOPPING CAKE EACH",
+   "price": 129.99
+  },
+  {
+   "name": "LARGE RED VELVET CAKE EACH",
+   "price": 139.99
+  },
+  {
+   "name": "CHRISTMAS CAKE EACH",
+   "price": 159.99
+  },
+  {
+   "name": "GAMACHE CAKE EACH",
+   "price": 179.99
+  },
+  {
+   "name": "SPAGHETTI BOLOGNAISE",
+   "price": 6.99
+  },
+  {
+   "name": "TRIPLE DESSERT",
+   "price": 5.99
+  },
+  {
+   "name": "MEATBALLS IN GRAVY",
+   "price": 14.99
+  },
+  {
+   "name": "BROCCOLI & CHEESE SALAD",
+   "price": 25.99
+  },
+  {
+   "name": "HAM & CHEESE BAGUETTE EACH",
+   "price": 34.99
+  },
+  {
+   "name": "HAMBURGER & CHIPS EACH",
+   "price": 44.99
+  },
+  {
+   "name": "PIE & CHIPS COMBO MEAL EACH",
+   "price": 44.99
+  },
+  {
+   "name": "MATEBETO CHICKEN COMBO MEAL EACH",
+   "price": 54.99
+  },
+  {
+   "name": "ROAST BEEF",
+   "price": 18.99
+  },
+  {
+   "name": "SPAGHETTI",
+   "price": 3.99
+  },
+  {
+   "name": "MACARONI & CHEESE",
+   "price": 4.99
+  },
+  {
+   "name": "FROOTIES MINI RED APPLES",
+   "price": 39.99
+  },
+  {
+   "name": "FROOTIES MINI YELLOW/RED APPLES",
+   "price": 39.99
+  },
+  {
+   "name": "GOLDEN BERRIES CUP EACH",
+   "price": 79.99
+  },
+  {
+   "name": "EXPORT QUALITY BLUEBERRIES TUB EACH",
+   "price": 129.99
+  },
+  {
+   "name": "PADOOS ALMONDS WITH RAISINS EACH",
+   "price": 49.99
+  },
+  {
+   "name": "PADOOS ROASTED & SALTED MIXED NUTS EACH",
+   "price": 79.99
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 228,
+ "items": [
+  {
+   "name": "ROYAL CIRCLE WHISKY",
+   "price": 139.99
+  },
+  {
+   "name": "CLAN MACGREGOR WHISKY",
+   "price": 179.99
+  },
+  {
+   "name": "WHISKY AGED MALT MONARCH",
+   "price": 104.99
+  },
+  {
+   "name": "JOHNNIE WALKER RED LABEL BLENDED SCOTCH WHISKY",
+   "price": 399.99
+  },
+  {
+   "name": "VAT 69 BLENDED SCOTCH WHISKY",
+   "price": 249.99
+  },
+  {
+   "name": "JOHNNIE WALKER BLONDE BLENDED SCOTCH WHISKY",
+   "price": 549.99
+  },
+  {
+   "name": "BLENDED MALT SCOTCH WHISKY",
+   "price": 849.99
+  },
+  {
+   "name": "JOHNNIE WALKER BLACK LABEL WHISKY GIFT PACK",
+   "price": 999.99
+  },
+  {
+   "name": "JOHNNIE WALKER DOUBLE BLACK LABEL WHISKY GIFT PACK",
+   "price": 1199.99
+  },
+  {
+   "name": "GRANT'S TRIPLE WOOD BLENDED SCOTCH WHISKY",
+   "price": 299.99
+  },
+  {
+   "name": "TULLAMORE D.E.W. IRISH WHISKY",
+   "price": 499.99
+  },
+  {
+   "name": "JAMESON CASKMATES STOUT / TRIPLE TRIPLE / CASKMATES IPA WHISKY",
+   "price": 699.99
+  },
+  {
+   "name": "JAMESON BLACK BARREL WHISKY",
+   "price": 799.99
+  },
+  {
+   "name": "GLENFIDDICH 15-YEAR-OLD SINGLE MALT SCOTCH WHISKY",
+   "price": 1999.99
+  },
+  {
+   "name": "MARTELL VS COGNAC",
+   "price": 1299.99
+  },
+  {
+   "name": "HENNESSY V.S.O.P COGNAC",
+   "price": 2499.99
+  },
+  {
+   "name": "ZOMBIE / HI-BALL / WILLY BEER / TUMBLER / TEQUILA GLASS",
+   "price": 12.99
+  },
+  {
+   "name": "MISKET GIN GLASS",
+   "price": 39.99
+  }
+ ]
+}

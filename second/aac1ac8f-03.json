@@ -1,0 +1,83 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 250,
+ "items": [
+  {
+   "name": "CHAMDOR NON-ALCOHOLIC WHITE/RED/PEACH SPARKLING WINE 750ML EACH",
+   "price": 119.99
+  },
+  {
+   "name": "J.C. LE ROUX LA CHANSON/ LE DOMAINE/LA FLEURETTE SPARKLING WINE 750ML EACH",
+   "price": 129.99
+  },
+  {
+   "name": "PAPILLON NON-ALCOHOLIC RED/ WHITE SPARKLING WINE 750ML EACH",
+   "price": 124.99
+  },
+  {
+   "name": "PAPILLON MIMOSA SPARKLING WINE 750ML EACH",
+   "price": 149.99
+  },
+  {
+   "name": "CAMISSA WHITE/RED GRAPE SPARKLING WINE 750ML EACH",
+   "price": 84.99
+  },
+  {
+   "name": "KWV DEMI-SEC WHITE/ CUVÉE BRUT SPARKLING WINE 750ML EACH",
+   "price": 219.99
+  },
+  {
+   "name": "NEDERBURG CUVÉE BRUT SPARKLING WHITE WINE 750ML EACH",
+   "price": 229.99
+  },
+  {
+   "name": "ANNABELLE CUVÉE ROSÉ/BLANCHE SPARKLING WINE 750ML EACH",
+   "price": 239.99
+  },
+  {
+   "name": "LABORIE CAP CLASSIQUE BLANC DE BLANCS/ BRUT ROSÉ 750ML EACH",
+   "price": 399.99
+  },
+  {
+   "name": "PONGRÁZC BRUT CAP CLASSIQUE/ROSÉ SPARKLING WINE 750ML EACH",
+   "price": 399.99
+  },
+  {
+   "name": "BOTTEGA GOLD PROSECCO SPARKLING WINE 750ML EACH",
+   "price": 469.99
+  },
+  {
+   "name": "STEENBERG SAUVIGNON BLANC SPARKLING WINE 750ML EACH",
+   "price": 669.99
+  },
+  {
+   "name": "MOËT & CHANDON ROSÉ IMPÉRIAL CHAMPAGNE 750ML EACH",
+   "price": 2499.99
+  },
+  {
+   "name": "AUTUMN HARVEST WINE ALL VARIANTS 750ML EACH",
+   "price": 84.99
+  },
+  {
+   "name": "BONNE ESPERANCE NATURAL SWEET RED",
+   "price": 180.0
+  },
+  {
+   "name": "DROSTDY HOF WINE ALL VARIANTS 750ML EACH",
+   "price": 139.99
+  },
+  {
+   "name": "JUST WINE ALL VARIANTS 750ML EACH",
+   "price": 124.99
+  },
+  {
+   "name": "NEDERBURG WINE ALL VARIANTS 750ML EACH",
+   "price": 219.99
+  },
+  {
+   "name": "FAT BASTARD CABERNET SAUVIGNON/MERLOT/SHIRAZ/ PINOTAGE/ RED WINE 750ML EACH",
+   "price": 379.99
+  }
+ ]
+}

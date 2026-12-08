@@ -1,0 +1,107 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 236,
+ "items": [
+  {
+   "name": "PETSHOP CRYSTAL CAT LITTER",
+   "price": 149.99
+  },
+  {
+   "name": "MONTIGO MONTY & ME ADULT CAT FOOD EACH",
+   "price": 199.99
+  },
+  {
+   "name": "catmor 4 kg Value Pack",
+   "price": 299.99
+  },
+  {
+   "name": "PETSHOP SCIENCE CHICKEN & RICE CAT FOOD EACH",
+   "price": 399.99
+  },
+  {
+   "name": "PETSHOP SCIENCE CHICKEN & RICE KITTEN FOOD EACH",
+   "price": 449.99
+  },
+  {
+   "name": "PETSHOP SCIENCE CHICKEN & RICE CAT FOOD EACH",
+   "price": 699.99
+  },
+  {
+   "name": "PETSHOP SCIENCE CHICKEN & RICE KITTEN FOOD EACH",
+   "price": 749.99
+  },
+  {
+   "name": "MONTEGO CLASSIC TUNA/ CHICKEN CAT FOOD EACH",
+   "price": 759.99
+  },
+  {
+   "name": "PETSHOP SCIENCE CHICKEN & RICE CAT FOOD EACH",
+   "price": 1499.99
+  },
+  {
+   "name": "MAXPLUS SQUEEZY GIRAFFE PET TOY ALL VARIANTS EACH",
+   "price": 89.99
+  },
+  {
+   "name": "MAXPLUS ANIMAL-THEMED CHEW TOY ALL VARIANTS EACH",
+   "price": 99.99
+  },
+  {
+   "name": "MAXPLUS PREMIUM SQUEEZY CHICKEN PET TOY ALL VARIANTS EACH",
+   "price": 149.99
+  },
+  {
+   "name": "MAXPLUS PLUSH VINTAGE PET TOY ALL VARIANTS EACH",
+   "price": 199.99
+  },
+  {
+   "name": "MAXPLUS PET FOOD BOWL WITH RAISED STAND EACH",
+   "price": 149.99
+  },
+  {
+   "name": "MAXPLUS DUAL STAINLESS STEEL PET FOOD BOWLS EACH",
+   "price": 159.99
+  },
+  {
+   "name": "MAXPLUS REMOVABLE DUAL STAINLESS STEEL PET FOOD BOWLS EACH",
+   "price": 189.99
+  },
+  {
+   "name": "MAXPLUS PREMIUM MEDIUM PET FOOD BOWL EACH",
+   "price": 219.99
+  },
+  {
+   "name": "MAXPLUS MEDIUM RAISED PET FOOD BOWL EACH",
+   "price": 229.99
+  },
+  {
+   "name": "MAXPLUS LARGE RAISED PET FOOD BOWL EACH",
+   "price": 299.99
+  },
+  {
+   "name": "MAXPLUS HEAVY-DUTY RETRACTABLE PET LEASH ALL VARIANTS EACH",
+   "price": 559.99
+  },
+  {
+   "name": "MAXPLUS ADJUSTABLE PET HARNESS & LEASH ALL VARIANTS EACH",
+   "price": 699.99
+  },
+  {
+   "name": "MAXPLUS FOLDABLE COOLING PET MAT ALL VARIANTS EACH",
+   "price": 699.99
+  },
+  {
+   "name": "PET BED OCTAGON-SHAPED MAXPLUS MEDIUM",
+   "price": 399.99
+  },
+  {
+   "name": "MAXPLUS WATERPROOF CAT SEAT COVER EACH",
+   "price": 699.99
+  },
+  {
+   "name": "MAXPLUS MULTI-LEVEL CAT TREE EACH",
+   "price": 1199.99
+  }
+ ]
+}

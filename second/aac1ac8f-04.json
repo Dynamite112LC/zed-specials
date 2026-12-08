@@ -1,0 +1,39 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 191,
+ "items": [
+  {
+   "name": "BELGRAVIA GIN ALL VARIANTS 750ml EACH",
+   "price": 159.99
+  },
+  {
+   "name": "KLIPDRIFT EXPORT BRANDY 750ml EACH",
+   "price": 179.99
+  },
+  {
+   "name": "AMARULA CREAM LIQUEUR 750ml EACH",
+   "price": 289.99
+  },
+  {
+   "name": "TIGER EYE RUM 750ml EACH",
+   "price": 139.99
+  },
+  {
+   "name": "ABSOLUT VODKA 750ml EACH",
+   "price": 499.99
+  },
+  {
+   "name": "CAPE TO RIO TRIPLE DISTILLED PURE CANE SPIRIT 1/2 EACH",
+   "price": 159.99
+  },
+  {
+   "name": "BELGRAVIA GIN & TONIC/GIN & DRY LEMON/GIN & DARK CHERRY SPIRIT COOLER CANS 440ml EACH",
+   "price": 44.99
+  },
+  {
+   "name": "TIKI BONGO PASSIONFRUIT MARTINI/MANGO COLADA 440ml EACH",
+   "price": 45.99
+  }
+ ]
+}

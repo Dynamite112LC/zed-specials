@@ -1,0 +1,67 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 198,
+ "items": [
+  {
+   "name": "CLOVER MOOI RIVER SALTED / SPRINGBOK UNSALTED BUTTER EACH",
+   "price": 159.99
+  },
+  {
+   "name": "Coca-Cola/FANTA/SPRITE SOFT DRINK EACH",
+   "price": 24.99
+  },
+  {
+   "name": "CLOVER LOW FAT / FULL CREAM LONG LIFE MILK EACH",
+   "price": 32.99
+  },
+  {
+   "name": "RHODES 100% FRUIT JUICE BLEND ALL VARIANTS EACH",
+   "price": 47.99
+  },
+  {
+   "name": "KELLOGG'S CORN FLAKES CEREAL EACH",
+   "price": 63.99
+  },
+  {
+   "name": "FORAGE AND FEAST COLD EXTRACTED EXTRA VIRGIN OLIVE OIL EACH",
+   "price": 499.99
+  },
+  {
+   "name": "BAKERS CHOICE ASSORTED BISCUIT RANGE EACH",
+   "price": 74.99
+  },
+  {
+   "name": "FONTESSA CHOCOLATE ASSORTMENT EACH",
+   "price": 189.99
+  },
+  {
+   "name": "DOUWE EGBERTS INSTANT COFFEE ALL VARIANTS EACH",
+   "price": 399.99
+  },
+  {
+   "name": "SIMPLY NATURE BASMATI RICE EACH",
+   "price": 234.99
+  },
+  {
+   "name": "FERRERO ROCHER CHOCOLATES",
+   "price": 339.99
+  },
+  {
+   "name": "LINDT LINDOR CHOCOLATES ALL VARIANTS EACH",
+   "price": 359.99
+  },
+  {
+   "name": "BEEF RUMP ROAST",
+   "price": 229.99
+  },
+  {
+   "name": "STEAKHOUSE CLASSIC MAN-SIZE BEEF RUMP STEAK",
+   "price": 229.99
+  },
+  {
+   "name": "SMOKED BONE-IN GAMMON ROAST",
+   "price": 189.99
+  }
+ ]
+}

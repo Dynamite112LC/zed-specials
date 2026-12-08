@@ -1,0 +1,59 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 213,
+ "items": [
+  {
+   "name": "Corona Extra Beer NRB 6x355ml per pack",
+   "price": 199.99
+  },
+  {
+   "name": "Hunter's Dry/Gold Cider NRB 6x330ml per pack",
+   "price": 179.99
+  },
+  {
+   "name": "Windhoek Premium Draught Beer NRB 6x440ml per pack",
+   "price": 179.99
+  },
+  {
+   "name": "Heineken Premium Lager/Silver/Alcohol-Free Beer NRB 6x330ml per pack",
+   "price": 189.99
+  },
+  {
+   "name": "Amstel Lager Beer Can 500ml each",
+   "price": 21.99
+  },
+  {
+   "name": "Chibuku Super Original/Banana Beer 1,25l each",
+   "price": 23.0
+  },
+  {
+   "name": "Tipo Tinto R & R Cooler Cans 2x440ml",
+   "price": 80.0
+  },
+  {
+   "name": "Belgravia London Dry Gin & Pink Tonic NRB All Variants 2x275ml",
+   "price": 84.0
+  },
+  {
+   "name": "Royal Circle Whisky & Cola Cans 2x250ml",
+   "price": 100.0
+  },
+  {
+   "name": "Power-X Energy Vodka Cocktail NRB 2x275ml",
+   "price": 55.0
+  },
+  {
+   "name": "Skol Lager Beer NRB 2x330ml",
+   "price": 60.0
+  },
+  {
+   "name": "Flying Fish Pressed Lemon Flavoured Beer Cans 6x500ml per pack",
+   "price": 154.99
+  },
+  {
+   "name": "Windhoek Premium Lager Beer NRB 2x6x330ml",
+   "price": 320.0
+  }
+ ]
+}

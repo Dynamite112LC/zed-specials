@@ -1,0 +1,95 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 220,
+ "items": [
+  {
+   "name": "FATTI'S & MONI'S SPAGHETTI/MACARONI PASTA 500g EACH",
+   "price": 25.99
+  },
+  {
+   "name": "ZAM SPREAD PEANUT BUTTER 1kg EACH",
+   "price": 56.99
+  },
+  {
+   "name": "NOLA MAYONNAISE ALL VARIANTS 730g/750g EACH",
+   "price": 63.99
+  },
+  {
+   "name": "RHODES 100% FRUIT JUICE BLEND ALL VARIANTS 1L EACH",
+   "price": 47.99
+  },
+  {
+   "name": "MASTER PORK POLONY CHICKEN BITES 150g EACH",
+   "price": 24.99
+  },
+  {
+   "name": "SMOKED BACON 250g EACH",
+   "price": 59.99
+  },
+  {
+   "name": "JUMBO CHICKEN BRAIPACK PER KG",
+   "price": 79.99
+  },
+  {
+   "name": "LEAN BEEF MINCE PER KG",
+   "price": 124.99
+  },
+  {
+   "name": "TRADITIONAL BEEF GRILLERS PER KG",
+   "price": 139.99
+  },
+  {
+   "name": "BEEF RIBEYE STEAK WITHOUT FILLET PER KG",
+   "price": 189.99
+  },
+  {
+   "name": "DIPPED RING DOUGHNUT EACH",
+   "price": 8.99
+  },
+  {
+   "name": "BANANA LOAF 450g EACH",
+   "price": 29.99
+  },
+  {
+   "name": "MUFFIN ALL VARIANTS 6 PER PACK",
+   "price": 29.99
+  },
+  {
+   "name": "CHRISTMAS CAKE EACH",
+   "price": 159.99
+  },
+  {
+   "name": "QUARTER CHICKEN & CHIPS COMBO MEAL EACH",
+   "price": 22.0
+  },
+  {
+   "name": "VETROEK & CHIPS COMBO MEAL EACH",
+   "price": 39.99
+  },
+  {
+   "name": "PIE & CHIPS COMBO MEAL EACH",
+   "price": 44.99
+  },
+  {
+   "name": "HAMBURGER & CHIPS COMBO MEAL EACH",
+   "price": 52.99
+  },
+  {
+   "name": "GREEN BEANS 350g BAG EACH",
+   "price": 17.99
+  },
+  {
+   "name": "CARROTS 350g BAG EACH",
+   "price": 17.99
+  },
+  {
+   "name": "CLASS 1 POTATOES 1kg BAG EACH",
+   "price": 24.99
+  },
+  {
+   "name": "CLASS 1 GOLDEN DELICIOUS/RED APPLES 1kg BAG EACH",
+   "price": 49.99
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 178,
+ "items": [
+  {
+   "name": "Harrier Whisky",
+   "price": 159.99
+  },
+  {
+   "name": "Glenfiddich 12-Year-Old Single Malt Scotch Whisky",
+   "price": 1399.99
+  },
+  {
+   "name": "Gordon's London Dry Gin",
+   "price": 169.99
+  },
+  {
+   "name": "Four Cousins Wine",
+   "price": 124.99
+  },
+  {
+   "name": "Jameson Triple Distilled Irish Whiskey",
+   "price": 489.99
+  },
+  {
+   "name": "Castle Lite Beer",
+   "price": 119.99
+  },
+  {
+   "name": "Savanna Premium Dry / Angry Lemon Cider",
+   "price": 179.99
+  }
+ ]
+}

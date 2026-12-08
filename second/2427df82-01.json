@@ -1,0 +1,43 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 179,
+ "items": [
+  {
+   "name": "Coca-Cola Original, Fanta, Sprite soft drink 2L each",
+   "price": 24.99
+  },
+  {
+   "name": "Zamchick IQF mixed chicken portions 2kg",
+   "price": 119.99
+  },
+  {
+   "name": "Goldenlay mixed eggs 30 per pack",
+   "price": 93.99
+  },
+  {
+   "name": "Kellogg's corn flakes cereal 500g each",
+   "price": 63.99
+  },
+  {
+   "name": "Clover full cream/low fat long-life milk 1L each",
+   "price": 32.99
+  },
+  {
+   "name": "Whitespoon household sugar 2kg each",
+   "price": 59.99
+  },
+  {
+   "name": "Milano elbow/macaroni pasta 3kg each",
+   "price": 88.99
+  },
+  {
+   "name": "IBC Nakonde rice 5kg each",
+   "price": 157.99
+  },
+  {
+   "name": "Zangold/Zamanita soya oil 5L each",
+   "price": 209.99
+  }
+ ]
+}

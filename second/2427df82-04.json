@@ -1,0 +1,131 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 226,
+ "items": [
+  {
+   "name": "Huggies Baby Wipes",
+   "price": 44.99
+  },
+  {
+   "name": "Lovies Baby Soap",
+   "price": 24.99
+  },
+  {
+   "name": "Lovies Petroleum Jelly",
+   "price": 54.99
+  },
+  {
+   "name": "Lovies Baby Powder",
+   "price": 69.99
+  },
+  {
+   "name": "Huggies Dry Comfort",
+   "price": 289.99
+  },
+  {
+   "name": "Lifebuoy Bath Soap",
+   "price": 17.99
+  },
+  {
+   "name": "Mediherb Bath Soap",
+   "price": 14.99
+  },
+  {
+   "name": "Recona Shield Roll-On",
+   "price": 34.99
+  },
+  {
+   "name": "Colgate Triple Action Toothpaste",
+   "price": 28.99
+  },
+  {
+   "name": "Lenthieric Body Deodorant",
+   "price": 49.99
+  },
+  {
+   "name": "Recona Shield Deodorant",
+   "price": 59.99
+  },
+  {
+   "name": "Oh So Heavenly Body Spritz",
+   "price": 37.99
+  },
+  {
+   "name": "Hobby Body Wash",
+   "price": 24.99
+  },
+  {
+   "name": "Day By Day Shower Gel",
+   "price": 39.99
+  },
+  {
+   "name": "Yardley Body Lotion",
+   "price": 59.99
+  },
+  {
+   "name": "Always Maxi Pads",
+   "price": 24.99
+  },
+  {
+   "name": "Kotex Maxi Pads",
+   "price": 29.99
+  },
+  {
+   "name": "Boom Dishwashing Paste",
+   "price": 42.0
+  },
+  {
+   "name": "Boom Scouring Powder",
+   "price": 54.0
+  },
+  {
+   "name": "Harpic Toilet Cleaner",
+   "price": 39.99
+  },
+  {
+   "name": "Sunlight Dishwashing Liquid",
+   "price": 36.99
+  },
+  {
+   "name": "Jik Bleach",
+   "price": 32.99
+  },
+  {
+   "name": "Glad Air Freshener",
+   "price": 42.99
+  },
+  {
+   "name": "Mr. Min Shoe Cleaner",
+   "price": 49.99
+  },
+  {
+   "name": "Boom Washing Powder",
+   "price": 219.99
+  },
+  {
+   "name": "Ultra Compact Kitchen Towel",
+   "price": 49.99
+  },
+  {
+   "name": "Twinsaver Classic 2-Ply Toilet Rolls",
+   "price": 199.99
+  },
+  {
+   "name": "Peaceful Sleep Mosquito Repellent",
+   "price": 130.0
+  },
+  {
+   "name": "Doom Insecticide Spray",
+   "price": 39.99
+  },
+  {
+   "name": "Cobra/Sunbeam Floor Polish",
+   "price": 44.99
+  },
+  {
+   "name": "Kwi Shoe Polish",
+   "price": 46.99
+  }
+ ]
+}

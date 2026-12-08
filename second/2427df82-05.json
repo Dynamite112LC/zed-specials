@@ -1,0 +1,59 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-08",
+ "seconds": 193,
+ "items": [
+  {
+   "name": "Bobbtail Gravy with Chunks Chicken",
+   "price": 11.99
+  },
+  {
+   "name": "Bobbtail Gravy with Chunks Lamb",
+   "price": 11.99
+  },
+  {
+   "name": "Bobtail Chicken Small-Medium Dog Food 8kg",
+   "price": 359.99
+  },
+  {
+   "name": "Catmor Chunks in Gravy Cat Food",
+   "price": 12.99
+  },
+  {
+   "name": "Montego Classic Cat/Kitten Food",
+   "price": 22.99
+  },
+  {
+   "name": "Montego Bags O' Wags Dog Treats",
+   "price": 49.99
+  },
+  {
+   "name": "Petshop Science Chicken & Rice Puppy Food",
+   "price": 399.99
+  },
+  {
+   "name": "Montego Monty & Me Essential Dog Food",
+   "price": 329.99
+  },
+  {
+   "name": "Petshop Science Chicken & Rice Large/Small Breed Adult Dog Food",
+   "price": 349.99
+  },
+  {
+   "name": "Montego Monty & Me Puppy Food",
+   "price": 499.99
+  },
+  {
+   "name": "Montego Classic Adult Dry Dog Food",
+   "price": 719.99
+  },
+  {
+   "name": "Petshop Science Chicken & Rice Dog Food",
+   "price": 999.99
+  },
+  {
+   "name": "Petshop Science Chicken & Rice Small/Medium/Large Breed Dog Food",
+   "price": 1499.99
+  }
+ ]
+}
