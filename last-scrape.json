@@ -1,7 +1,52 @@
 {
  "shoprite": {
-  "at": "2026-12-07",
+  "at": "2026-12-08",
   "catalogues": [
+   {
+    "id": "shoprite-zmfestivesavings07dec27dec2026",
+    "retailer": "shoprite",
+    "title": "Festive Savings",
+    "sourceUrl": "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/index.html",
+    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/dec/ZMFOSRDWXN_CP.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "validFrom": "2026-12-07T00:00:00.000",
+    "validTo": "2026-12-27T00:00:00.000",
+    "stores": "All Shoprite supermarkets",
+    "viewImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0001_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0002_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0003_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0004_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0005_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0006_3.jpg"
+    ],
+    "ocrImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0001_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0002_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0003_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0004_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0005_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmfestivesavings07dec27dec2026/files/assets/common/page-html5-substrates/page0006_5.jpg"
+    ],
+    "pdfUrl": null,
+    "areas": [
+     "301|Shoprite",
+     "298|Shoprite",
+     "297|Shoprite",
+     "304|Shoprite",
+     "303|Shoprite",
+     "299|Shoprite",
+     "300|Shoprite",
+     "302|Shoprite",
+     "301|Shoprite Select",
+     "301|Shoprite Mini",
+     "298|Shoprite Mini",
+     "304|Shoprite Mini",
+     "298|Shoprite Select",
+     "304|Shoprite Select",
+     "303|Shoprite Select",
+     "305|Shoprite"
+    ]
+   },
    {
     "id": "shoprite-zmfestivesavings23nov27dec2026",
     "retailer": "shoprite",
@@ -52,6 +97,33 @@
     ]
    },
    {
+    "id": "shoprite-zmshopriteselect07dec27dec2026",
+    "retailer": "shoprite",
+    "title": "Select",
+    "sourceUrl": "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/index.html",
+    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/dec/ZMFOSREBJE_CP.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "validFrom": "2026-12-07T00:00:00.000",
+    "validTo": "2026-12-27T00:00:00.000",
+    "stores": "Shoprite Mini and Shoprite Select stores in Lusaka",
+    "viewImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0001_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0002_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0003_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0004_3.jpg"
+    ],
+    "ocrImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0001_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0002_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0003_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect07dec27dec2026/files/assets/common/page-html5-substrates/page0004_5.jpg"
+    ],
+    "pdfUrl": null,
+    "areas": [
+     "301|Shoprite Select",
+     "301|Shoprite Mini"
+    ]
+   },
+   {
     "id": "shoprite-zmshopriteselect30nov27dec2026",
     "retailer": "shoprite",
     "title": "Select",
@@ -78,6 +150,36 @@
      "298|Shoprite Select",
      "304|Shoprite Select",
      "303|Shoprite Select"
+    ]
+   },
+   {
+    "id": "shoprite-zmliquorshoplowprices07dec27dec2026",
+    "retailer": "shoprite",
+    "title": "LiquorShop Low Prices",
+    "sourceUrl": "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/index.html",
+    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/dec/ZMLSSRANLV_CP.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "validFrom": "2026-12-07T00:00:00.000",
+    "validTo": "2026-12-27T00:00:00.000",
+    "stores": "Shoprite LiquorShop stores",
+    "viewImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0001_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0002_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0003_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0004_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0005_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0006_3.jpg"
+    ],
+    "ocrImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0001_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0002_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0003_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0004_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0005_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmliquorshoplowprices07dec27dec2026/files/assets/common/page-html5-substrates/page0006_5.jpg"
+    ],
+    "pdfUrl": null,
+    "areas": [
+     "301|Shoprite LiquorShop"
     ]
    }
   ]
@@ -114,7 +216,7 @@
   ]
  },
  "game": {
-  "at": "2026-12-07",
+  "at": "2026-12-08",
   "catalogues": [
    {
     "id": "game-105873",
