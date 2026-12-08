@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K19.99 or K19.90 Tasty Treats Wafers 100g": {
+   "price": 19.99,
+   "quantity": 1,
+   "name": "Tasty Treats Wafers",
+   "read": "2026-12-08",
+   "seconds": 11
+  },
+  "K1.00 or K49.99 Bokomo Traditional Wholegrain Rolled Oats 1kg": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Bokomo Traditional Wholegrain Rolled Oats 1kg",
+   "read": "2026-12-08",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

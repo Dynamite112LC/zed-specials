@@ -1,0 +1,26 @@
+{
+ "items": {
+  "K99.00 or K199.99 Corona Extra Beer NRB 6x355ml": {
+   "price": 199.99,
+   "quantity": 1,
+   "name": "Corona Extra Beer NRB 6x355ml",
+   "read": "2026-12-08",
+   "seconds": 15
+  },
+  "K79.00 or K179.99 Windhoek Premium Draught Beer NRB 6x440ml": {
+   "price": 179.99,
+   "quantity": 1,
+   "name": "Windhoek Premium Draught Beer NRB 6x440ml",
+   "read": "2026-12-08",
+   "seconds": 16
+  },
+  "K79.00 or K179.99 Hunter's Dry/gold Cider NRB 6x330ml Pack": {
+   "price": 179.99,
+   "quantity": 1,
+   "name": "Hunter's Dry/gold Cider NRB 6x330ml Pack",
+   "read": "2026-12-08",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

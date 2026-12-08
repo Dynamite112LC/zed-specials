@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K59.99 or K359.99 Bobtail Chicken Small-medium Dog Food 8kg": {
+   "price": 359.99,
+   "quantity": 1,
+   "name": "Bobtail Chicken Small-medium Dog Food 8kg",
+   "read": "2026-12-08",
+   "seconds": 15
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

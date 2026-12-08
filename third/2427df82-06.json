@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K299.99 Catmor Tuna/chicken Cat Food": {
+   "price": 299.99,
+   "quantity": 1,
+   "name": "Catmor Tuna/Chicken Cat Food",
+   "read": "2026-12-08",
+   "seconds": 13
+  },
+  "K75.99 or K759.99 Montego Classic Tuna/ Chicken Cat Fodeach": {
+   "price": 759.99,
+   "quantity": 1,
+   "name": "Montego Classic Tuna/ Chicken Cat Food Each",
+   "read": "2026-12-08",
+   "seconds": 14
+  },
+  "K6669.99 or K699.99 Maxplus Waterproof Car Seat Cover": {
+   "price": 699.99,
+   "quantity": 1,
+   "name": "Maxplus Waterproof Car Seat Cover",
+   "read": "2026-12-08",
+   "seconds": 11
+  },
+  "K55.99 or K559.99 Maxplus Heavy-duty Retractable Pet Leash Assorted": {
+   "price": 559.99,
+   "quantity": 1,
+   "name": "Maxplus Heavy-duty Retractable Pet Leash Assorted",
+   "read": "2026-12-08",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

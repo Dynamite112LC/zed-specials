@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K124.99 or K124.00 Four Cousins Wine Assorted 750ml": {
+   "price": 124.99,
+   "quantity": 1,
+   "name": "Four Cousins Wine Assorted 750ml",
+   "read": "2026-12-08",
+   "seconds": 18
+  },
+  "K159.99 or K159.00 Harrier Whisky 750ml": {
+   "price": 159.99,
+   "quantity": 1,
+   "name": "Harrier Whisky 750ml",
+   "read": "2026-12-08",
+   "seconds": 17
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

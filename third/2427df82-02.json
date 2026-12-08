@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K139.99 Traditional Beg Ler": {
+   "price": 139.99,
+   "quantity": 1,
+   "name": "Traditional Beef Griller",
+   "read": "2026-12-08",
+   "seconds": 11
+  },
+  "K59.99 Master Pork Back Bacon 2so": {
+   "price": 59.99,
+   "quantity": 1,
+   "name": "Master Pork Back Bacon",
+   "read": "2026-12-08",
+   "seconds": 11
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

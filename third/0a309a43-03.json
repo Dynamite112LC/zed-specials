@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K66.99 or K199.99 Corona Extra Beer NRB": {
+   "price": 199.99,
+   "quantity": 1,
+   "name": "Corona Extra Beer NRB",
+   "read": "2026-12-08",
+   "seconds": 11
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

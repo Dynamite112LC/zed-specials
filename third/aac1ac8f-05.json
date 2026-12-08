@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K279.99 or K279.00 Wild Africa Liqueur Assorted 750ml": {
+   "price": 279.99,
+   "quantity": 1,
+   "name": "Wild Africa Liqueur Assorted 750ml",
+   "read": "2026-12-08",
+   "seconds": 13
+  },
+  "K599.99 or K599.00 Olmeca Silver Tequila 7omeach": {
+   "price": 599.99,
+   "quantity": 1,
+   "name": "Olmeca Silver Tequila 700ml EACH",
+   "read": "2026-12-08",
+   "seconds": 13
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

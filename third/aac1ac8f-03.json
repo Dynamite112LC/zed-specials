@@ -1,0 +1,26 @@
+{
+ "items": {
+  "K149.99 or K149.00 Papillon Mimosa Sparkling Wine 750ml": {
+   "price": 149.99,
+   "quantity": 1,
+   "name": "Papillon Mimosa Sparkling Wine 750ml",
+   "read": "2026-12-08",
+   "seconds": 14
+  },
+  "K129.99 or K129.00 J.c. Le Roux La Chanson/ Le Domaine/la Fleurette Sparkling Wine 750ml": {
+   "price": 129.99,
+   "quantity": 1,
+   "name": "J.c. Le Roux La Chanson/ Le Domaine/la Fleurette Sparkling Wine 750ml",
+   "read": "2026-12-08",
+   "seconds": 16
+  },
+  "K24.99 or K124.99 Papillon Non-alcoholic Red/ White Sparkling Wine 750ml": {
+   "price": 124.99,
+   "quantity": 1,
+   "name": "Papillon Non-alcoholic Red/ White Sparkling Wine 750ml",
+   "read": "2026-12-08",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

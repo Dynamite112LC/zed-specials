@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K139.99 or K139.00 Tiger Eye Rum 750ml": {
+   "price": 139.99,
+   "quantity": 1,
+   "name": "Tiger Eye Rum 750ml",
+   "read": "2026-12-08",
+   "seconds": 15
+  },
+  "K15.99 or K159.99 Belgravia GIN Assorted 750ml": {
+   "price": 159.99,
+   "quantity": 1,
+   "name": "Belgravia GIN All Variants 750ml Each",
+   "read": "2026-12-08",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

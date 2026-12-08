@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K66.99 or K99.99 Johnson's Baby Lotion": {
+   "price": 99.99,
+   "quantity": 1,
+   "name": "Johnson's Baby Lotion",
+   "read": "2026-12-08",
+   "seconds": 13
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

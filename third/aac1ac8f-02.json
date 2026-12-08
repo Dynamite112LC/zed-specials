@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K139.99 or K139.00 Royal Circle Whisky 750ml": {
+   "price": 139.99,
+   "quantity": 1,
+   "name": "Royal Circle Whisky 750ml",
+   "read": "2026-12-08",
+   "seconds": 13
+  },
+  "K4.99 or K104.99 Whisky Aged Malt Monarch 750ml": {
+   "price": 104.99,
+   "quantity": 1,
+   "name": "Whisky Aged Malt Monarch 750ml",
+   "read": "2026-12-08",
+   "seconds": 12
+  },
+  "K79.99 or K179.99 Clan Macgregor Whisky 750ml": {
+   "price": 179.99,
+   "quantity": 1,
+   "name": "Clan Macgregor Whisky 750ml",
+   "read": "2026-12-08",
+   "seconds": 13
+  },
+  "K99.00 or K399.99 Johnnie Walker Red Label Blended Scotch Whisky 750ml": {
+   "price": 399.99,
+   "quantity": 1,
+   "name": "Johnnie Walker Red Label Blended Scotch Whisky 750ml",
+   "read": "2026-12-08",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

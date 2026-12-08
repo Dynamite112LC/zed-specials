@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K124.99 Clover Fele He Hese Assorted": {
+   "price": 124.99,
+   "quantity": 1,
+   "name": "Clover Feta Style Cheese",
+   "read": "2026-12-08",
+   "seconds": 11
+  },
+  "K16.99 Garlic Bread": {
+   "price": 16.99,
+   "quantity": 1,
+   "name": "Garlic Bread",
+   "read": "2026-12-08",
+   "seconds": 13
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}
