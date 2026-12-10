@@ -185,33 +185,20 @@
   ]
  },
  "picknpay": {
-  "at": "2026-12-03",
+  "at": "2026-12-10",
   "catalogues": [
    {
-    "id": "picknpay-november-red-page-print",
+    "id": "picknpay-pnp942-december-lcm-print",
     "retailer": "picknpay",
-    "title": "Fresh Unbeatable Deals",
-    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/November-Red-Page-print.pdf",
-    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/November-Red.webp",
-    "validFrom": "2026-11-24T00:00:00.000",
-    "validTo": "2026-12-03T00:00:00.000",
-    "stores": "Chingola, Garden House, Kafue, Kitwe City Centre, Luanshya, Ndola City Centre, PHI, Northrise",
+    "title": "Festive In Season Specials",
+    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP942.-December-LCM-print-.pdf",
+    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP942.-December-LCM-print-1-1.jpg",
+    "validFrom": "2026-12-10T00:00:00.000",
+    "validTo": "2026-12-17T00:00:00.000",
+    "stores": null,
     "viewImageUrls": [],
     "ocrImageUrls": [],
-    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/November-Red-Page-print.pdf"
-   },
-   {
-    "id": "picknpay-november-blue-page-print-compressed",
-    "retailer": "picknpay",
-    "title": "The Fresh Food People",
-    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/November-Blue-Page-print_compressed.pdf",
-    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/November-Blue-Page-print_compressed-1.webp",
-    "validFrom": "2026-11-24T00:00:00.000",
-    "validTo": "2026-12-03T00:00:00.000",
-    "stores": "Arcades, Centro, Crossroads, Foxdale, Garden City, Kansenshi, Levy, Longacres, Makeni, Memorial Park, Mukuba, Solwezi, Woodlands",
-    "viewImageUrls": [],
-    "ocrImageUrls": [],
-    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/11/November-Blue-Page-print_compressed.pdf"
+    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP942.-December-LCM-print-.pdf"
    }
   ]
  },
