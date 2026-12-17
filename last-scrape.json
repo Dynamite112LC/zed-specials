@@ -188,6 +188,32 @@
   "at": "2026-12-17",
   "catalogues": [
    {
+    "id": "picknpay-festive-liquor",
+    "retailer": "picknpay",
+    "title": "Cheers to Christmas",
+    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/Festive-Liquor.pdf",
+    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/Festive-Liquor.webp",
+    "validFrom": "2026-12-17T00:00:00.000",
+    "validTo": "2027-01-03T00:00:00.000",
+    "stores": "*Arcades *Centro *Chingola *Crossroads *Foxdale *Garden City *Garden House *Kansenshi *Solwezi *Kitwe City Centre *Levy *Longacres *Luanshya *Kafue *Makeni *Mukuba *Ndola City Centre *Northrise *PHI Mall *Memorial Park *Woodlands Mall",
+    "viewImageUrls": [],
+    "ocrImageUrls": [],
+    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/Festive-Liquor.pdf"
+   },
+   {
+    "id": "picknpay-2026-dec-christmas-luxury",
+    "retailer": "picknpay",
+    "title": "The Fresh Food People",
+    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/2026-DEC-Christmas-Luxury.pdf",
+    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/Christmas-.webp",
+    "validFrom": "2026-12-18T00:00:00.000",
+    "validTo": "2026-12-25T00:00:00.000",
+    "stores": null,
+    "viewImageUrls": [],
+    "ocrImageUrls": [],
+    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/2026-DEC-Christmas-Luxury.pdf"
+   },
+   {
     "id": "picknpay-pnp942-december-lcm-print",
     "retailer": "picknpay",
     "title": "Festive In Season Specials",
