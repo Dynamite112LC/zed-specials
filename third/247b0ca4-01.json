@@ -1,0 +1,54 @@
+{
+ "items": {
+  "K299.99 or K289.99 Amarula Liqueur Cream 750ml": {
+   "price": 299.99,
+   "quantity": 1,
+   "name": "Amarula Liqueur Cream 750ml",
+   "read": "2026-12-17",
+   "seconds": 18
+  },
+  "K17.49 or K164.99 KWV 5yo Brandy 750ml": {
+   "price": 174.99,
+   "quantity": 1,
+   "name": "KWV 5yo Brandy 750ml",
+   "read": "2026-12-17",
+   "seconds": 16
+  },
+  "K649.99 or K599.99 Jameson Caskmates IPA, Stout or Triple Triple Irish 750ml": {
+   "price": 649.99,
+   "quantity": 1,
+   "name": "Jameson Caskmates IPA, Stout or Triple Triple Irish 750ml",
+   "read": "2026-12-17",
+   "seconds": 21
+  },
+  "K379.66 Raindance Boxed Wines Assorted 5ltr": {
+   "price": 379.99,
+   "quantity": 1,
+   "name": "Raindance Boxed Wines Assorted 5ltr",
+   "read": "2026-12-17",
+   "seconds": 19
+  },
+  "K499.99 Alita Sparkling Muscat Wine 750ml": {
+   "price": 449.99,
+   "quantity": 1,
+   "name": "Alita Sparkling Muscat Wine 750ml",
+   "read": "2026-12-17",
+   "seconds": 19
+  },
+  "K194.66 Savanna Dry or Angry Lemon NRB Cider 6x330ml": {
+   "price": 189.99,
+   "quantity": 1,
+   "name": "Savanna Dry or Angry Lemon NRB Cider 6x330ml",
+   "read": "2026-12-17",
+   "seconds": 21
+  },
+  "K119.00 Brutal Fruit Ruby Apple Spritizer NRB 6x330ml": {
+   "price": 119.99,
+   "quantity": 1,
+   "name": "Brutal Fruit Ruby Apple Spritizer NRB 6x330ml",
+   "read": "2026-12-17",
+   "seconds": 20
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

@@ -1,0 +1,47 @@
+{
+ "items": {
+  "K4199.99 or K4199.66 The Glenlivet Fusion Cask Premium Single Malt Scotch Whisky 750ml": {
+   "price": 4199.99,
+   "quantity": 1,
+   "name": "The Glenlivet Fusion Cask Premium Single Malt Scotch Whisky 750ml",
+   "read": "2026-12-17",
+   "seconds": 19
+  },
+  "K666.66 or K799.99 Jameson Black Barrel Whiskey 750ml": {
+   "price": 799.99,
+   "quantity": 1,
+   "name": "Jameson Black Barrel Whiskey 750ml",
+   "read": "2026-12-17",
+   "seconds": 16
+  },
+  "K29.99 Groundnuts Assorted 250g": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Kingdom Delicacy Groundnuts Assorted 250g",
+   "read": "2026-12-17",
+   "seconds": 17
+  },
+  "K279.99 or K279.00 Roodeberg Black Blended Wine 750ml": {
+   "price": 259.99,
+   "quantity": 1,
+   "name": "Roodeberg Black Blended Wine 750ml",
+   "read": "2026-12-17",
+   "seconds": 17
+  },
+  "K10.99 Brothers Mixers Assorted 300ml": {
+   "price": 10.99,
+   "quantity": 1,
+   "name": "Brothers Mixers Assorted 300ml",
+   "read": "2026-12-17",
+   "seconds": 17
+  },
+  "K189.99 Hunters Dry or Gold NRB Cider 6x330ml": {
+   "price": 189.99,
+   "quantity": 1,
+   "name": "Hunters Dry or Gold NRB Cider 6x330ml",
+   "read": "2026-12-17",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}
