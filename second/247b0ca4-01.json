@@ -1,0 +1,51 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-17",
+ "seconds": 118,
+ "items": [
+  {
+   "name": "Amarula Liqueur Cream 750ml",
+   "price": 289.99
+  },
+  {
+   "name": "KWV Five Star Brandy 750ml",
+   "price": 164.99
+  },
+  {
+   "name": "Jameson IPA Edition Irish Whiskey 750ml",
+   "price": 599.99
+  },
+  {
+   "name": "Jameson Stout Edition Irish Whiskey 750ml",
+   "price": 599.99
+  },
+  {
+   "name": "Gordon's London Dry Gin 750ml",
+   "price": 169.99
+  },
+  {
+   "name": "Raindance Boxed Wines Assorted 5ltr",
+   "price": 349.99
+  },
+  {
+   "name": "Alita Sparkling Muscat Wine 750ml",
+   "price": 449.99
+  },
+  {
+   "name": "Savanna Dry or Angry Lemon NRB Cider 6x330ml",
+   "price": 189.99
+  },
+  {
+   "name": "Brutal Fruit Ruby Apple Spritzer NRB 6x330ml",
+   "price": 114.99
+  },
+  {
+   "name": "Carling Black Label Premium Carling Can Beer 6x500ml",
+   "price": 159.99
+  },
+  {
+   "name": "Stella Artois Premium Belgium Can Beer 6x410ml",
+   "price": 174.99
+  }
+ ]
+}

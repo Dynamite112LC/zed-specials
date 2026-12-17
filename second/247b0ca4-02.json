@@ -1,0 +1,119 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-17",
+ "seconds": 191,
+ "items": [
+  {
+   "name": "PnP Jumbo Chicken Braai Pack",
+   "price": 88.99
+  },
+  {
+   "name": "PnP Zambezi Chicken Boerewors",
+   "price": 169.99
+  },
+  {
+   "name": "PnP Beef Club & T-Bone",
+   "price": 212.99
+  },
+  {
+   "name": "PnP Pork Loin",
+   "price": 168.99
+  },
+  {
+   "name": "PnP Beef Rump Steak",
+   "price": 234.99
+  },
+  {
+   "name": "Pringles Chips Assorted 165g",
+   "price": 79.99
+  },
+  {
+   "name": "Willards Flanagans Chips Assorted 120g",
+   "price": 44.99
+  },
+  {
+   "name": "The Glenlivet Fusion Class Premium Red Blend Scotch whisky 750ml",
+   "price": 4199.99
+  },
+  {
+   "name": "Jameson Black Barrel Whisky 750ml",
+   "price": 799.99
+  },
+  {
+   "name": "Harrier Blended Whisky 750ml",
+   "price": 169.99
+  },
+  {
+   "name": "Double Shot Aura Vodka or Gin Assorted 750ml",
+   "price": 94.99
+  },
+  {
+   "name": "Olmeca Blanco or Gold Tequila 700ml",
+   "price": 659.99
+  },
+  {
+   "name": "De Grendel Rubayllet Premium Red Blend Bordeaux Style wine 75cl",
+   "price": 1399.99
+  },
+  {
+   "name": "Roodeberg Black Barrel Wine 750ml",
+   "price": 279.99
+  },
+  {
+   "name": "KW Vinecrafter Wines Assorted 750ml",
+   "price": 129.99
+  },
+  {
+   "name": "Cape Fynbos Bubble Can Wines Assorted 250ml",
+   "price": 69.99
+  },
+  {
+   "name": "Annabelle Cuvee Blanche or Rose Can 250ml",
+   "price": 54.99
+  },
+  {
+   "name": "Heineken Premium Lager Beer NRB Assorted 6x330ml",
+   "price": 194.99
+  },
+  {
+   "name": "Belgravia Spirit Cooler Can Assorted 6x440ml",
+   "price": 269.99
+  },
+  {
+   "name": "Gubernija Grand Beer Original 9.5% ALG 500ml",
+   "price": 34.99
+  },
+  {
+   "name": "Chibuku Super Traditional Beer Assorted 1.25L",
+   "price": 11.99
+  },
+  {
+   "name": "Citinova Hops Beer Glass",
+   "price": 23.99
+  },
+  {
+   "name": "Citinova Tuscany Stemless Wine Glass",
+   "price": 24.99
+  },
+  {
+   "name": "Citinova Domingo Beer Mug 540ml",
+   "price": 29.99
+  },
+  {
+   "name": "Leisure-Quip Cooler Box Assorted Colours 26Ltr/28Ltr",
+   "price": 389.99
+  },
+  {
+   "name": "Citinova whisky, Willy or Zombie Glass",
+   "price": 12.99
+  },
+  {
+   "name": "Sacoza 70cm Braai Stand Portable",
+   "price": 399.99
+  },
+  {
+   "name": "Sacoza Camping Chair Outdoor",
+   "price": 429.99
+  }
+ ]
+}
