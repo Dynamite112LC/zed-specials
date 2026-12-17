@@ -1342,13 +1342,13 @@
   {"retailer":"picknpay","name":"PNP Pork Loin","prices":{"247b0ca4":168.99}},
   {"retailer":"picknpay","name":"PNP Beef Rump Steak","prices":{"247b0ca4":234.99}},
   {"retailer":"picknpay","name":"Willards Flanagans Chips Assorted 120g","sizeQty":120.0,"sizeUnit":"g","prices":{"247b0ca4":44.99}},
-  {"retailer":"picknpay","name":"The Glenlivet Fusion Cask Premium Single Malt Scotch Whisky 750ml","prices":{"247b0ca4":4199.66}},
+  {"retailer":"picknpay","name":"The Glenlivet Fusion Cask Premium Single Malt Scotch Whisky 750ml","prices":{"247b0ca4":4199.99}},
   {"retailer":"picknpay","name":"Jameson Black Barrel Whiskey 750ml","sizeQty":750.0,"sizeUnit":"ml","prices":{"247b0ca4":666.66}},
   {"retailer":"picknpay","name":"Double Shot Aura Vodka or Gin Assorted 750ml","sizeQty":750.0,"sizeUnit":"ml","prices":{"247b0ca4":94.99}},
   {"retailer":"picknpay","name":"Olmeca Blanco or Gold Tequila 700ml","sizeQty":700.0,"sizeUnit":"ml","prices":{"247b0ca4":659.99}},
   {"retailer":"picknpay","name":"Groundnuts Assorted 250g","sizeQty":250.0,"sizeUnit":"g","prices":{"247b0ca4":29.99}},
   {"retailer":"picknpay","name":"De Grendel Rubaiyat Premium Red Blend Bordeaux Style Wine 750ml","sizeQty":750.0,"sizeUnit":"ml","prices":{"247b0ca4":1399.99}},
-  {"retailer":"picknpay","name":"Roodeberg Black Blended Wine 750ml","sizeQty":750.0,"sizeUnit":"ml","prices":{"247b0ca4":279.0}},
+  {"retailer":"picknpay","name":"Roodeberg Black Blended Wine 750ml","sizeQty":750.0,"sizeUnit":"ml","prices":{"247b0ca4":279.99}},
   {"retailer":"picknpay","name":"KWV Vinecrafter Wines Assorted 750ml","sizeQty":750.0,"sizeUnit":"ml","prices":{"247b0ca4":129.99}},
   {"retailer":"picknpay","name":"Cape Fynbos Burble Can Wines Assorted 250ml","sizeQty":250.0,"sizeUnit":"ml","prices":{"247b0ca4":69.99}},
   {"retailer":"picknpay","name":"Annabelle Cuvee Blanche or Rose Can 250ml","sizeQty":250.0,"sizeUnit":"ml","prices":{"247b0ca4":54.99}},
@@ -1405,6 +1405,7 @@
   {"retailer":"picknpay","name":"No Name Serviettes White 100s","sizeQty":100.0,"sizeUnit":"ea","prices":{"b4c0278d":14.99}},
   {"retailer":"picknpay","name":"Classic Kitchen Towel 2ply Laminated 2s","prices":{"b4c0278d":7.99}},
   {"retailer":"picknpay","name":"Classic Kitchen Towel 1ply All Purpose 2s","prices":{"b4c0278d":7.99}},
-  {"retailer":"picknpay","name":"Compact Foil Ultra 450mmx5m","prices":{"b4c0278d":54.99}}
+  {"retailer":"picknpay","name":"Compact Foil Ultra 450mmx5m","prices":{"b4c0278d":54.99}},
+  {"retailer":"picknpay","name":"Jamesoi Stout Edition Irish Whishey 750ml","sizeQty":750.0,"sizeUnit":"ml","prices":{"247b0ca4":599.99}}
  ]
 }
