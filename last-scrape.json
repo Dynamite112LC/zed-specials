@@ -188,6 +188,19 @@
   "at": "2026-12-18",
   "catalogues": [
    {
+    "id": "picknpay-pnp946-back-to-school-print",
+    "retailer": "picknpay",
+    "title": "Back to School Specials",
+    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP946.-Back-to-School-print.pdf",
+    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/Back-to-School.webp",
+    "validFrom": "2026-12-02T00:00:00.000",
+    "validTo": "2026-12-01T00:00:00.000",
+    "stores": "All Stores",
+    "viewImageUrls": [],
+    "ocrImageUrls": [],
+    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP946.-Back-to-School-print.pdf"
+   },
+   {
     "id": "picknpay-festive-liquor",
     "retailer": "picknpay",
     "title": "Cheers to Christmas",
