@@ -185,20 +185,20 @@
   ]
  },
  "picknpay": {
-  "at": "2026-12-20",
+  "at": "2026-12-21",
   "catalogues": [
    {
-    "id": "picknpay-pnp946-back-to-school-print",
+    "id": "picknpay-pnp-m-back-to-school",
     "retailer": "picknpay",
     "title": "Back to School Specials",
-    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP946.-Back-to-School-print.pdf",
-    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/Back-to-School.webp",
-    "validFrom": "2026-12-02T00:00:00.000",
-    "validTo": "2026-12-01T00:00:00.000",
+    "sourceUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP-M-Back-to-School.pdf",
+    "coverUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP-M-Back-to-School.webp",
+    "validFrom": "2026-12-21T00:00:00.000",
+    "validTo": "2027-01-17T00:00:00.000",
     "stores": "All Stores",
     "viewImageUrls": [],
     "ocrImageUrls": [],
-    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP946.-Back-to-School-print.pdf"
+    "pdfUrl": "https://www.picknpayzambia.com/wp-content/uploads/2026/12/PNP-M-Back-to-School.pdf"
    },
    {
     "id": "picknpay-festive-liquor",
@@ -229,7 +229,7 @@
   ]
  },
  "game": {
-  "at": "2026-12-20",
+  "at": "2026-12-21",
   "catalogues": [
    {
     "id": "game-105873",
