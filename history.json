@@ -1511,7 +1511,7 @@
   {"retailer":"picknpay","name":"Kiwi Shoe Polish 100ml","sizeQty":100.0,"sizeUnit":"ml","prices":{"d8272a47":49.99,"5eef19de":49.99}},
   {"retailer":"picknpay","name":"Lila A4 192 Page Hardcover Book Lined","prices":{"5eef19de":2.99}},
   {"retailer":"shoprite","name":"Zamgold/ Zamanita Soya Oil","prices":{"79d8c9ce":209.99}},
-  {"retailer":"shoprite","name":"Zamchick IQF Mixed Chicgrn Pions 2kg","sizeQty":2000.0,"sizeUnit":"g","prices":{"79d8c9ce":119.0}},
+  {"retailer":"shoprite","name":"Zamchick IQF Mixed Chicgrn Pions 2kg","sizeQty":2000.0,"sizeUnit":"g","prices":{"79d8c9ce":119.99}},
   {"retailer":"shoprite","name":"Christmas Caeach","prices":{"79d8c9ce":154.99}},
   {"retailer":"shoprite","name":"Donne Farms Frozen French Quails 3","sizeQty":3.0,"sizeUnit":"ea","prices":{"79d8c9ce":149.99}},
   {"retailer":"shoprite","name":"Master Pork Chcn Btes Polony 150g","sizeQty":150.0,"sizeUnit":"g","prices":{"79d8c9ce":24.99}},
