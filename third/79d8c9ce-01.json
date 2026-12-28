@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K119.00 Zamchick IQF Mixed Chicgrn Pions 2kg": {
+   "price": 119.99,
+   "quantity": 1,
+   "name": "Zamchick IQF Mixed Chicken Portions 2kg Each",
+   "read": "2026-12-28",
+   "seconds": 21
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

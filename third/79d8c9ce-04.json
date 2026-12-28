@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K47.20 Royco Mchuzi Mix 200g + Robertsons Rajah Curry Powder Assorted 100g": {
+   "price": 47,
+   "quantity": 2,
+   "name": "Royco Mchuzi Mix 200g + Robertsons Rajah Curry Powder Assorted 100g",
+   "read": "2026-12-28",
+   "seconds": 21
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

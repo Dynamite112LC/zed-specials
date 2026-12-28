@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K12.00 Full Cream (2 for K24)": {
+   "price": 24,
+   "quantity": 2,
+   "name": "Dairy Gold Full Cream Milk",
+   "read": "2026-12-28",
+   "seconds": 17
+  },
+  "K8.99 Ama Sipsip Healthy Drink Assorted So": {
+   "price": 8.99,
+   "quantity": 1,
+   "name": "Ama Sipsip Healthy Drink Assorted So",
+   "read": "2026-12-28",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

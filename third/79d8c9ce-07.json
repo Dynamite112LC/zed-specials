@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K54.99 or K54.90 Lovies Petroleum Jelly 30o Ach": {
+   "price": 54.99,
+   "quantity": 1,
+   "name": "Lovies Petroleum Jelly 300ml",
+   "read": "2026-12-28",
+   "seconds": 16
+  },
+  "K59.99 or K59.90 Yardley Body Lotion Assorted 400ml": {
+   "price": 59.99,
+   "quantity": 1,
+   "name": "Yardley Body Lotion Assorted 400ml",
+   "read": "2026-12-28",
+   "seconds": 18
+  },
+  "K49.99 or K49.90 Vaseline Blue Seal Petroleum Jelly Assorted 2so": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Vaseline Blue Seal Petroleum Jelly Assorted 250ml",
+   "read": "2026-12-28",
+   "seconds": 18
+  },
+  "K289.99 or K289.00 Huggies Dry Comfort Disposable Assorted Nappies/pants": {
+   "price": 289.99,
+   "quantity": 1,
+   "name": "Huggies Dry Comfort Disposable Assorted Nappies/pants",
+   "read": "2026-12-28",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}
