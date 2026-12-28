@@ -1,0 +1,47 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-28",
+ "seconds": 71,
+ "items": [
+  {
+   "name": "ZAMCHICK 10F MIXED CHICKEN PORTIONS 2kg EACH",
+   "price": 119.99
+  },
+  {
+   "name": "Coca-Cola/Fanta/Sprite soft drink all variants 2L EACH",
+   "price": 24.99
+  },
+  {
+   "name": "Clover UHT Full Cream/Low Fat Milk 1L EACH",
+   "price": 32.99
+  },
+  {
+   "name": "Kellogg's Corn Flakes Cereal 500g EACH",
+   "price": 63.99
+  },
+  {
+   "name": "Buttercup Margarine 250g EACH",
+   "price": 21.99
+  },
+  {
+   "name": "Whitespoon Household White Sugar 2kg EACH",
+   "price": 59.99
+  },
+  {
+   "name": "Milano Elbow/Macaroni Pasta 3kg EACH",
+   "price": 88.99
+  },
+  {
+   "name": "IBC Grade A Nakonde Rice 5kg EACH",
+   "price": 157.99
+  },
+  {
+   "name": "Zamgold/Zamanita Soya Oil 5L EACH",
+   "price": 209.99
+  },
+  {
+   "name": "Zamgold/Zamanita Soya Bean Oil 2.5L EACH + It's Wild! Chama White Rice 5kg + Supreme Chicken Frozen Chicken Mixed Portions 1.5kg",
+   "price": 360.0
+  }
+ ]
+}

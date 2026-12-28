@@ -1,0 +1,115 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-28",
+ "seconds": 100,
+ "items": [
+  {
+   "name": "BABY",
+   "price": 24.99
+  },
+  {
+   "name": "LOVIES BABY SOAP",
+   "price": 54.99
+  },
+  {
+   "name": "HUGGIES PURE/NATURAL CARE/SUNNY CLEAN BABY WIPES",
+   "price": 44.99
+  },
+  {
+   "name": "LOVIES PETROLEUM JELLY",
+   "price": 54.99
+  },
+  {
+   "name": "HUGGIES DRY COMFORT DISPOSABLE NAPPIES/PANTS",
+   "price": 289.99
+  },
+  {
+   "name": "BENNETTS AQUAGEEM CREAM",
+   "price": 59.99
+  },
+  {
+   "name": "LOVIES BABY POWDER",
+   "price": 69.99
+  },
+  {
+   "name": "LOVIES PREMIUM DISPOSABLE NAPPIES",
+   "price": 259.99
+  },
+  {
+   "name": "LISTERINE MOUTHWASH",
+   "price": 89.99
+  },
+  {
+   "name": "DETTOL BATH SOAP",
+   "price": 16.99
+  },
+  {
+   "name": "HOBBY HAND WASH",
+   "price": 24.99
+  },
+  {
+   "name": "DAY BY DAY SHOWER GEL",
+   "price": 39.99
+  },
+  {
+   "name": "HYGIENE ANTISEPTIC LIQUID",
+   "price": 72.99
+  },
+  {
+   "name": "ORGANIC BOOT EXTRA STRENGTH RELAXER KIT",
+   "price": 109.99
+  },
+  {
+   "name": "ROMANO KILL-ON FOR MEN",
+   "price": 39.99
+  },
+  {
+   "name": "LENTHERIC DEODORANT",
+   "price": 49.99
+  },
+  {
+   "name": "REXONA SHIELD DEODORANT",
+   "price": 59.99
+  },
+  {
+   "name": "OH SO HEAVENLY BODY SPRAY",
+   "price": 37.99
+  },
+  {
+   "name": "DETTOL WET WIPES",
+   "price": 39.99
+  },
+  {
+   "name": "VASELINE BLUE SEAL PETROLEUM JELLY",
+   "price": 49.99
+  },
+  {
+   "name": "DERMA MOISTURISING CREAM",
+   "price": 29.99
+  },
+  {
+   "name": "YARDLEY BODY LOTION",
+   "price": 59.99
+  },
+  {
+   "name": "VASELINE BODY CREAM/LOTION",
+   "price": 84.99
+  },
+  {
+   "name": "COLGATE TRIPLE ACTION TOOTHPASTE",
+   "price": 28.99
+  },
+  {
+   "name": "KOTEX SANITARY PADS",
+   "price": 24.99
+  },
+  {
+   "name": "KOTEX TAMPOWS",
+   "price": 44.99
+  },
+  {
+   "name": "KOTEX PANTYLINERS",
+   "price": 24.99
+  }
+ ]
+}

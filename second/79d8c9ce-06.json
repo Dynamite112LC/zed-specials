@@ -1,0 +1,135 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-28",
+ "seconds": 110,
+ "items": [
+  {
+   "name": "ROYAL CIRCLE WHISKY & COLA",
+   "price": 100
+  },
+  {
+   "name": "CHIKUKU SUPER ORIGINAL/ BANANA FLAVOUR",
+   "price": 23
+  },
+  {
+   "name": "CORONA EXTRA BEER",
+   "price": 199
+  },
+  {
+   "name": "CASTLE LITE BEER",
+   "price": 119
+  },
+  {
+   "name": "HUNTER'S GOLD",
+   "price": 179
+  },
+  {
+   "name": "FLYING FISH",
+   "price": 154
+  },
+  {
+   "name": "HEINEKEN BEER",
+   "price": 189
+  },
+  {
+   "name": "CHAMBERLAIN SPARKLING WINE",
+   "price": 119
+  },
+  {
+   "name": "PAPILLON SPARKLING WINE",
+   "price": 124
+  },
+  {
+   "name": "J.C. LE ROUX SPARKLING WINE",
+   "price": 129
+  },
+  {
+   "name": "NIEDERBURG WINE",
+   "price": 219
+  },
+  {
+   "name": "DROSTOF HOF WINE",
+   "price": 139
+  },
+  {
+   "name": "BONNE ESPERANCE",
+   "price": 180
+  },
+  {
+   "name": "WILD AFRICA",
+   "price": 279
+  },
+  {
+   "name": "AMARULA CREAM LIQUEUR",
+   "price": 289
+  },
+  {
+   "name": "OLD BUCK DRY GIN",
+   "price": 179
+  },
+  {
+   "name": "AMARULA PREMIUM AFRICAN GIN",
+   "price": 399
+  },
+  {
+   "name": "BELGRAVIA GIN",
+   "price": 159
+  },
+  {
+   "name": "GORDON'S LONDON DRY GIN",
+   "price": 169
+  },
+  {
+   "name": "TIGER EYE RUM",
+   "price": 139
+  },
+  {
+   "name": "OLMECA SILVER TEQUILA",
+   "price": 599
+  },
+  {
+   "name": "ROYAL CIRCLE WHISKY",
+   "price": 139
+  },
+  {
+   "name": "KUPRIFET EXPORT BRANDY",
+   "price": 179
+  },
+  {
+   "name": "CLAN MACGREGOR WHISKY",
+   "price": 179
+  },
+  {
+   "name": "VAT 69",
+   "price": 269
+  },
+  {
+   "name": "GRANT'S TRIPLE WOOD BLENDED SCOTCH WHISKY",
+   "price": 299
+  },
+  {
+   "name": "JAMESMUN IRISH WHISKY",
+   "price": 489
+  },
+  {
+   "name": "TULLAMORE D.E.W. IRISH WHISKY",
+   "price": 499
+  },
+  {
+   "name": "MONARCH AGED MALT WHISKY",
+   "price": 104
+  },
+  {
+   "name": "JAMESON BLACK BARREL WHISKY",
+   "price": 799
+  },
+  {
+   "name": "MONKEY SHOULDER BLENDED MALT SCOTCH WHISKY",
+   "price": 849
+  },
+  {
+   "name": "GLENFIDDICH 12-YEAR-OLD SINGLE MALT SCOTCH WHISKY",
+   "price": 1399
+  }
+ ]
+}

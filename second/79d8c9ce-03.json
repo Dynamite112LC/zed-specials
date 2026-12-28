@@ -1,0 +1,119 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-28",
+ "seconds": 99,
+ "items": [
+  {
+   "name": "NutraMilk Active",
+   "price": 9.99
+  },
+  {
+   "name": "Mabisi Lacto",
+   "price": 11.99
+  },
+  {
+   "name": "Creambell Full Cream",
+   "price": 11.99
+  },
+  {
+   "name": "Creambell Lacto Mabisi",
+   "price": 62.99
+  },
+  {
+   "name": "Dairy Gold Fresh Milk",
+   "price": 24.0
+  },
+  {
+   "name": "Soy Go!",
+   "price": 8.99
+  },
+  {
+   "name": "Milki",
+   "price": 18.0
+  },
+  {
+   "name": "Creambell Shakerz",
+   "price": 26.0
+  },
+  {
+   "name": "Creambell Thick Yoghurt",
+   "price": 29.99
+  },
+  {
+   "name": "Danone Yoghurt",
+   "price": 49.99
+  },
+  {
+   "name": "Versatile",
+   "price": 129.99
+  },
+  {
+   "name": "Harvest Margarine",
+   "price": 24.99
+  },
+  {
+   "name": "Blue Band Margarine",
+   "price": 49.99
+  },
+  {
+   "name": "Ritebrand Margarine",
+   "price": 80.0
+  },
+  {
+   "name": "Mooi River Butter",
+   "price": 159.99
+  },
+  {
+   "name": "Farmer's Choice Mixed Portions",
+   "price": 309.99
+  },
+  {
+   "name": "Clover Processed Cheese",
+   "price": 39.99
+  },
+  {
+   "name": "Kefalos Cheese",
+   "price": 79.99
+  },
+  {
+   "name": "Clover Feta Style Cheese",
+   "price": 124.99
+  },
+  {
+   "name": "Polar Ice Lollies",
+   "price": 10.0
+  },
+  {
+   "name": "Today Original Puff Pastry",
+   "price": 39.99
+  },
+  {
+   "name": "Carnival Ice Cream",
+   "price": 79.99
+  },
+  {
+   "name": "Goldenlay Mixed Eggs",
+   "price": 89.99
+  },
+  {
+   "name": "Buya Bamba Frozen Potato Chips",
+   "price": 64.99
+  },
+  {
+   "name": "Ritebrand Mixed Vegetables",
+   "price": 69.99
+  },
+  {
+   "name": "Yalelo Zambian Bream",
+   "price": 79.99
+  },
+  {
+   "name": "Yalelo Kariba Bream",
+   "price": 149.99
+  },
+  {
+   "name": "Sea Harvest Frozen Fish Cakes",
+   "price": 99.99
+  }
+ ]
+}

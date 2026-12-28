@@ -1,0 +1,103 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-28",
+ "seconds": 139,
+ "items": [
+  {
+   "name": "FATTI'S & MONI'S SPAGHETTI/MACARONI PASTA 500g EACH",
+   "price": 25.99
+  },
+  {
+   "name": "FRUITOP JUICE ALL VARIANTS 1,5L EACH",
+   "price": 26.99
+  },
+  {
+   "name": "RHODES 100% FRUIT JUICE BLEND ALL VARIANTS 1L EACH",
+   "price": 47.99
+  },
+  {
+   "name": "NESCAFE RICOFFY INSTANT COFFEE ALL VARIANTS 250g EACH",
+   "price": 78.99
+  },
+  {
+   "name": "FIVE ROSES SMOOTH CEYLON BLEND TEA BAGS 107 PER PACK",
+   "price": 99.99
+  },
+  {
+   "name": "CREAMBELL UHT FULL CREAM MILK 500ml EACH",
+   "price": 12.99
+  },
+  {
+   "name": "IT'S WILD! SOY BEVERAGE ALL VARIANTS 1kg EACH",
+   "price": 24.99
+  },
+  {
+   "name": "REINA FULL CREAM MILK POWDER 400g EACH",
+   "price": 99.99
+  },
+  {
+   "name": "NAMA'S FRIED MACARONI PASTA 400g EACH",
+   "price": 14.99
+  },
+  {
+   "name": "GOLDEN GOODNESS SOYA PIECES 400g EACH",
+   "price": 24.99
+  },
+  {
+   "name": "FRESHPIK! JAM ALL VARIANTS 1,2kg EACH",
+   "price": 54.99
+  },
+  {
+   "name": "LEE INSTANT NOODLES ALL VARIANTS 5x70g",
+   "price": 30.0
+  },
+  {
+   "name": "ROYCO MCHUZI MIX 200g + ROBERTSONS RAJAM CURRY POWDER 180g EACH",
+   "price": 47.0
+  },
+  {
+   "name": "LUCKY STAR PILCHARDS ALL VARIANTS 155g EACH",
+   "price": 24.99
+  },
+  {
+   "name": "KOO BAKED BEANS IN TOMATO SAUCE 400g EACH",
+   "price": 26.99
+  },
+  {
+   "name": "BULL BRAND CORNED MEAT 300g EACH",
+   "price": 43.99
+  },
+  {
+   "name": "CHEEKY CHILLI SAUCE ALL VARIANTS 200ml EACH",
+   "price": 29.99
+  },
+  {
+   "name": "FRESHPIK! TOMATO SAUCE ALL VARIANTS 2x375ml",
+   "price": 30.0
+  },
+  {
+   "name": "NOLA MAYONNAISE ALL VARIANTS 730g/750g EACH",
+   "price": 63.99
+  },
+  {
+   "name": "D'ITE PURE COOKING OIL 2L EACH",
+   "price": 96.99
+  },
+  {
+   "name": "SNOWFLAKE EASYMIX ALL VARIANTS 1kg EACH",
+   "price": 69.99
+  },
+  {
+   "name": "ZAMBIA'S FRIEZE VITUMBUWA FLOUR 2,5kg EACH",
+   "price": 49.99
+  },
+  {
+   "name": "BIGTREE CORN FLOUR 500g OR BIGTREE CASTER SUGAR 500g OR BIGTREE ICING SUGAR 500g OR BIGTREE CUSTARD POWDER 300g OR BIGTREE BAKING POWDER 100g",
+   "price": 80.0
+  },
+  {
+   "name": "SILA BASMATI RICE 5kg EACH",
+   "price": 244.99
+  }
+ ]
+}
