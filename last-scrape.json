@@ -55,7 +55,7 @@
   ]
  },
  "picknpay": {
-  "at": "2026-12-28",
+  "at": "2026-12-29",
   "catalogues": [
    {
     "id": "picknpay-pnp-m-back-to-school",
@@ -86,44 +86,44 @@
   ]
  },
  "game": {
-  "at": "2026-12-28",
+  "at": "2026-12-29",
   "catalogues": [
    {
-    "id": "game-105873",
+    "id": "game-106238",
     "retailer": "game",
-    "title": "Big Festive Energy",
+    "title": "Back To School",
     "sourceUrl": "http://www.game.co.zm/promotions/promotions",
-    "coverUrl": "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942278702-p01-cropped.jpg.900x10000_q76.jpg",
-    "validFrom": "2026-12-03T00:00:00.000",
-    "validTo": "2026-12-28T00:00:00.000",
+    "coverUrl": "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797011793623-p01-cropped.jpg.900x10000_q76.jpg",
+    "validFrom": "2026-12-02T00:00:00.000",
+    "validTo": "2026-12-09T00:00:00.000",
     "stores": "All Game Zambia stores",
     "viewImageUrls": [
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942278702-p01-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942356902-p02-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942473128-p03-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942784173-p04-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942962593-p05-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943235203-p06-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943603117-p07-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943717060-p08-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943866043-p09-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794944032402-p10-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794944118833-p11-cropped.jpg.1240x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794944183041-p12-cropped.jpg.1240x10000_q90.webp"
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797011793623-p01-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190559635-p02-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190635144-p03-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190671382-p04-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190712151-p05-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190862146-p06-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190900138-p07-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190950820-p08-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190991610-p09-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797191028145-p10-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797191096465-p11-cropped.jpg.1240x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797191176584-p12-cropped.jpg.1240x10000_q90.webp"
     ],
     "ocrImageUrls": [
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942278702-p01-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942356902-p02-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942473128-p03-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942784173-p04-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794942962593-p05-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943235203-p06-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943603117-p07-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943717060-p08-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794943866043-p09-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794944032402-p10-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794944118833-p11-cropped.jpg.2400x10000_q90.webp",
-     "https://media.guzzle.co.za/thumbnails/catalogue-pages/105873/1794944183041-p12-cropped.jpg.2400x10000_q90.webp"
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797011793623-p01-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190559635-p02-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190635144-p03-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190671382-p04-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190712151-p05-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190862146-p06-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190900138-p07-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190950820-p08-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797190991610-p09-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797191028145-p10-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797191096465-p11-cropped.jpg.2400x10000_q90.webp",
+     "https://media.guzzle.co.za/thumbnails/catalogue-pages/106238/1797191176584-p12-cropped.jpg.2400x10000_q90.webp"
     ],
     "pdfUrl": null
    }
