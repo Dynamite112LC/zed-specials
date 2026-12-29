@@ -1,0 +1,40 @@
+{
+ "items": {
+  "K1.00 or K74.99 Deli Whiteboard Markers & Eraser Set 5-piece": {
+   "price": 74.99,
+   "quantity": 1,
+   "name": "Deli Whiteboard Markers & Eraser Set 5-piece",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K29.00 Deli 3int Graphite Pen- Piece": {
+   "price": 29.99,
+   "quantity": 1,
+   "name": "Deli 3in1 Graphite Pencil Set 3-Piece Per Set",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K32.99 or K32.00 Wodl Ler-pyons Deli Color Wow 12": {
+   "price": 32.99,
+   "quantity": 1,
+   "name": "Deli Color Wow Wood-Free Pencil Crayons 12 per Pack",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K39.99 or K39.00 Bic Velocity Medium Black Pen": {
+   "price": 39.99,
+   "quantity": 1,
+   "name": "Bic Velocity Medium Black Pen",
+   "read": "2026-12-29",
+   "seconds": 12
+  },
+  "K39.99 or K39.00 0.5mm Black & Blue Gel Pens 3": {
+   "price": 39.99,
+   "quantity": 3,
+   "name": "0.5mm Black & Blue Gel Pens 3",
+   "read": "2026-12-29",
+   "seconds": 15
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K7.50 Chocolate or Vanilla Doughnuts (2 for K15)": {
+   "price": 15,
+   "quantity": 2,
+   "name": "Chocolate or Vanilla Doughnuts",
+   "read": "2026-12-29",
+   "seconds": 13
+  },
+  "K55.00 Beef or Chicken Burger + Portion of Chips + 330ml Coca-cola": {
+   "price": 55,
+   "quantity": 1,
+   "name": "Beef or Chicken Burger + Portion of Chips + 330ml Coca-cola",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K280.00 Whole Rotisserie Chicken + 6 Rolls + Coleslaw 200g + 2 Litre Coca-cola": {
+   "price": 280,
+   "quantity": 1,
+   "name": "Whole Rotisserie Chicken + 6 Rolls + Coleslaw 200g + 2 Litre Coca-cola",
+   "read": "2026-12-29",
+   "seconds": 18
+  },
+  "K129.00 Chocolate or Vanilla Dessert Topping Cake": {
+   "price": 129,
+   "quantity": 1,
+   "name": "Chocolate or Vanilla Dessert Topping Cake",
+   "read": "2026-12-29",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

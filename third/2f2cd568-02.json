@@ -1,0 +1,33 @@
+{
+ "items": {
+  "K29.99 or K29.00 Deli Stick Up Glue Stick 15g": {
+   "price": 29.99,
+   "quantity": 1,
+   "name": "Deli Stick Up Glue Stick 15g",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K159.00 or K59.99 Bostik Prestik Wallet 100g": {
+   "price": 59.99,
+   "quantity": 1,
+   "name": "Bostik Prestik Wallet 100g",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K99.99 or K99.00 Butterfly a2 Bright Board Prol L S Y Pak": {
+   "price": 99.99,
+   "quantity": 5,
+   "name": "Butterfly A2 Bright Board Project Roll 5 per Pack",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K66.99 or K99.99 Bic Tipp-ex Micro Tape Twist Cor Ctape 8m": {
+   "price": 99.99,
+   "quantity": 1,
+   "name": "BIC TIPP-EX MICRO TAPE TWIST CORRECTION TAPE",
+   "read": "2026-12-29",
+   "seconds": 16
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K24.99 or K24.10 Maxi Super Sanitary Pads Kotex with Wings": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Kotex Maxi Super Sanitary Pads with Wings",
+   "read": "2026-12-29",
+   "seconds": 13
+  },
+  "K49.99 or K49.16 Kotex Tampons Assorted": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Kotex Tampons Assorted",
+   "read": "2026-12-29",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

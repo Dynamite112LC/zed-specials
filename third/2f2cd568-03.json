@@ -1,0 +1,117 @@
+{
+ "items": {
+  "K99.99 or K99.00 Mondi Rotatrim 4 Copy Paper 500 Sheets": {
+   "price": 99.99,
+   "quantity": 1,
+   "name": "Mondi Rotatrim 4 Copy Paper 500 Sheets",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K18.99 Sob1 a5 Lined Hardcover Book 192 Pages": {
+   "price": 18.99,
+   "quantity": 1,
+   "name": "Sob1 a5 Lined Hardcover Book 192 Pages",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K22.99 Lila Premium Aslined Hardcover Book 192 Pageseach": {
+   "price": 22.99,
+   "quantity": 1,
+   "name": "Lila Premium A5 Lined Hardcover Book 192 Pages Each",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K12.99 Sobi A4 Lined Exercise Book Assorted 80 Pages": {
+   "price": 12.99,
+   "quantity": 1,
+   "name": "Sobi A4 Lined Exercise Book Assorted 80 Pages",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K12.99 Lila A4 Lined Hardcover Book 96 Pages": {
+   "price": 12.99,
+   "quantity": 1,
+   "name": "Lila A4 Lined Hardcover Book 96 Pages",
+   "read": "2026-12-29",
+   "seconds": 13
+  },
+  "K24.00 or K1699.00 Lila Premium A4 Lined Hardcover Book 96 Pages": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Lila Premium A4 Lined Hardcover Book 96 Pages",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K26.99 Sobi A4 Punched Examination Pad 80 Sheets": {
+   "price": 26.99,
+   "quantity": 1,
+   "name": "Sobi A4 Punched Examination Pad 80 Sheets",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K28.99 Sobi A4 Executive Pad 80 Pages": {
+   "price": 28.99,
+   "quantity": 1,
+   "name": "Sobi A4 Executive Pad 80 Pages",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K39.99 Croxley A4 Exercise Book 72 Pages": {
+   "price": 39.99,
+   "quantity": 1,
+   "name": "Croxley A4 Exercise Book 72 Pages",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K39.99 Scholar A4 Hardcover Counter Book 19s Peg": {
+   "price": 199.99,
+   "quantity": 1,
+   "name": "Scholar A4 Hardcover Counter Book 19s Peg",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K49.99 Deli A4 Sketch Book 40 Sheets": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Deli A4 Sketch Book 40 Sheets",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K10.00 Unprinted Pastel Board": {
+   "price": 28.99,
+   "quantity": 1,
+   "name": "Unprinted Pastel Board",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K39.99 Croxley A4 Multicoloured Pastel Unprinted File Dividers Assorted 10": {
+   "price": 39.99,
+   "quantity": 1,
+   "name": "Croxley A4 Multicoloured Pastel Unprinted File Dividers Assorted 10",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K49.99 Croxley Transucent Envelopes Assorted": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Croxley Translucent Envelopes Assorted",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K49.99 Premier Flip File A4 Filing Sleeves 25 Pockets": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Premier Flip File A4 Filing Sleeves 25 Pockets",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K59.99 Alpha Display Book 30 Pockets": {
+   "price": 59.99,
+   "quantity": 1,
+   "name": "Alpha Display Book 30 Pockets",
+   "read": "2026-12-29",
+   "seconds": 14
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

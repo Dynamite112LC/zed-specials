@@ -1,0 +1,19 @@
+{
+ "items": {
+  "K1.00 or K169.99 Maxplus Game Pencil Pouch Assorted": {
+   "price": 169.99,
+   "quantity": 1,
+   "name": "Maxplus Game Pencil Pouch Assorted",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K129.99 or K129.00 School Mix Doodle Pencil Bag Assorted": {
+   "price": 129.99,
+   "quantity": 1,
+   "name": "School Mix Doodle Pencil Bag Assorted",
+   "read": "2026-12-29",
+   "seconds": 17
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

@@ -1,0 +1,110 @@
+{
+ "items": {
+  "K12.99 Plastic Golden Blue Strawom W Ach 700ml": {
+   "price": 12.99,
+   "quantity": 1,
+   "name": "Plastic Golden Blue Straw Cup 700ml Each",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K79.99 Gigantic Drinking Bottle Assorted 2L": {
+   "price": 79.99,
+   "quantity": 1,
+   "name": "Gigantic Drinking Bottle Assorted 2L",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K24.99 or K24.00 Nuware Lunch Mate Lunch Box A Aeagh": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Nuware Lunch Mate Lunch Box",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K44.99 Cenplast Large Lunch Box Assorted 1.6L": {
+   "price": 44.99,
+   "quantity": 1,
+   "name": "Cenplast Large Lunch Box Assorted 1.6L",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K44.99 Cascade Lunch Box & Bottle Set Assorted 2-piece": {
+   "price": 44.99,
+   "quantity": 2,
+   "name": "Cascade Lunch Box & Bottle Set Assorted 2-piece",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K64.99 Cascade 2-division Lunch Box Assorted": {
+   "price": 64.99,
+   "quantity": 1,
+   "name": "Cascade 2-division Lunch Box Assorted",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K79.99 Home Discovery Clip Lock Lunch Box & Bottle Set Assorted 2-piece": {
+   "price": 79.99,
+   "quantity": 1,
+   "name": "Home Discovery Clip Lock Lunch Box & Bottle Set Assorted 2-piece",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K79.99 Locknstore Click in Lunch Box & Bottle Set s00ml Assorted 500ml 2-piece": {
+   "price": 79.99,
+   "quantity": 1,
+   "name": "Locknstore Click in Lunch Box & Bottle Set s00ml Assorted 500ml 2-piece",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K179.99 Maxplus Girls'/boys' Chaager Lunch Box Assorted": {
+   "price": 179.99,
+   "quantity": 1,
+   "name": "Maxplus Girls'/boys' Chaager Lunch Box Assorted",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K289.99 Maxplus Kids-silicone Lunch Box": {
+   "price": 289.99,
+   "quantity": 1,
+   "name": "Maxplus Kids-silicone Lunch Box",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K28.99 Maxplus Stainless Steel Lunch Box": {
+   "price": 289.99,
+   "quantity": 1,
+   "name": "Maxplus Stainless Steel Lunch Box",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K379.99 Maxplus Airtight Lunch Box Carrier Bag 4-piece": {
+   "price": 379.99,
+   "quantity": 1,
+   "name": "Maxplus Airtight Lunch Box Carrier Bag 4-piece",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K22.99 Alplas Sipper Bottle Assorted 350ml": {
+   "price": 22.99,
+   "quantity": 1,
+   "name": "Alplas Sipper Bottle Assorted 350ml",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K29.99 Hydrohero Worded Bottle Assorted 500ml": {
+   "price": 29.99,
+   "quantity": 1,
+   "name": "Hydrohero Worded Bottle Assorted 500ml",
+   "read": "2026-12-29",
+   "seconds": 15
+  },
+  "K49.99 Flipcap Bottle Hydrohero Assorted 750ml": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Flipcap Bottle Hydrohero Assorted 750ml",
+   "read": "2026-12-29",
+   "seconds": 15
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

@@ -1,0 +1,26 @@
+{
+ "items": {
+  "K144.99 or K144.00 Golden Grain Narnonrie 5kg": {
+   "price": 144.99,
+   "quantity": 1,
+   "name": "Golden Grain Narnonrie 5kg",
+   "read": "2026-12-29",
+   "seconds": 14
+  },
+  "K159.00 Yasha Luxury Compact 2plbr Rh Tues 18": {
+   "price": 159.99,
+   "quantity": 1,
+   "name": "Yasha Luxury Compact 2-Ply Bathroom Tissues 18 Pack",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K15.99 or K159.99 Colourful Kids' Backpack Assorted 30cm": {
+   "price": 159.99,
+   "quantity": 1,
+   "name": "Colourful Kids' Backpack Assorted 30cm",
+   "read": "2026-12-29",
+   "seconds": 15
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}
