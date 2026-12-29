@@ -1,0 +1,68 @@
+{
+ "items": {
+  "K620.00 or K3900.00 650 W Angle Grinder 115mm (HG-655)": {
+   "price": 620,
+   "quantity": 1,
+   "name": "650 W Angle Grinder 115mm (HG-655)",
+   "read": "2026-12-29",
+   "seconds": 18
+  },
+  "K3900.00 or K620.00 18 V Impact Cordless Drill Plus Battery (GSB183)": {
+   "price": 3900,
+   "quantity": 1,
+   "name": "18 V Impact Cordless Drill PLUS Battery (GSB183)",
+   "read": "2026-12-29",
+   "seconds": 20
+  },
+  "K350.00 Powrfix 5L Powa Coat Waterproofer Black": {
+   "price": 350,
+   "quantity": 1,
+   "name": "Powrfix 5L Powa Coat Waterproofer Black",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K120.00 or K350.00 Powafix Waterproofing Membrane 250 mm x 10 m": {
+   "price": 120,
+   "quantity": 1,
+   "name": "Powafix Waterproofing Membrane 250 mm x 10 m",
+   "read": "2026-12-29",
+   "seconds": 20
+  },
+  "K189.00 or K6500.00 Rechargeable LED Lantern e27 LED Rechargeable Bulb": {
+   "price": 189,
+   "quantity": 1,
+   "name": "E27 LED Rechargeable Bulb",
+   "read": "2026-12-29",
+   "seconds": 18
+  },
+  "K6500.00 Trimtech 2200 W Electric Lawnmower": {
+   "price": 6500,
+   "quantity": 1,
+   "name": "Trimtech 2200 W Electric Lawnmower",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K38.00 or K189.00 Eurolux 6 W A60 Classic Core Bulb": {
+   "price": 38,
+   "quantity": 1,
+   "name": "Eurolux 6 W A60 Classic Core Bulb",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K620.00 or K180.00 Tool Basics 39-Piece Household Tool Kit": {
+   "price": 620,
+   "quantity": 1,
+   "name": "Tool Basics 39-Piece Household Tool Kit",
+   "read": "2026-12-29",
+   "seconds": 18
+  },
+  "K180.00 or K620.00 300 mm Hacksaw (SMM8012)": {
+   "price": 180,
+   "quantity": 1,
+   "name": "300 mm Hacksaw (SMM8012)",
+   "read": "2026-12-29",
+   "seconds": 21
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

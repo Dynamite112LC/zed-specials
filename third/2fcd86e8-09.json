@@ -1,0 +1,82 @@
+{
+ "items": {
+  "K1999.90 or K1999.00 Canon Pixma TS3640 3-in-1 Printer": {
+   "price": 1999,
+   "quantity": 1,
+   "name": "Canon Pixma TS3640 3-in-1 Printer",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K159.90 or K159.00 Typek A4 White Paper 500-Sheet Ream": {
+   "price": 159,
+   "quantity": 1,
+   "name": "Typek A4 White Paper 500-Sheet Ream",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K11799.00 or K1179.90 Samsung Galaxy A18 128GB Smartphone": {
+   "price": 11799,
+   "quantity": 1,
+   "name": "Samsung Galaxy A18 128GB Smartphone",
+   "read": "2026-12-29",
+   "seconds": 18
+  },
+  "K5199.90 or K5199.00 Canon Pixma G3470 3-in-1 Colour Printer": {
+   "price": 5199,
+   "quantity": 1,
+   "name": "Canon Pixma G3470 3-in-1 Colour Printer",
+   "read": "2026-12-29",
+   "seconds": 20
+  },
+  "K7499.90 or K7499.00 Epson EcoTank L3250 3-in-1 Ink Tank Colour Printer": {
+   "price": 7499,
+   "quantity": 1,
+   "name": "Epson EcoTank L3250 3-in-1 Ink Tank Colour Printer",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K7499.90 or K7499.00 Smart Tank 581All-in-One Colour Printer": {
+   "price": 7499,
+   "quantity": 1,
+   "name": "Smart Tank 581 All-in-One Colour Printer",
+   "read": "2026-12-29",
+   "seconds": 17
+  },
+  "K12699.00 or K1269.90 Samsung Galaxy A37 5G 256GB Smartphone": {
+   "price": 12699,
+   "quantity": 1,
+   "name": "Samsung Galaxy A37 5G 256GB Smartphone",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K999.90 or K999.00 Elite Wireless Bluetooth Keyboard (WX-KB104)": {
+   "price": 999,
+   "quantity": 1,
+   "name": "Elite Wireless Bluetooth Keyboard (WX-KB104)",
+   "read": "2026-12-29",
+   "seconds": 16
+  },
+  "K10999.90 or K10999.00 Exceed Your Visión EcoTank L5290 4-in-1 Ink Tank Colour Printer": {
+   "price": 10999,
+   "quantity": 1,
+   "name": "Exceed Your Visión EcoTank L5290 4-in-1 Ink Tank Colour Printer",
+   "read": "2026-12-29",
+   "seconds": 22
+  },
+  "K16499.00 or K1649.90 Lenovo. Slim 3 AMD Ryzen 3 Laptop": {
+   "price": 16499,
+   "quantity": 1,
+   "name": "Lenovo Slim 3 AMD Ryzen 3 Laptop",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K13299.00 or K1329.90 Samsung Galaxy A57 5G 256GB Smartphone": {
+   "price": 1329,
+   "quantity": 1,
+   "name": "Samsung Galaxy A57 5G 256GB Smartphone",
+   "read": "2026-12-29",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

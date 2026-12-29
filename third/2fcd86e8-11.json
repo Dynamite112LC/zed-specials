@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K349.00 or K490.00 Slam 4-Player Badminton Set": {
+   "price": 490,
+   "quantity": 1,
+   "name": "Slam 4-Player Badminton Set",
+   "read": "2026-12-29",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

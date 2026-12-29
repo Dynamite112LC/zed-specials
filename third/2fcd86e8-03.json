@@ -1,0 +1,124 @@
+{
+ "items": {
+  "K39.99 Bakers Eet-Sum-Mor Biscuits 200g Assorted": {
+   "price": 39.99,
+   "quantity": 1,
+   "name": "Bakers Eet-Sum-Mor Biscuits 200g Assorted",
+   "read": "2026-12-29",
+   "seconds": 21
+  },
+  "K44.99 Bakers Tennis Biscuits 200g Assorted": {
+   "price": 44.99,
+   "quantity": 1,
+   "name": "Bakers Tennis Biscuits 200 g Assorted",
+   "read": "2026-12-29",
+   "seconds": 18
+  },
+  "K29.99 Amazon Crembos Biscuits 75g Assorted": {
+   "price": 29.99,
+   "quantity": 5,
+   "name": "Amazon Crembos Biscuits 75 g Assorted",
+   "read": "2026-12-29",
+   "seconds": 20
+  },
+  "K26.99 Fantacy Chocolate Eclairs 100s": {
+   "price": 26.99,
+   "quantity": 1,
+   "name": "Fantacy Chocolate Eclairs 100s",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K22.99 Bakers Topper Creams Biscuits 125g Assorted": {
+   "price": 22.99,
+   "quantity": 1,
+   "name": "Bakers Topper Creams Biscuits 125g Assorted",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K34.99 Bakers Blue Label Marie Biscuits 200g Assorted": {
+   "price": 34.99,
+   "quantity": 1,
+   "name": "Bakers Blue Label Marie Biscuits 200g Assorted",
+   "read": "2026-12-29",
+   "seconds": 21
+  },
+  "K69.99 Schweppes Mazoe Cordial Crush 2L Assorted": {
+   "price": 69.99,
+   "quantity": 1,
+   "name": "Schweppes Mazoe Cordial Crush 2L Assorted",
+   "read": "2026-12-29",
+   "seconds": 20
+  },
+  "K10.99 Soft Drink Plastic Bottle 500ml Assorted": {
+   "price": 10.99,
+   "quantity": 1,
+   "name": "Soft Drink Plastic Bottle 500 ml Assorted",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K39.99 Fruitree 40% Fruit Nectar Blend 1L Assorted": {
+   "price": 39.99,
+   "quantity": 1,
+   "name": "Fruitree 40% Fruit Nectar Blend 1L Assorted",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K44.99 Vatra Mineral Water 500ml": {
+   "price": 44.99,
+   "quantity": 12,
+   "name": "Vatra Mineral Water 500ml",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K13.99 Kung FU Energy Drink 500ml": {
+   "price": 13.99,
+   "quantity": 1,
+   "name": "Kung FU Energy Drink 500 ml",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K12.99 Amazon Candy 125g Assorted": {
+   "price": 12.99,
+   "quantity": 1,
+   "name": "Amazon Candy 125 g Assorted",
+   "read": "2026-12-29",
+   "seconds": 18
+  },
+  "K24.99 Baumann's Marie Biscuits 150g": {
+   "price": 24.99,
+   "quantity": 1,
+   "name": "Baumann's Marie Biscuits 150 g",
+   "read": "2026-12-29",
+   "seconds": 20
+  },
+  "K29.99 Manhattan Sweet Packets 125g Assorted": {
+   "price": 29.99,
+   "quantity": 1,
+   "name": "Manhattan Sweet Packets 125g Assorted",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K49.99 Cadbury Dairy Milk Chocolate Slab 150g Assorted": {
+   "price": 49.99,
+   "quantity": 1,
+   "name": "Cadbury Dairy Milk Chocolate Slab 150g Assorted",
+   "read": "2026-12-29",
+   "seconds": 20
+  },
+  "K22.99 Chelsea Butter Morr Biscuits 150g": {
+   "price": 22.99,
+   "quantity": 1,
+   "name": "Chelsea Butter Morr Biscuits 150 g",
+   "read": "2026-12-29",
+   "seconds": 19
+  },
+  "K34.99 Manhattan Pink & White Marshmallows 150g": {
+   "price": 34.99,
+   "quantity": 1,
+   "name": "Manhattan Pink & White Marshmallows 150 g",
+   "read": "2026-12-29",
+   "seconds": 18
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

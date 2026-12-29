@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K349.00 or K344.00 Logik 15 cm USB Desk Fan (lsuf-150)": {
+   "price": 349,
+   "quantity": 1,
+   "name": "Logik 15 cm USB Desk Fan (LSUF-150)",
+   "read": "2026-12-29",
+   "seconds": 19
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

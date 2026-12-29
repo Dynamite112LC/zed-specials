@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K127.99 or K127.66 Brutal Fruit Ruby Apple Spritzer NRBs 6 x275ml": {
+   "price": 127.99,
+   "quantity": 6,
+   "name": "Brutal Fruit Ruby Apple Spritzer NRBs 6 x275ml",
+   "read": "2026-12-29",
+   "seconds": 20
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}

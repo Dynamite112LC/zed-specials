@@ -1,0 +1,12 @@
+{
+ "items": {
+  "K189.00 or K169.00 Addis 1.6L Bento On-The-Go Lunch Box": {
+   "price": 169,
+   "quantity": 1,
+   "name": "Addis 1.6L Bento On-The-Go Lunch Box",
+   "read": "2026-12-29",
+   "seconds": 17
+  }
+ },
+ "model": "unsloth/Qwen3.5-9B-GGUF:Q4_K_M"
+}
