@@ -1,0 +1,91 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 252,
+ "items": [
+  {
+   "name": "DELUXE CHARACTER RICE SPIDER-MAN/ BARNEY LUNCH BAG ALL VARIANTS 22cmx10cmx5cm EACH",
+   "price": 169.99
+  },
+  {
+   "name": "GOLDEN GRAIN NAKONDE RICE 5kg EACH",
+   "price": 144.99
+  },
+  {
+   "name": "YASHA LUXURY COMPACT 2-Ply BATHROOM TISSUES 18 PER PACK",
+   "price": 159.99
+  },
+  {
+   "name": "SUNLIGHT 5+1 SPRING EDUCATIONS HANDWASH POWDER 5kg + SUNLIGHT BASIN 20L",
+   "price": 224.0
+  },
+  {
+   "name": "COLOURFUL RICE BACKPACK ALL VARIANTS 30cm EACH",
+   "price": 159.99
+  },
+  {
+   "name": "SPIDER-MAN/ BARNEY TODDLER BACKPACK ALL VARIANTS 30cm EACH",
+   "price": 169.99
+  },
+  {
+   "name": "MAXPLUS BOYS' SMALL/ GIRLS' MEDIUM CHARACTER BACKPACK EACH",
+   "price": 299.99
+  },
+  {
+   "name": "BOY'S W19 2008 SCHOOL SHOES SIZES 7/11/12/13 PER PAIR",
+   "price": 299.99
+  },
+  {
+   "name": "GIRLS' W19 2009 SCHOOL SHOES SIZES 7/10/11/13 PER PAIR",
+   "price": 299.99
+  },
+  {
+   "name": "SCHOLAR MAIDS' W19 SCHOOL SHOES SIZES 7/12/13 PER PAIR",
+   "price": 309.99
+  },
+  {
+   "name": "SCHOLAR PRIDE MEDIUM LARGE/ EXTRA LARGE WHITE NYLON GIRLS SCHOOL SOCKS EACH",
+   "price": 29.99
+  },
+  {
+   "name": "YOUTH'S W19 2008 SCHOOL SHOES SIZES 7/12/13 PER PAIR",
+   "price": 309.99
+  },
+  {
+   "name": "SCHOLAR MAIDS' W19 NYLON SCHOOL SHOES SIZES 7/12/13 PER PAIR",
+   "price": 309.99
+  },
+  {
+   "name": "SCHOLAR MAIDS' W19 NYLON SCHOOL SHOES SIZES 7/12/13 PER PAIR",
+   "price": 399.99
+  },
+  {
+   "name": "SCHOLAR ADULT W19 NYLON SCHOOL SHOES SIZES 7/12/13 PER PAIR",
+   "price": 399.99
+  },
+  {
+   "name": "FULLMARKS 4-POCKET SCHOOL BACKPACK ALL VARIANTS 30cm EACH",
+   "price": 299.99
+  },
+  {
+   "name": "EVEREST SHADOW LUXURY ALL VARIANTS 34cm EACH",
+   "price": 339.99
+  },
+  {
+   "name": "FULLMARKS 3-DIVISION BLACK/ NAVY MEDIUM BACKPACK 30cm EACH",
+   "price": 349.99
+  },
+  {
+   "name": "STEELERS' MEDIUM ALL VARIANTS EACH",
+   "price": 549.99
+  },
+  {
+   "name": "FULLMARKS EXTRA LARGE BACKPACK ALL VARIANTS EACH",
+   "price": 529.99
+  },
+  {
+   "name": "BOY'S BRAZILIAN SENIOR BACKPACK ALL VARIANTS 42cmx32cmx13cm EACH",
+   "price": 219.99
+  }
+ ]
+}

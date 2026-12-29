@@ -1,0 +1,47 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 178,
+ "items": [
+  {
+   "name": "Coca-Cola/Fanta/Sprite soft drink each",
+   "price": 24.99
+  },
+  {
+   "name": "Clover full cream/low fat long life milk each",
+   "price": 32.99
+  },
+  {
+   "name": "Rhodes 100% fruit juice blend all variants each",
+   "price": 47.99
+  },
+  {
+   "name": "Douwe Egberts instant coffee all variants each",
+   "price": 399.99
+  },
+  {
+   "name": "Clover salted/unsalted butter each",
+   "price": 159.99
+  },
+  {
+   "name": "Lindt Lindor chocolate all variants each",
+   "price": 359.99
+  },
+  {
+   "name": "Kellogg's corn flakes cereal each",
+   "price": 63.99
+  },
+  {
+   "name": "Simply Nature basmati rice",
+   "price": 234.99
+  },
+  {
+   "name": "Forage and Feast cold extracted extra virgin olive oil each",
+   "price": 499.99
+  },
+  {
+   "name": "Ferrero Rocher chocolates",
+   "price": 359.99
+  }
+ ]
+}

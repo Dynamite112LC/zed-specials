@@ -1,0 +1,111 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 240,
+ "items": [
+  {
+   "name": "Lila A5 Exercise Book All Variants 40 Pages Each",
+   "price": 399
+  },
+  {
+   "name": "Sobi A5 Lined / Lined 3 Squared Exercise Book All Variants 80 Pages Each",
+   "price": 699
+  },
+  {
+   "name": "Lila A5 Lined Exercise Book All Variants 80 Pages Each",
+   "price": 799
+  },
+  {
+   "name": "Sobi A4 80 Page Billed Exercise Book 80 Pages Each",
+   "price": 799
+  },
+  {
+   "name": "Mondi Rotatrim A4 Copy Paper 500 Sheets Per Pack",
+   "price": 9999
+  },
+  {
+   "name": "Lila A5 Lined Hardcover Book 96 Pages Each",
+   "price": 799
+  },
+  {
+   "name": "Lila A5 Lined Hardcover Book 192 Pages Each",
+   "price": 1299
+  },
+  {
+   "name": "Lila Premium Hardcover Book 96 Pages Each",
+   "price": 1699
+  },
+  {
+   "name": "Sobi A5 Lined Hardcover Book 192 Pages Each",
+   "price": 1899
+  },
+  {
+   "name": "Lila Premium A5 Lined Hardcover Book 192 Pages Each",
+   "price": 2299
+  },
+  {
+   "name": "Lila A4 Lined Exercise Book 40 Pages Each",
+   "price": 799
+  },
+  {
+   "name": "Sobi A4 Lined Exercise Book All Variants 80 Pages Each",
+   "price": 1299
+  },
+  {
+   "name": "Lila A5 Lined Exercise Book 80 Pages Each",
+   "price": 1299
+  },
+  {
+   "name": "Lila A4 Lined Exercise Book 80 Pages Each",
+   "price": 1699
+  },
+  {
+   "name": "Lila Premium A5 Lined Hardcover Book 96 Pages Each",
+   "price": 2499
+  },
+  {
+   "name": "Sobi A4 Punched Examination Pad 80 Sheets Each",
+   "price": 2699
+  },
+  {
+   "name": "Sobi A4 Executive Pad 80 Pages Each",
+   "price": 2899
+  },
+  {
+   "name": "Croxley A4 Exercise Book 72 Pages Each",
+   "price": 3999
+  },
+  {
+   "name": "Scholar A4 Hardcover Counter Book 192 Pages Each",
+   "price": 3999
+  },
+  {
+   "name": "Lila Premium A4 Lined Hardcover Book 288 Pages Each",
+   "price": 4299
+  },
+  {
+   "name": "Deli A4 Sketch Book 49 Sheets Each",
+   "price": 4999
+  },
+  {
+   "name": "Croxley A4 Multicoloured Paste Unprinted File Dividers All Variants 10 Per Pack",
+   "price": 3999
+  },
+  {
+   "name": "Croxley Translucent Envelopes All Variants Each",
+   "price": 4999
+  },
+  {
+   "name": "Premier Flip File A4 Filing Sleeves 25 Pockets Each",
+   "price": 4999
+  },
+  {
+   "name": "Alpha Display Book 30 Pockets Each",
+   "price": 5999
+  },
+  {
+   "name": "Donau A4 Blue Lever Arch File Arch",
+   "price": 4699
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 267,
+ "items": [
+  {
+   "name": "STATIONERY TAPE ROLL 1mmx33m EACH",
+   "price": 9.99
+  },
+  {
+   "name": "DELI STICK UP GLUE STICK 15g PER PACK",
+   "price": 29.99
+  },
+  {
+   "name": "BOSTIK PRESTIK WALLET 100g EACH",
+   "price": 59.99
+  },
+  {
+   "name": "BUTTERFLY A2 BRIGHT BOARD PROJECT ROLL 5 PER PACK",
+   "price": 99.99
+  },
+  {
+   "name": "SELLOTAPE CLEAR TAPE 18mmx50m EACH",
+   "price": 49.99
+  },
+  {
+   "name": "STIKI STIK GLUE STICK 22g EACH",
+   "price": 34.99
+  },
+  {
+   "name": "BOSTIK GLUE STICK 25g EACH",
+   "price": 59.99
+  },
+  {
+   "name": "PENGUIN OFFICE GLUE 50ml EACH",
+   "price": 29.99
+  },
+  {
+   "name": "BOSTIK WHITE ART & CRAFT GLUE 100ml EACH",
+   "price": 79.99
+  },
+  {
+   "name": "STAEDTLER MINI CORRECTOR DRY CORRECTION TAPE 5cm EACH",
+   "price": 39.99
+  },
+  {
+   "name": "BIC TIPP-EX RAPID CORRECTION FLUID 20ml EACH",
+   "price": 52.99
+  },
+  {
+   "name": "BIC TIPP-EX SHAKE 'N SQUEEZE CORRECTION PEN 8ml EACH",
+   "price": 99.99
+  },
+  {
+   "name": "BIC TIPP-EX MICRO TAPE TWIST CORRECTION TAPE 8m EACH",
+   "price": 99.99
+  },
+  {
+   "name": "CROXLEY BLUE BORDER LABELS 24 PER PACK",
+   "price": 14.99
+  },
+  {
+   "name": "TOWER WHITE RECTANGULAR SELF-ADHESIVE LABELS 75mmx28mm 120 PER PACK",
+   "price": 49.99
+  },
+  {
+   "name": "OFFICE ACCESSORIES PAPER CLIPS 100 PER PACK",
+   "price": 29.99
+  },
+  {
+   "name": "CROXLEY KINGSTONE BROWN ENVELOPES 25 PER PACK",
+   "price": 59.99
+  },
+  {
+   "name": "CROXLEY BROWN RUBBER BANDS 100g EACH",
+   "price": 69.99
+  },
+  {
+   "name": "MARLIN UNI-FILE A4-T TAB FILE DIVIDERS 16 PER PACK",
+   "price": 79.99
+  },
+  {
+   "name": "ALPHA A4 TREFOL BROWN MASONITE CLIPBOARD EACH",
+   "price": 59.99
+  },
+  {
+   "name": "FREEDOM BROWN KRAFT BOOK WRAP 480mmx1,5m EACH",
+   "price": 7.99
+  },
+  {
+   "name": "FREEDOM POLYTHENE BOOK WRAP 450mmx1,5m EACH",
+   "price": 7.99
+  },
+  {
+   "name": "JIFFY TRANSPARENT STANDARD DUTY PLASTIC BOOK COVERING ROLL 1,8mx480mm EACH",
+   "price": 7.99
+  },
+  {
+   "name": "JIFFY BROWN KRAFT PAPER ROLL 2mx480mm EACH",
+   "price": 6.99
+  },
+  {
+   "name": "JIFFY BROWN KRAFT PAPER ROLL 5mx480mm EACH",
+   "price": 16.99
+  },
+  {
+   "name": "BUTTERFLY SELF-ADHESIVE BOOK COVER CLEAR ROLL 2mx45cm EACH",
+   "price": 24.99
+  },
+  {
+   "name": "JIFFY TRANSPARENT HEAVY DUTY PLASTIC BOOK COVERING ROLL 3mx480mm EACH",
+   "price": 29.99
+  },
+  {
+   "name": "JIFFY A4 TRANSPARENT HEAVY DUTY ADJUSTABLE BOOK COVERS 10 PER PACK",
+   "price": 59.99
+  }
+ ]
+}

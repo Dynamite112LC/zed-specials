@@ -1,0 +1,71 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 196,
+ "items": [
+  {
+   "name": "2027 GUARANTEED",
+   "price": 24.99
+  },
+  {
+   "name": "Mabisi Lacto",
+   "price": 0
+  },
+  {
+   "name": "Cortino Chocolate",
+   "price": 0
+  },
+  {
+   "name": "Cortino Vanilla",
+   "price": 0
+  },
+  {
+   "name": "Zambian Potato Co. Striant Cut Chips",
+   "price": 0
+  },
+  {
+   "name": "Zamchick Mixed Chicken Portions",
+   "price": 0
+  },
+  {
+   "name": "Hinds Spice for Rice",
+   "price": 0
+  },
+  {
+   "name": "Zam Spread Peanut Butter",
+   "price": 0
+  },
+  {
+   "name": "Fruit Top",
+   "price": 0
+  },
+  {
+   "name": "Wholes Red Grape",
+   "price": 0
+  },
+  {
+   "name": "Super Popcorn",
+   "price": 0
+  },
+  {
+   "name": "Lays Potato Chips",
+   "price": 0
+  },
+  {
+   "name": "Cadbury Dairy Milk",
+   "price": 0
+  },
+  {
+   "name": "Shoprite Butchery",
+   "price": 0
+  },
+  {
+   "name": "Hunter's Dry",
+   "price": 0
+  },
+  {
+   "name": "Jameson",
+   "price": 0
+  }
+ ]
+}

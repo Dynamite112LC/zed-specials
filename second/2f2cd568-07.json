@@ -1,0 +1,107 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 255,
+ "items": [
+  {
+   "name": "PLASTIC GOLDEN BLUE STRAW CUP 700ml EACH",
+   "price": 1299
+  },
+  {
+   "name": "CENPLAST CENTILLION SANDWICH LUNCH BOX 800ml EACH",
+   "price": 2499
+  },
+  {
+   "name": "NUWARE LUNCH MATE LUNCH BOX 1,2: ALL VARIANTS EACH",
+   "price": 2499
+  },
+  {
+   "name": "HYDROHERO GIGANTIC DRINKING BOTTLE ALL VARIANTS 2L EACH",
+   "price": 7999
+  },
+  {
+   "name": "CENPLAST LARGE LUNCH BOX & BOTTLE SET ALL VARIANTS 1.6L EACH",
+   "price": 4499
+  },
+  {
+   "name": "CASCADE LUNCH BOX & BOTTLE SET ALL VARIANTS 2-PIECE PER SET",
+   "price": 4499
+  },
+  {
+   "name": "NUWARE EVENING LUNCH BOX 3-PIECE PER SET",
+   "price": 5499
+  },
+  {
+   "name": "CASCADE 7-DIVISION LUNCH BOX ALL VARIANTS EACH",
+   "price": 6499
+  },
+  {
+   "name": "NUWARE CLICK IN LUNCH BOX & BOTTLE SET ALL VARIANTS 500ml 2-PIECE PER SET",
+   "price": 7999
+  },
+  {
+   "name": "LOCKNSTORE 3-DIVISION LUNCH BOX EACH",
+   "price": 10999
+  },
+  {
+   "name": "LOCKNSTORE HINGED COMPARTMENT LUNCH BOX ALL VARIANTS EACH",
+   "price": 11499
+  },
+  {
+   "name": "MAXPLUS GIRLS / BOYS CHARACTER LUNCH BOX ALL VARIANTS EACH",
+   "price": 17999
+  },
+  {
+   "name": "MAXPLUS KIDS-SILICONE LUNCH BOX EACH",
+   "price": 28999
+  },
+  {
+   "name": "MAXPLUS STAINLESS STEEL LUNCH BOX EACH",
+   "price": 28999
+  },
+  {
+   "name": "MAXPLUS AIRTIGHT LUNCH BOX CARRIER BAG 4-PIECE PER SET",
+   "price": 37999
+  },
+  {
+   "name": "ALPUS SUPER BOTTLE ALL VARIANTS 350ml EACH",
+   "price": 2299
+  },
+  {
+   "name": "HYDROHERO WOODED BOTTLE ALL VARIANTS 500ml EACH",
+   "price": 2999
+  },
+  {
+   "name": "HYDROHERO SQUEEZE BOTTLE ALL VARIANTS 500ml EACH",
+   "price": 3499
+  },
+  {
+   "name": "HYDROHERO FLIP-UP BOTTLE WITH STRAP ALL VARIANTS 750ml EACH",
+   "price": 4999
+  },
+  {
+   "name": "STAINLESS STEEL LID BOTTLE WITH STRAP ALL VARIANTS 450ml EACH",
+   "price": 5499
+  },
+  {
+   "name": "HYDROHERO BOTTLE WITH STRAP ALL VARIANTS EACH",
+   "price": 5999
+  },
+  {
+   "name": "CASCADE SPORTS BOTTLE ALL VARIANTS 750ml EACH",
+   "price": 6499
+  },
+  {
+   "name": "HYDROHERO CARMOFLAGE SPORT BOTTLE ALL VARIANTS 650ml EACH",
+   "price": 6499
+  },
+  {
+   "name": "RAINBOW BOTTLE WITH STRAP ALL VARIANTS 700ml EACH",
+   "price": 7499
+  },
+  {
+   "name": "HYDROHERO CAP MATT BOTTLE ALL VARIANTS 650ml EACH",
+   "price": 7499
+  }
+ ]
+}

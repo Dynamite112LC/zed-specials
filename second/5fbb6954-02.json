@@ -1,0 +1,183 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 300,
+ "items": [
+  {
+   "name": "BONELESS GAMMON",
+   "price": 198.99
+  },
+  {
+   "name": "STEAKHOUSE CLASSIC SIRLOIN BEEF STEAK",
+   "price": 229.99
+  },
+  {
+   "name": "STEAKHOUSE CLASSIC SIRLOIN BEEF STEAK",
+   "price": 289.99
+  },
+  {
+   "name": "EXTRA LEAN BEEF MINCE",
+   "price": 154.99
+  },
+  {
+   "name": "STEAKHOUSE CLASSIC BEEF SIRLOIN ON THE BONE STEAK",
+   "price": 192.99
+  },
+  {
+   "name": "GOURMET RUMP ROAST",
+   "price": 229.99
+  },
+  {
+   "name": "SMOKED BONE-IN GAMMON ROAST",
+   "price": 189.99
+  },
+  {
+   "name": "RUMP ROAST BEEF",
+   "price": 18.99
+  },
+  {
+   "name": "BROCCOLI & CHEESE SALAD",
+   "price": 25.99
+  },
+  {
+   "name": "DESSERT TRIFLE",
+   "price": 5.99
+  },
+  {
+   "name": "SPAGHETTI BOLONAISE",
+   "price": 6.99
+  },
+  {
+   "name": "MEATBALLS IN GRAVY",
+   "price": 14.99
+  },
+  {
+   "name": "DELI HAM & CHEESE BAGUETTE EACH",
+   "price": 34.99
+  },
+  {
+   "name": "COMBO MEAL PIE & CHIPS EACH",
+   "price": 44.99
+  },
+  {
+   "name": "HAMBURGER & CHIPS EACH",
+   "price": 52.99
+  },
+  {
+   "name": "COMBO MEAL CHICKEN MATEBETO EACH",
+   "price": 54.99
+  },
+  {
+   "name": "FAIRVIEW SOUTH AFRICAN FETA CHEESE EACH",
+   "price": 26.99
+  },
+  {
+   "name": "KEFALOS LAZY DAILY SEMI-HARD CHEESE EACH",
+   "price": 59.99
+  },
+  {
+   "name": "KEFALOS GREEK STYLE MOZZARELLA SEMI-SOFT CHEESE EACH",
+   "price": 79.99
+  },
+  {
+   "name": "FAIRVIEW DAILY FREE CHEDDAR FLAVOURED CHEESE WITH COCONUT OIL EACH",
+   "price": 96.99
+  },
+  {
+   "name": "FAIRVIEW PARMESEAN FLAVOURED DAIRY FREE CHEESE EACH",
+   "price": 96.99
+  },
+  {
+   "name": "LANCEWOOD CHEDDAR CHEESE EACH",
+   "price": 219.99
+  },
+  {
+   "name": "LANCEWOOD FRESH SOUR CREAM EACH",
+   "price": 69.99
+  },
+  {
+   "name": "LANCEWOOD MEDIUM FAT CREAM CHEESE ALL VARIANTS EACH",
+   "price": 79.99
+  },
+  {
+   "name": "CLOVER FETA STYLE CHEESE ALL VARIANTS EACH",
+   "price": 124.99
+  },
+  {
+   "name": "DESSERT TOPPING DOUGHNUT EACH",
+   "price": 9.99
+  },
+  {
+   "name": "GARLIC BREAD EACH",
+   "price": 16.99
+  },
+  {
+   "name": "FARMSTYLE SEED BREAD EACH",
+   "price": 39.99
+  },
+  {
+   "name": "MANGO EACH",
+   "price": 12.99
+  },
+  {
+   "name": "FROOTIES MINI GOLDEN DELICIOUS RED APPLES PER PACK",
+   "price": 39.99
+  },
+  {
+   "name": "CLASS 1 WHITE FRESH RED NECKLINED/DESERT/ YELLOW-CLING PEACHES PER PACK",
+   "price": 59.99
+  },
+  {
+   "name": "FANTASIA BREAD EACH",
+   "price": 49.99
+  },
+  {
+   "name": "FESTIVE LOAF EACH",
+   "price": 49.99
+  },
+  {
+   "name": "ITALIAN BREAD EACH",
+   "price": 59.99
+  },
+  {
+   "name": "LANDROBOT BREAD EACH",
+   "price": 69.99
+  },
+  {
+   "name": "GOLDEN BERRIES EACH",
+   "price": 79.99
+  },
+  {
+   "name": "BLUEBERRIES TUB EACH",
+   "price": 129.99
+  },
+  {
+   "name": "MEDIUM WATERMELON EACH",
+   "price": 99.99
+  },
+  {
+   "name": "RED/BLACK/WHITE SEEDLESS GRAPES EACH",
+   "price": 129.99
+  },
+  {
+   "name": "PANDOS ALMONDS WITH RAISINS EACH",
+   "price": 49.99
+  },
+  {
+   "name": "PANDOS ROASTED & SALTED ALMONDS ALL VARIANTS EACH",
+   "price": 79.99
+  },
+  {
+   "name": "LARGE RED VELVET CAKE EACH",
+   "price": 139.99
+  },
+  {
+   "name": "CHRISTMAS CAKE EACH",
+   "price": 159.99
+  },
+  {
+   "name": "GANACHE CAKE EACH",
+   "price": 179.99
+  }
+ ]
+}

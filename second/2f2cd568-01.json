@@ -1,0 +1,43 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 183,
+ "items": [
+  {
+   "name": "DELI GRAPHITE HB PENCILS 4 PER PACK",
+   "price": 24.99
+  },
+  {
+   "name": "CROXLEY MATHEMATICAL INSTRUMENTS SET 10-PIECE PER SET",
+   "price": 49.99
+  },
+  {
+   "name": "HD PAPER A4 WHITE PREMIUM PAPER 500 SHEETS PER PACK",
+   "price": 89.99
+  },
+  {
+   "name": "BIC CRYSTAL BALL PENS ALL VARIANTS 2 PER PACK",
+   "price": 11.99
+  },
+  {
+   "name": "DELI SCIENTIFIC CALCULATOR EACH",
+   "price": 239.99
+  },
+  {
+   "name": "SOBI AS EXERCISE BOOK ALL VARIANTS 40 PAGES EACH",
+   "price": 3.99
+  },
+  {
+   "name": "LILA A4 LINED HARDCOVER BOOK 192 PAGES EACH",
+   "price": 29.99
+  },
+  {
+   "name": "LILA PREMIUM A4 LINED HARDCOVER BOOK 192 PAGES EACH",
+   "price": 34.99
+  },
+  {
+   "name": "LUNCH TIME PLASTIC LUNCH BOX SET 800ml + 155ml ALL VARIANTS 2-PIECE PER SET",
+   "price": 12.99
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 216,
+ "items": [
+  {
+   "name": "DELI TWIST ME RULER ALL VARIANTS 30cm EACH",
+   "price": 22.99
+  },
+  {
+   "name": "DELI ORBIT DRAFTING COMPASS SET 8-PIECE PER SET",
+   "price": 49.99
+  },
+  {
+   "name": "SHARP ELS31 WH-BK 272 FUNCTIONS SCIENTIFIC CALCULATOR EACH",
+   "price": 399.99
+  },
+  {
+   "name": "BIC BLACK BULLET- TIP MARKER EACH",
+   "price": 17.99
+  },
+  {
+   "name": "DELI CHISEL-TIP PERMANENT MARKER 1.5mm-3mm EACH",
+   "price": 44.99
+  },
+  {
+   "name": "PILOT FRIXION BLACK ROLLERBALL ERASABLE PEN EACH",
+   "price": 69.99
+  },
+  {
+   "name": "DASHING BLACK OFFICE SCISSORS 21cm EACH",
+   "price": 39.99
+  },
+  {
+   "name": "DELI CHISEL-TIP HIGHLIGHTERS 1.5mm 6 PER PACK",
+   "price": 89.99
+  },
+  {
+   "name": "DELI WHITEBOARD CLEANING SET 2-PIECE PER SET",
+   "price": 164.99
+  },
+  {
+   "name": "PENFLEX SHATTERPROOF RULE ALL VARIANTS 30cm EACH",
+   "price": 16.99
+  },
+  {
+   "name": "DELI SCRIBE ERASERS 4 PER PACK",
+   "price": 18.99
+  },
+  {
+   "name": "DELI COLOURED SHARPENERS 1 PER PACK",
+   "price": 22.99
+  },
+  {
+   "name": "SCHOOL BARREL SHARPENERS 1 PER PACK",
+   "price": 39.99
+  },
+  {
+   "name": "DELI CLASSIC TYPE SCISSORS EACH",
+   "price": 27.99
+  },
+  {
+   "name": "DELI SPONGE/BRUSH COVERED-BLADE SCISSORS EACH",
+   "price": 69.99
+  },
+  {
+   "name": "DELI BLACK STAPLER SET 3-PIECE PER SET",
+   "price": 139.99
+  },
+  {
+   "name": "DELI STATIONERY SET 6-PIECE PER SET",
+   "price": 189.99
+  },
+  {
+   "name": "3Y SET SQUARE 40cm PER SET",
+   "price": 159.99
+  }
+ ]
+}

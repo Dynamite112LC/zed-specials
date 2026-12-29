@@ -1,0 +1,127 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 266,
+ "items": [
+  {
+   "name": "DELI 3IN1 GRAPHITE PENCIL SET 3-PIECE PER SET",
+   "price": 29.99
+  },
+  {
+   "name": "SCHOOL YELLOW HB PENCILS 10 PER PACK",
+   "price": 19.99
+  },
+  {
+   "name": "DELI COLOR WOW WOOD-FREE PENCIL CRAYONS 12 PER PACK",
+   "price": 32.99
+  },
+  {
+   "name": "DELI WHITEBOARD MARKERS & ERASER SET 5-PIECE PER SET",
+   "price": 74.99
+  },
+  {
+   "name": "DELI GRAPHITE PENCILS 4 PER PACK",
+   "price": 24.99
+  },
+  {
+   "name": "DELI COLORUN DUAL-COLOUR PENCILS 6 PER PACK",
+   "price": 29.99
+  },
+  {
+   "name": "DELI SCRIBE PENCILS 12 PER PACK",
+   "price": 34.99
+  },
+  {
+   "name": "BIC EVOLUTION 450 HB PENCILS 5 PER PACK",
+   "price": 39.99
+  },
+  {
+   "name": "DELI GRAPHITE HB PENCIL SET 6-PIECE PER SET",
+   "price": 44.99
+  },
+  {
+   "name": "DELI GRAPHITE HB PENCIL SET 7-PIECE PER SET",
+   "price": 44.99
+  },
+  {
+   "name": "DELI GRAPHITE HB PENCILS ALL VARIANTS 12 PER PACK",
+   "price": 54.99
+  },
+  {
+   "name": "DELI SPONGERB GRAPHITE HB PENCILS 4 PER PACK",
+   "price": 89.99
+  },
+  {
+   "name": "SCHOOL MULTICOLOURED LONG COLOURING PENCILS SET 24 PER PACK",
+   "price": 69.99
+  },
+  {
+   "name": "STAEDTLER STATIONERY PENCILS 5-PIECE PER SET",
+   "price": 99.99
+  },
+  {
+   "name": "DELI 2H HB SKETCH PENCILS 12 PER PACK",
+   "price": 139.99
+  },
+  {
+   "name": "BIC ORANGE AND BLACK BALLPOINT PENS 5 PER PACK",
+   "price": 11.99
+  },
+  {
+   "name": "DELI BLACK BALLPOINT PENS 5 PER PACK",
+   "price": 16.99
+  },
+  {
+   "name": "DELI BLUE BALLPOINT PENS 5 PER PACK",
+   "price": 17.99
+  },
+  {
+   "name": "BIC CLIC BLACK/ BLUE BALLPOINT PENS 5 PER PACK",
+   "price": 16.99
+  },
+  {
+   "name": "BIC ORANGE BLUE FIN-POINT BALLPOINT PENS 5 PER PACK",
+   "price": 19.99
+  },
+  {
+   "name": "BIC CRYSTAL BLUE BALLPOINT PENS 3 PER PACK",
+   "price": 16.99
+  },
+  {
+   "name": "DELI 1.0mm BALLPOINT PENS 6 PER PACK",
+   "price": 24.99
+  },
+  {
+   "name": "DELI 3-COLOUR GEL PENS 4 PER PACK",
+   "price": 29.99
+  },
+  {
+   "name": "BIC CRYSTAL XTRA LIFE BALLPOINT PENS 5 PER PACK",
+   "price": 29.99
+  },
+  {
+   "name": "BIC VELOCITY MEDIUM BLACK PEN PACK",
+   "price": 39.99
+  },
+  {
+   "name": "DELI 0.5mm BLACK & BLUE GEL PENS 3 PER PACK",
+   "price": 39.99
+  },
+  {
+   "name": "DELI COLOR WOW ERASABLE SELF-TIPPED PENS 8 PER PACK",
+   "price": 34.99
+  },
+  {
+   "name": "DELI COLOR WOW GLITTER FREE-TIPPED PENS 12 PER PACK",
+   "price": 74.99
+  },
+  {
+   "name": "DELI WAX CRAYONS 12 PER PACK",
+   "price": 49.99
+  },
+  {
+   "name": "SCHOOL WAX & CRAYONS 24 PER PACK",
+   "price": 18.99
+  }
+ ]
+}
