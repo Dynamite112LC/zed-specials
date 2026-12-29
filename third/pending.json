@@ -1,1 +1,646 @@
-[]
+[
+ {
+  "key": "2f2cd568-02",
+  "image": "pages/2f2cd568-02.jpg",
+  "items": [
+   {
+    "id": "K29.99 or K29.00 Deli Stick Up Glue Stick 15g",
+    "name": "Deli Stick Up Glue Stick 15g",
+    "box": [
+     0.1712,
+     0.0,
+     0.3585,
+     0.2636
+    ]
+   },
+   {
+    "id": "K159.00 or K59.99 Bostik Prestik Wallet 100g",
+    "name": "Bostik Prestik Wallet 100g",
+    "box": [
+     0.4063,
+     0.0,
+     0.3585,
+     0.2627
+    ]
+   },
+   {
+    "id": "K99.99 or K99.00 Butterfly a2 Bright Board Prol L S Y Pak",
+    "name": "Butterfly a2 Bright Board Prol L S Y Pak",
+    "box": [
+     0.6728,
+     0.0,
+     0.3272,
+     0.2644
+    ]
+   },
+   {
+    "id": "K66.99 or K99.99 Bic Tipp-ex Micro Tape Twist Cor Ctape 8m",
+    "name": "Bic Tipp-ex Micro Tape Twist Cor Ctape 8m",
+    "box": [
+     0.4083,
+     0.3634,
+     0.3147,
+     0.2355
+    ]
+   }
+  ]
+ },
+ {
+  "key": "2f2cd568-03",
+  "image": "pages/2f2cd568-03.jpg",
+  "items": [
+   {
+    "id": "K99.99 or K99.00 Mondi Rotatrim 4 Copy Paper 500 Sheets",
+    "name": "Mondi Rotatrim 4 Copy Paper 500 Sheets",
+    "box": [
+     0.7002,
+     0.0,
+     0.2998,
+     0.2317
+    ]
+   },
+   {
+    "id": "K18.99 Sob1 a5 Lined Hardcover Book 192 Pages",
+    "name": "Sob1 a5 Lined Hardcover Book 192 Pages",
+    "box": [
+     0.39,
+     0.166,
+     0.3128,
+     0.2325
+    ]
+   },
+   {
+    "id": "K22.99 Lila Premium Aslined Hardcover Book 192 Pageseach",
+    "name": "Lila Premium Aslined Hardcover Book 192 Pageseach",
+    "box": [
+     0.5742,
+     0.2033,
+     0.2847,
+     0.1909
+    ]
+   },
+   {
+    "id": "K12.99 Sobi A4 Lined Exercise Book Assorted 80 Pages",
+    "name": "Sobi A4 Lined Exercise Book Assorted 80 Pages",
+    "box": [
+     0.0,
+     0.3897,
+     0.2566,
+     0.2024
+    ]
+   },
+   {
+    "id": "K12.99 Lila A4 Lined Hardcover Book 96 Pages",
+    "name": "Lila A4 Lined Hardcover Book 96 Pages",
+    "box": [
+     0.1477,
+     0.3884,
+     0.3082,
+     0.2003
+    ]
+   },
+   {
+    "id": "K24.00 or K1699.00 Lila Premium A4 Lined Hardcover Book 96 Pages",
+    "name": "Lila Premium A4 Lined Hardcover Book 96 Pages",
+    "box": [
+     0.5174,
+     0.3791,
+     0.3213,
+     0.2134
+    ]
+   },
+   {
+    "id": "K26.99 Sobi A4 Punched Examination Pad 80 Sheets",
+    "name": "Sobi A4 Punched Examination Pad 80 Sheets",
+    "box": [
+     0.6983,
+     0.36,
+     0.3017,
+     0.2296
+    ]
+   },
+   {
+    "id": "K28.99 Sobi A4 Executive Pad 80 Pages",
+    "name": "Sobi A4 Executive Pad 80 Pages",
+    "box": [
+     0.0,
+     0.5654,
+     0.2651,
+     0.2287
+    ]
+   },
+   {
+    "id": "K39.99 Croxley A4 Exercise Book 72 Pages",
+    "name": "Croxley A4 Exercise Book 72 Pages",
+    "box": [
+     0.1091,
+     0.5701,
+     0.318,
+     0.224
+    ]
+   },
+   {
+    "id": "K39.99 Scholar A4 Hardcover Counter Book 19s Peg",
+    "name": "Scholar A4 Hardcover Counter Book 19s Peg",
+    "box": [
+     0.2933,
+     0.5811,
+     0.3232,
+     0.2117
+    ]
+   },
+   {
+    "id": "K49.99 Deli A4 Sketch Book 40 Sheets",
+    "name": "Deli A4 Sketch Book 40 Sheets",
+    "box": [
+     0.7296,
+     0.6066,
+     0.2704,
+     0.1863
+    ]
+   },
+   {
+    "id": "K10.00 Unprinted Pastel Board",
+    "name": "Unprinted Pastel Board",
+    "box": [
+     0.0,
+     0.6881,
+     0.2351,
+     0.2139
+    ]
+   },
+   {
+    "id": "K39.99 Croxley A4 Multicoloured Pastel Unprinted File Dividers Assorted 10",
+    "name": "Croxley A4 Multicoloured Pastel Unprinted File Dividers Assorted 10",
+    "box": [
+     0.0,
+     0.7526,
+     0.2717,
+     0.2317
+    ]
+   },
+   {
+    "id": "K49.99 Croxley Transucent Envelopes Assorted",
+    "name": "Croxley Transucent Envelopes Assorted",
+    "box": [
+     0.1457,
+     0.7776,
+     0.3121,
+     0.2037
+    ]
+   },
+   {
+    "id": "K49.99 Premier Flip File A4 Filing Sleeves 25 Pockets",
+    "name": "Premier Flip File A4 Filing Sleeves 25 Pockets",
+    "box": [
+     0.3351,
+     0.7772,
+     0.3154,
+     0.2041
+    ]
+   },
+   {
+    "id": "K59.99 Alpha Display Book 30 Pockets",
+    "name": "Alpha Display Book 30 Pockets",
+    "box": [
+     0.5043,
+     0.7505,
+     0.3285,
+     0.2334
+    ]
+   }
+  ]
+ },
+ {
+  "key": "2f2cd568-04",
+  "image": "pages/2f2cd568-04.jpg",
+  "items": [
+   {
+    "id": "K22.99 or K22.00 Deli Twist ME Ruler Assorted 30cm",
+    "name": "Deli Twist ME Ruler Assorted 30cm",
+    "box": [
+     0.0373,
+     0.0,
+     0.3128,
+     0.202
+    ]
+   },
+   {
+    "id": "K39.99 or K39.00 Dashing Black Office Scissors 21cm",
+    "name": "Dashing Black Office Scissors 21cm",
+    "box": [
+     0.0,
+     0.4321,
+     0.3017,
+     0.2703
+    ]
+   },
+   {
+    "id": "K49.99 or K49.00 Deli Orbit Drafting Compass Set B-p Set 8-piece",
+    "name": "Deli Orbit Drafting Compass Set B-p Set 8-piece",
+    "box": [
+     0.3952,
+     0.0089,
+     0.316,
+     0.2758
+    ]
+   },
+   {
+    "id": "K399.00 Sharp el531 Wh-bbk 272 Functions Scientific Clueach",
+    "name": "Sharp el531 Wh-bbk 272 Functions Scientific Clueach",
+    "box": [
+     0.6232,
+     0.0115,
+     0.3768,
+     0.2818
+    ]
+   },
+   {
+    "id": "K17.00 Bicblack Bullet-tip Marker",
+    "name": "Bicblack Bullet-tip Marker",
+    "box": [
+     0.3064,
+     0.2683,
+     0.2886,
+     0.2003
+    ]
+   },
+   {
+    "id": "K189.99 or K189.00 Deli Stationery Set 6-piece",
+    "name": "Deli Stationery Set 6-piece",
+    "box": [
+     0.0216,
+     0.697,
+     0.4023,
+     0.2873
+    ]
+   },
+   {
+    "id": "K27.99 or K27.00 Deliclassic Type Scissors",
+    "name": "Deliclassic Type Scissors",
+    "box": [
+     0.3273,
+     0.7819,
+     0.2827,
+     0.2181
+    ]
+   },
+   {
+    "id": "K15.99 Jy Set Square",
+    "name": "Jy Set Square",
+    "box": [
+     0.7427,
+     0.7908,
+     0.2573,
+     0.2092
+    ]
+   }
+  ]
+ },
+ {
+  "key": "2f2cd568-05",
+  "image": "pages/2f2cd568-05.jpg",
+  "items": [
+   {
+    "id": "K1.00 or K74.99 Deli Whiteboard Markers & Eraser Set 5-piece",
+    "name": "Deli Whiteboard Markers & Eraser Set 5-piece",
+    "box": [
+     0.7224,
+     0.048,
+     0.2631,
+     0.2436
+    ]
+   },
+   {
+    "id": "K29.00 Deli 3int Graphite Pen- Piece",
+    "name": "Deli 3int Graphite Pen- Piece",
+    "box": [
+     0.0,
+     0.0051,
+     0.2893,
+     0.2839
+    ]
+   },
+   {
+    "id": "K32.99 or K32.00 Wodl Ler-pyons Deli Color Wow 12",
+    "name": "Wodl Ler-pyons Deli Color Wow 12",
+    "box": [
+     0.4409,
+     0.0047,
+     0.3239,
+     0.2797
+    ]
+   },
+   {
+    "id": "K39.99 or K39.00 Bic Velocity Medium Black Pen",
+    "name": "Bic Velocity Medium Black Pen",
+    "box": [
+     0.7434,
+     0.66,
+     0.2566,
+     0.2113
+    ]
+   },
+   {
+    "id": "K39.99 or K39.00 0.5mm Black & Blue Gel Pens 3",
+    "name": "0.5mm Black & Blue Gel Pens 3",
+    "box": [
+     0.0,
+     0.7954,
+     0.2455,
+     0.2046
+    ]
+   }
+  ]
+ },
+ {
+  "key": "2f2cd568-06",
+  "image": "pages/2f2cd568-06.jpg",
+  "items": [
+   {
+    "id": "K1.00 or K169.99 Maxplus Game Pencil Pouch Assorted",
+    "name": "Maxplus Game Pencil Pouch Assorted",
+    "box": [
+     0.3652,
+     0.0841,
+     0.288,
+     0.1829
+    ]
+   },
+   {
+    "id": "K129.99 or K129.00 School Mix Doodle Pencil Bag Assorted",
+    "name": "School Mix Doodle Pencil Bag Assorted",
+    "box": [
+     0.0,
+     0.0,
+     0.3331,
+     0.2801
+    ]
+   }
+  ]
+ },
+ {
+  "key": "2f2cd568-07",
+  "image": "pages/2f2cd568-07.jpg",
+  "items": [
+   {
+    "id": "K12.99 Plastic Golden Blue Strawom W Ach 700ml",
+    "name": "Plastic Golden Blue Strawom W Ach 700ml",
+    "box": [
+     0.0,
+     0.0535,
+     0.2893,
+     0.2495
+    ]
+   },
+   {
+    "id": "K79.99 Gigantic Drinking Bottle Assorted 2L",
+    "name": "Gigantic Drinking Bottle Assorted 2L",
+    "box": [
+     0.6663,
+     0.0467,
+     0.3128,
+     0.2593
+    ]
+   },
+   {
+    "id": "K24.99 or K24.00 Nuware Lunch Mate Lunch Box A Aeagh",
+    "name": "Nuware Lunch Mate Lunch Box A Aeagh",
+    "box": [
+     0.4246,
+     0.0221,
+     0.3128,
+     0.2597
+    ]
+   },
+   {
+    "id": "K44.99 Cenplast Large Lunch Box Assorted 1.6L",
+    "name": "Cenplast Large Lunch Box Assorted 1.6L",
+    "box": [
+     0.0,
+     0.2492,
+     0.2756,
+     0.2151
+    ]
+   },
+   {
+    "id": "K44.99 Cascade Lunch Box & Bottle Set Assorted 2-piece",
+    "name": "Cascade Lunch Box & Bottle Set Assorted 2-piece",
+    "box": [
+     0.1895,
+     0.2585,
+     0.3278,
+     0.2058
+    ]
+   },
+   {
+    "id": "K64.99 Cascade 2-division Lunch Box Assorted",
+    "name": "Cascade 2-division Lunch Box Assorted",
+    "box": [
+     0.6767,
+     0.2496,
+     0.3233,
+     0.2177
+    ]
+   },
+   {
+    "id": "K79.99 Home Discovery Clip Lock Lunch Box & Bottle Set Assorted 2-piece",
+    "name": "Home Discovery Clip Lock Lunch Box & Bottle Set Assorted 2-piece",
+    "box": [
+     0.0,
+     0.3752,
+     0.2736,
+     0.2033
+    ]
+   },
+   {
+    "id": "K79.99 Locknstore Click in Lunch Box & Bottle Set s00ml Assorted 500ml 2-piece",
+    "name": "Locknstore Click in Lunch Box & Bottle Set s00ml Assorted 500ml 2-piece",
+    "box": [
+     0.1888,
+     0.3693,
+     0.3448,
+     0.2117
+    ]
+   },
+   {
+    "id": "K179.99 Maxplus Girls'/boys' Chaager Lunch Box Assorted",
+    "name": "Maxplus Girls'/boys' Chaager Lunch Box Assorted",
+    "box": [
+     0.0,
+     0.5009,
+     0.2867,
+     0.2156
+    ]
+   },
+   {
+    "id": "K289.99 Maxplus Kids-silicone Lunch Box",
+    "name": "Maxplus Kids-silicone Lunch Box",
+    "box": [
+     0.2071,
+     0.5013,
+     0.3271,
+     0.21
+    ]
+   },
+   {
+    "id": "K28.99 Maxplus Stainless Steel Lunch Box",
+    "name": "Maxplus Stainless Steel Lunch Box",
+    "box": [
+     0.4142,
+     0.4831,
+     0.333,
+     0.2321
+    ]
+   },
+   {
+    "id": "K379.99 Maxplus Airtight Lunch Box Carrier Bag 4-piece",
+    "name": "Maxplus Airtight Lunch Box Carrier Bag 4-piece",
+    "box": [
+     0.6624,
+     0.5022,
+     0.3376,
+     0.2134
+    ]
+   },
+   {
+    "id": "K22.99 Alplas Sipper Bottle Assorted 350ml",
+    "name": "Alplas Sipper Bottle Assorted 350ml",
+    "box": [
+     0.0,
+     0.6741,
+     0.2475,
+     0.196
+    ]
+   },
+   {
+    "id": "K29.99 Hydrohero Worded Bottle Assorted 500ml",
+    "name": "Hydrohero Worded Bottle Assorted 500ml",
+    "box": [
+     0.1496,
+     0.6893,
+     0.2997,
+     0.1786
+    ]
+   },
+   {
+    "id": "K49.99 Flipcap Bottle Hydrohero Assorted 750ml",
+    "name": "Flipcap Bottle Hydrohero Assorted 750ml",
+    "box": [
+     0.567,
+     0.6859,
+     0.2742,
+     0.1816
+    ]
+   }
+  ]
+ },
+ {
+  "key": "2f2cd568-08",
+  "image": "pages/2f2cd568-08.jpg",
+  "items": [
+   {
+    "id": "K144.99 or K144.00 Golden Grain Narnonrie 5kg",
+    "name": "Golden Grain Narnonrie 5kg",
+    "box": [
+     0.1757,
+     0.0,
+     0.3154,
+     0.2279
+    ]
+   },
+   {
+    "id": "K159.00 Yasha Luxury Compact 2plbr Rh Tues 18",
+    "name": "Yasha Luxury Compact 2plbr Rh Tues 18",
+    "box": [
+     0.3874,
+     0.0,
+     0.3128,
+     0.2275
+    ]
+   },
+   {
+    "id": "K15.99 or K159.99 Colourful Kids' Backpack Assorted 30cm",
+    "name": "Colourful Kids' Backpack Assorted 30cm",
+    "box": [
+     0.0,
+     0.2755,
+     0.2436,
+     0.1863
+    ]
+   }
+  ]
+ },
+ {
+  "key": "5fbb6954-01",
+  "image": "pages/5fbb6954-01.jpg",
+  "items": [
+   {
+    "id": "K7.50 Chocolate or Vanilla Doughnuts (2 for K15)",
+    "name": "Chocolate or Vanilla Doughnuts",
+    "box": [
+     0.3162,
+     0.4771,
+     0.2729,
+     0.21
+    ]
+   },
+   {
+    "id": "K55.00 Beef or Chicken Burger + Portion of Chips + 330ml Coca-cola",
+    "name": "Beef or Chicken Burger + Portion of Chips + 330ml Coca-cola",
+    "box": [
+     0.0,
+     0.5357,
+     0.2253,
+     0.2143
+    ]
+   },
+   {
+    "id": "K280.00 Whole Rotisserie Chicken + 6 Rolls + Coleslaw 200g + 2 Litre Coca-cola",
+    "name": "Whole Rotisserie Chicken + 6 Rolls + Coleslaw 200g + 2 Litre Coca-cola",
+    "box": [
+     0.0,
+     0.652,
+     0.2227,
+     0.2164
+    ]
+   },
+   {
+    "id": "K129.00 Chocolate or Vanilla Dessert Topping Cake",
+    "name": "Chocolate or Vanilla Dessert Topping Cake",
+    "box": [
+     0.1849,
+     0.655,
+     0.2677,
+     0.2134
+    ]
+   }
+  ]
+ },
+ {
+  "key": "5fbb6954-04",
+  "image": "pages/5fbb6954-04.jpg",
+  "items": [
+   {
+    "id": "K24.99 or K24.10 Maxi Super Sanitary Pads Kotex with Wings",
+    "name": "Maxi Super Sanitary Pads Kotex with Wings",
+    "box": [
+     0.6186,
+     0.4156,
+     0.2553,
+     0.2028
+    ]
+   },
+   {
+    "id": "K49.99 or K49.16 Kotex Tampons Assorted",
+    "name": "Kotex Tampons Assorted",
+    "box": [
+     0.7571,
+     0.41,
+     0.2429,
+     0.202
+    ]
+   }
+  ]
+ }
+]
