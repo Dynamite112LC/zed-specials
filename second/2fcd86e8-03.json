@@ -1,0 +1,83 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 171,
+ "items": [
+  {
+   "name": "Soft Drink Plastic Bottle 500 ml Assorted",
+   "price": 1099
+  },
+  {
+   "name": "CADBURY Dairy Milk Chocolate Slab 150 g Assorted",
+   "price": 499
+  },
+  {
+   "name": "LAY'S Potato Chips 23 g Assorted",
+   "price": 899
+  },
+  {
+   "name": "BAKERS Blue Label Marie Biscuits 200 g Assorted",
+   "price": 3499
+  },
+  {
+   "name": "BAKERS Topper Creams Biscuits 125 g Assorted",
+   "price": 2299
+  },
+  {
+   "name": "AMAZON Crembos Biscuits 75 g Assorted",
+   "price": 2999
+  },
+  {
+   "name": "CHELSEA Butter Morr Biscuits 150 g",
+   "price": 2299
+  },
+  {
+   "name": "BAKERS Eet-Sum-Mor Biscuits 200 g Assorted",
+   "price": 3999
+  },
+  {
+   "name": "BAKERS Tennis Biscuits 200 g Assorted",
+   "price": 4499
+  },
+  {
+   "name": "KUNG FU Energy Drink 500 ml",
+   "price": 1399
+  },
+  {
+   "name": "BAUMANN'S Marie Biscuits 150 g",
+   "price": 2499
+  },
+  {
+   "name": "AMAZON Candy 125 g Assorted",
+   "price": 1299
+  },
+  {
+   "name": "MANHATTAN Sweet Packets 125 g Assorted",
+   "price": 2999
+  },
+  {
+   "name": "SCHWEPPES Mazoe Cordial Crush 2 L Assorted",
+   "price": 699
+  },
+  {
+   "name": "FANTASY Chocolate Eclairs 100s",
+   "price": 2699
+  },
+  {
+   "name": "VATRA Mineral Water 500 ml",
+   "price": 4499
+  },
+  {
+   "name": "FRESH-UP Fruit Juice Blend 400 ml Assorted",
+   "price": 649
+  },
+  {
+   "name": "FRUITREE 40% Fruit Nectar Blend 1 L Assorted",
+   "price": 3999
+  },
+  {
+   "name": "MANHATTAN Pink & White Marshmallows 150 g",
+   "price": 3499
+  }
+ ]
+}

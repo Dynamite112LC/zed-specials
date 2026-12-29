@@ -1,0 +1,119 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 216,
+ "items": [
+  {
+   "name": "VAT 69 Blended Scotch Whisky 1 x 750 ml",
+   "price": 239.99
+  },
+  {
+   "name": "THREE SHIPS Select Whisky 750 ml",
+   "price": 249.99
+  },
+  {
+   "name": "HARRIER Blended South African Whisky 750 ml",
+   "price": 189.99
+  },
+  {
+   "name": "FOUR COUSINS Wine 1 x 1.5 L Assorted",
+   "price": 219.99
+  },
+  {
+   "name": "BRUTAL FRUIT Ruby Apple Spritzer NRBs 6 x 275 ml",
+   "price": 127.99
+  },
+  {
+   "name": "FLYING FISH Lemon Flavoured Beer Cans 6 x 500 ml",
+   "price": 149.99
+  },
+  {
+   "name": "SAVANNA Dry Angry Lemon Premium Cooler NRBs 6 x 330 ml",
+   "price": 169.99
+  },
+  {
+   "name": "WINDHOEK Lager NRBs 6 x 330 ml",
+   "price": 172.99
+  },
+  {
+   "name": "CASTLE Lite Beer NRBs 6 x 340 ml",
+   "price": 134.99
+  },
+  {
+   "name": "MOSI Lager Dumpy NRBs 6 x 340 ml",
+   "price": 139.99
+  },
+  {
+   "name": "CORONA Imported Beer 6 x 355 ml",
+   "price": 199.99
+  },
+  {
+   "name": "DH Bali 4-Piece Patio Set",
+   "price": 6790.0
+  },
+  {
+   "name": "Miami Chair",
+   "price": 290.0
+  },
+  {
+   "name": "Tuscany Chair Black",
+   "price": 349.0
+  },
+  {
+   "name": "Jabulani 4-Piece Patio Set Graphite",
+   "price": 6900.0
+  },
+  {
+   "name": "MOTORMAX 10-Piece Die Cast Car Set",
+   "price": 99.0
+  },
+  {
+   "name": "METAL MACHINES Series 2 Multi Pack Cars 10-Pack",
+   "price": 490.0
+  },
+  {
+   "name": "MAX Robot Jumbo Transforming Robot",
+   "price": 790.0
+  },
+  {
+   "name": "2-in-1 Booster Car Seat",
+   "price": 1090.0
+  },
+  {
+   "name": "Infant Carrier Birth - 13 kg",
+   "price": 1390.0
+  },
+  {
+   "name": "7-Piece Baby Bath Hamper Set",
+   "price": 449.0
+  },
+  {
+   "name": "Little Friends Bouncer",
+   "price": 790.0
+  },
+  {
+   "name": "Island Push Walker",
+   "price": 1590.0
+  },
+  {
+   "name": "Tatum High Chair Assorted",
+   "price": 890.0
+  },
+  {
+   "name": "Baby Car Seat Birth - 25 kg (HB-07)",
+   "price": 2900.0
+  },
+  {
+   "name": "Vito Camp Cot Black",
+   "price": 1490.0
+  },
+  {
+   "name": "Luxe 2-in-1 Stroller",
+   "price": 4900.0
+  },
+  {
+   "name": "Polo 3-in-1 Travel System",
+   "price": 6290.0
+  }
+ ]
+}

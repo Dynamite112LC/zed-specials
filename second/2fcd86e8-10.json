@@ -1,0 +1,123 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 201,
+ "items": [
+  {
+   "name": "9.5 L Stainless Steel Chafing Dish",
+   "price": 1099
+  },
+  {
+   "name": "Bennett Read 6-Piece Copper & Rock Non-Stick Cookware Set",
+   "price": 2799
+  },
+  {
+   "name": "Sapphire 10-Piece Stainless Steel Cookware Set",
+   "price": 1299
+  },
+  {
+   "name": "Bennett Read 8-Piece Non-Stick Cookware Set",
+   "price": 2869
+  },
+  {
+   "name": "720 ml Aqualock Water Bottle Assorted",
+   "price": 189
+  },
+  {
+   "name": "1.2 L Snap-It Colour Food Saver",
+   "price": 200
+  },
+  {
+   "name": "12-Piece White Couped Edge Dinner Set",
+   "price": 499
+  },
+  {
+   "name": "12-Piece White/Blue Stackable Dinner Set",
+   "price": 549
+  },
+  {
+   "name": "12-Piece White Porcelain Dinner Set",
+   "price": 599
+  },
+  {
+   "name": "Dish Drying Rack with Tray",
+   "price": 289
+  },
+  {
+   "name": "1.6 L Bento On-The-Go Lunch Box",
+   "price": 169
+  },
+  {
+   "name": "Top Mop Plus (TPM006)",
+   "price": 999
+  },
+  {
+   "name": "50 L Flip Top All Black Bin",
+   "price": 159
+  },
+  {
+   "name": "Hollowfibre Standard Pillows 2-Pack",
+   "price": 129
+  },
+  {
+   "name": "COZY 6-Piece Comforter Set Assorted Designs",
+   "price": 629
+  },
+  {
+   "name": "Double Ball Fiber Duvet Inner",
+   "price": 399
+  },
+  {
+   "name": "Queen Ball Fiber Duvet Inner",
+   "price": 449
+  },
+  {
+   "name": "All Gladina Plush Towel",
+   "price": 899
+  },
+  {
+   "name": "Mesh Top Ironing Board",
+   "price": 899
+  },
+  {
+   "name": "AF Lucky Laundry Bin",
+   "price": 239
+  },
+  {
+   "name": "4-Piece Black & Red Luggage Set",
+   "price": 2399
+  },
+  {
+   "name": "Manhattan High Back Mesh Chair Black",
+   "price": 2599
+  },
+  {
+   "name": "Soho Mid Back Office Chair",
+   "price": 3999
+  },
+  {
+   "name": "Parker Mid Back Chair Black",
+   "price": 4599
+  },
+  {
+   "name": "Alexis High Back Office Chair",
+   "price": 4699
+  },
+  {
+   "name": "Koga Levels Study Desk",
+   "price": 2499
+  },
+  {
+   "name": "Malone Entertainment Unit 1800 mm",
+   "price": 3499
+  },
+  {
+   "name": "Entertainment Unit 1750 mm",
+   "price": 3789
+  },
+  {
+   "name": "Picasso Sleeper Couch (PSC1)",
+   "price": 12579
+  }
+ ]
+}

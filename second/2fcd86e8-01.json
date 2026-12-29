@@ -1,0 +1,75 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 163,
+ "items": [
+  {
+   "name": "JUST Fruit Juice Blend 3 x 2 L",
+   "price": 154.99
+  },
+  {
+   "name": "KELLOGG'S Coco Pops Original 350 g",
+   "price": 92.99
+  },
+  {
+   "name": "WHITESPOON Household White Sugar 2 kg",
+   "price": 62.99
+  },
+  {
+   "name": "SUNLIGHT 5-in-1 Hand Washing Powder 5 kg",
+   "price": 204.99
+  },
+  {
+   "name": "GREAT VALUE 2 Ply Toilet Tissue Rolls 18-Pack",
+   "price": 219.99
+  },
+  {
+   "name": "SKYWORTH 43\" OLED Smart Google TV (43QS600K)",
+   "price": 9999
+  },
+  {
+   "name": "Hisense 65\" UHD Smart TV (65A6Q)",
+   "price": 13999
+  },
+  {
+   "name": "SAMSUNG Galaxy A07 64GB 4G Smartphone",
+   "price": 2799
+  },
+  {
+   "name": "Ryzen 3 Laptop",
+   "price": 14999
+  },
+  {
+   "name": "Hisense 222 L Bottom Freezer Fridge with Water Dispenser (H310BIT-WD)",
+   "price": 8999
+  },
+  {
+   "name": "Bennett Read 11.5 L Digital Air Fryer",
+   "price": 3999
+  },
+  {
+   "name": "Crown 21-Piece Stainless Steel Cookware Set",
+   "price": 3599
+  },
+  {
+   "name": "LOGIK 15 cm USB Desk Fan (LSUF-150)",
+   "price": 344
+  },
+  {
+   "name": "3-Piece Comforter Set Assorted Designs",
+   "price": 329
+  },
+  {
+   "name": "Picasso Sleeper Couch (PSC1)",
+   "price": 12999
+  },
+  {
+   "name": "Katavi High Back Camping Chair (NF22003)",
+   "price": 890
+  },
+  {
+   "name": "2 x 2 m Gazebo",
+   "price": 1290
+  }
+ ]
+}

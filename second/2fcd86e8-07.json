@@ -1,0 +1,63 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 145,
+ "items": [
+  {
+   "name": "salton 30 L Mini Kitchen (SFMK-02)",
+   "price": 2999
+  },
+  {
+   "name": "HomePro Basic Hair Cutting Kit (9155-1116)",
+   "price": 349
+  },
+  {
+   "name": "1750 W Steam Iron",
+   "price": 399
+  },
+  {
+   "name": "EIGER 2200 W Evo Steam Iron",
+   "price": 399
+  },
+  {
+   "name": "Russell Hobbs 2200 W SteamPro Steam Iron",
+   "price": 499
+  },
+  {
+   "name": "GENESIS 2200 W Power Steam Iron",
+   "price": 649
+  },
+  {
+   "name": "LOGIK 1.7 L Glass Cordless Kettle",
+   "price": 599
+  },
+  {
+   "name": "EIGER Textura 1.7 L Plastic Kettle",
+   "price": 899
+  },
+  {
+   "name": "Bennett Read Midnight Kettle and Toaster Pack",
+   "price": 2699
+  },
+  {
+   "name": "Russell Hobbs Dark Stainless Steel Kettle and Toaster Set (RHSSP30)",
+   "price": 2999
+  },
+  {
+   "name": "LOGIK 12 L Portable Air Cooler with Remote",
+   "price": 1299
+  },
+  {
+   "name": "Bennett Read 600 W Jug Blender",
+   "price": 999
+  },
+  {
+   "name": "Bennett Read 1000 W Nutrition Extractor",
+   "price": 1899
+  },
+  {
+   "name": "LOGIK 12000BTU Non-Inverter Split Air Conditioner Set",
+   "price": 14999
+  }
+ ]
+}

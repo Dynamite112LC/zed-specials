@@ -1,0 +1,83 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 210,
+ "items": [
+  {
+   "name": "30 L Solo Microwave Oven (DM0390)",
+   "price": 2599
+  },
+  {
+   "name": "Russell Hobbs 30 L Electronic Microwave Oven (RHEM31L)",
+   "price": 2999
+  },
+  {
+   "name": "60 cm Black Cooker Hood (DCH60B)",
+   "price": 1999
+  },
+  {
+   "name": "Slimline Built-in Oven (DB0486E)",
+   "price": 9999
+  },
+  {
+   "name": "Slimline Box Set (DCB822E)",
+   "price": 10999
+  },
+  {
+   "name": "60 cm Dual Master Gas/Electric Stove (DGS679)",
+   "price": 10499
+  },
+  {
+   "name": "11 kg Front Loader Washing Machine with Eco bubble™, Steam and SmartThings™ (WW11CGC04DABFA)",
+   "price": 21999
+  },
+  {
+   "name": "15 kg Twin Tub Washer Metallic (DTT151)",
+   "price": 8299
+  },
+  {
+   "name": "6 kg Front Loader Washing Machine",
+   "price": 7999
+  },
+  {
+   "name": "17 kg Top Loader Washing Machine (DTL153)",
+   "price": 14999
+  },
+  {
+   "name": "90 L White Bar Fridge (DBF90W)",
+   "price": 3899
+  },
+  {
+   "name": "481 L White Chest Freezer (DMF456)",
+   "price": 12499
+  },
+  {
+   "name": "195 L White Chest Freezer (DMF470)",
+   "price": 5999
+  },
+  {
+   "name": "617 L Bespoke Al Side-by-Side Freezer Fridge (RS70F65K2FFA)",
+   "price": 46999
+  },
+  {
+   "name": "170 L Top Freezer White Fridge (KTF518/1)",
+   "price": 8499
+  },
+  {
+   "name": "210 L Bottom Fridge Freezer (DAC363)",
+   "price": 11600
+  },
+  {
+   "name": "302 L Bottom Fridge Freezer with Water Dispenser (DAC639)",
+   "price": 18999
+  },
+  {
+   "name": "541 L Side-by-Side Freezer Fridge with Water Dispenser (H680SIT-WD)",
+   "price": 21499
+  },
+  {
+   "name": "555 L Side-by-Side Naturelight Dark Inox Freezer Fridge (DFF447)",
+   "price": 26999
+  }
+ ]
+}

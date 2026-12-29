@@ -1,0 +1,131 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 214,
+ "items": [
+  {
+   "name": "ATHLETIC WORKS 4.5 ft Trampoline with Enclosed Safety Net",
+   "price": 2490
+  },
+  {
+   "name": "RALEIGH Combination Lock (RCLD 002)",
+   "price": 129
+  },
+  {
+   "name": "RALEIGH Racing Alloy Floor Pump with Gauge",
+   "price": 290
+  },
+  {
+   "name": "RALEIGH 20\" Thrasher Mountain Bike",
+   "price": 2490
+  },
+  {
+   "name": "RALEIGH 26\" Storm Mountain Bike",
+   "price": 3490
+  },
+  {
+   "name": "Shoot Netball Ball Size 5",
+   "price": 129
+  },
+  {
+   "name": "Signature Soccer Ball Size 5",
+   "price": 390
+  },
+  {
+   "name": "SUMMIT Classic Rugby Ball Size 4",
+   "price": 349
+  },
+  {
+   "name": "Shoot Tennis Balls 3-Pack",
+   "price": 69
+  },
+  {
+   "name": "TROJAN Stepper 100",
+   "price": 1490
+  },
+  {
+   "name": "TROJAN 20 kg 2-in-1 Weight Set",
+   "price": 390
+  },
+  {
+   "name": "SLAM 4-Player Badminton Set",
+   "price": 490
+  },
+  {
+   "name": "Shoot Volleyball Set",
+   "price": 429
+  },
+  {
+   "name": "DUNLOP Swingball Set",
+   "price": 149
+  },
+  {
+   "name": "UNICORN Home Dart Centre",
+   "price": 3290
+  },
+  {
+   "name": "TROJAN Glide Cycle 510 Elliptical",
+   "price": 7900
+  },
+  {
+   "name": "TROJAN Walking Pad Treadmill",
+   "price": 6290
+  },
+  {
+   "name": "megamaster Charcoal Starter",
+   "price": 390
+  },
+  {
+   "name": "megamaster Potjie Pot No 4",
+   "price": 1590
+  },
+  {
+   "name": "ALVA 2-Burner Stainless Steel Gas Stove (GCS04)",
+   "price": 690
+  },
+  {
+   "name": "GRILL Large Steel Charcoal Braai",
+   "price": 390
+  },
+  {
+   "name": "GRILL 43 cm Charcoal Kettle Braai",
+   "price": 990
+  },
+  {
+   "name": "megamaster Onyx Series 3-Burner Patio Gas Braai (720-1094)",
+   "price": 8900
+  },
+  {
+   "name": "total 4-Pot Boiling Table (08/400C)",
+   "price": 7990
+  },
+  {
+   "name": "BIE JIM 26 L Eco Cooler Box",
+   "price": 149
+  },
+  {
+   "name": "BIE JIM 48 L Trolley Cooler Box",
+   "price": 1190
+  },
+  {
+   "name": "Single PLUS Double Air Mattress Combo",
+   "price": 790
+  },
+  {
+   "name": "master Classic 200 Camping Chair Grey OR Blue",
+   "price": 390
+  },
+  {
+   "name": "master Karoo Director's Chair",
+   "price": 1490
+  },
+  {
+   "name": "Dome 405 Tent",
+   "price": 1990
+  },
+  {
+   "name": "master Zambezi Dome Canvas Tent",
+   "price": 9990
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 132,
+ "items": [
+  {
+   "name": "SAMSUNG Galaxy A18",
+   "price": 1179.9
+  },
+  {
+   "name": "SAMSUNG Galaxy A37 5G",
+   "price": 1269.9
+  },
+  {
+   "name": "SAMSUNG Galaxy A57 5G",
+   "price": 1329.9
+  },
+  {
+   "name": "Lenovo Slim AMD Ryzen 3 Laptop",
+   "price": 1649.9
+  },
+  {
+   "name": "WINX Elite Wireless Bluetooth Keyboard",
+   "price": 999.9
+  },
+  {
+   "name": "Typek A4 White Paper 500-Sheet Ream",
+   "price": 159.9
+  },
+  {
+   "name": "Canon Pixma TS3640 3-in-1 Printer",
+   "price": 1999.9
+  },
+  {
+   "name": "Canon Pixma G3470 3-in-1 Colour Printer",
+   "price": 5199.9
+  },
+  {
+   "name": "EPSON EcoTank L3250 3-in-1 Ink Tank Colour Printer",
+   "price": 7499.9
+  },
+  {
+   "name": "EPSON EcoTank L5290 4-in-1 Ink Tank Colour Printer",
+   "price": 10999.9
+  },
+  {
+   "name": "hp Smart Tank 581 All-in-One Colour Printer",
+   "price": 7499.9
+  }
+ ]
+}

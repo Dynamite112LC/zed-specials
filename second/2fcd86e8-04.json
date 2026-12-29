@@ -1,0 +1,83 @@
+{
+ "model": "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+ "read": "2026-12-29",
+ "seconds": 178,
+ "items": [
+  {
+   "name": "DABUR HERBAL Toothpaste 155 g Assorted",
+   "price": 26.99
+  },
+  {
+   "name": "ROMEO HygieniX Bath Soap 175 g Assorted",
+   "price": 14.99
+  },
+  {
+   "name": "HOITY TOITY Hand & Body Lotion 400 ml Assorted",
+   "price": 89.99
+  },
+  {
+   "name": "LENTHERIC Masculin Body Spray 150 ml Assorted",
+   "price": 62.99
+  },
+  {
+   "name": "LENTHERIC I Love Body Spray 125 ml Assorted",
+   "price": 49.99
+  },
+  {
+   "name": "LENTHERIC Masculin Body Lotion 400 ml Assorted",
+   "price": 68.99
+  },
+  {
+   "name": "PEACEFUL SLEEP Mosquito Repellent Aerosol 150 g",
+   "price": 79.99
+  },
+  {
+   "name": "DOOM Insecticide 450 ml Assorted",
+   "price": 59.99
+  },
+  {
+   "name": "BOOM FORCE Cream Cleaner 750 ml Assorted",
+   "price": 34.99
+  },
+  {
+   "name": "BOOM FORCE Thick Bleach 750 ml Assorted",
+   "price": 34.99
+  },
+  {
+   "name": "BOOM Tile Cleaner 750 ml Assorted",
+   "price": 39.99
+  },
+  {
+   "name": "AIROMA Air Freshener 210 ml Assorted",
+   "price": 39.99
+  },
+  {
+   "name": "BOOM Dishwashing Liquid 750 ml Assorted",
+   "price": 36.99
+  },
+  {
+   "name": "ROMEO HygieniX Liquid Hand Wash 450 ml Assorted",
+   "price": 34.99
+  },
+  {
+   "name": "DETTOL Antiseptic Liquid 750 ml",
+   "price": 139.99
+  },
+  {
+   "name": "GREAT VALUE Maxi Sanitary Pads 8s Assorted",
+   "price": 13.99
+  },
+  {
+   "name": "LIL-LETS Maxi Sanitary Pads 16s OR 20s Assorted",
+   "price": 59.99
+  },
+  {
+   "name": "SUNLIGHT 5-in-1 Auto Washing Powder 2 kg",
+   "price": 124.99
+  },
+  {
+   "name": "BOOM Multi Purpose Bar Soap 500 g",
+   "price": 34.99
+  }
+ ]
+}
