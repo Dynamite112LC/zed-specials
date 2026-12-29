@@ -1,6 +1,6 @@
 {
  "shoprite": {
-  "at": "2026-12-28",
+  "at": "2026-12-29",
   "catalogues": [
    {
     "id": "shoprite-zmsavestax28dec10jan2026",
@@ -50,6 +50,118 @@
      "303|Shoprite Select",
      "305|Shoprite",
      "301|Shoprite LiquorShop"
+    ]
+   },
+   {
+    "id": "shoprite-zmnewyearssavings28dec03jan2027",
+    "retailer": "shoprite",
+    "title": "New Year's Savings",
+    "sourceUrl": "https://specials.shoprite.co.zm/deals/zmnewyearssavings28dec03jan2027/index.html",
+    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/dec/ZMFOSRECBU_CP.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "validFrom": "2026-12-28T00:00:00.000",
+    "validTo": "2027-01-03T00:00:00.000",
+    "stores": "All Shoprite supermarkets",
+    "viewImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmnewyearssavings28dec03jan2027/files/assets/common/page-html5-substrates/page0001_3.jpg"
+    ],
+    "ocrImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmnewyearssavings28dec03jan2027/files/assets/common/page-html5-substrates/page0001_5.jpg"
+    ],
+    "pdfUrl": null,
+    "areas": [
+     "301|Shoprite",
+     "298|Shoprite",
+     "297|Shoprite",
+     "304|Shoprite",
+     "303|Shoprite",
+     "299|Shoprite",
+     "300|Shoprite",
+     "302|Shoprite",
+     "301|Shoprite Select",
+     "301|Shoprite Mini",
+     "298|Shoprite Mini",
+     "304|Shoprite Mini",
+     "298|Shoprite Select",
+     "304|Shoprite Select",
+     "303|Shoprite Select",
+     "305|Shoprite"
+    ]
+   },
+   {
+    "id": "shoprite-zmbacktoschool28dec07feb2027",
+    "retailer": "shoprite",
+    "title": "Back to School",
+    "sourceUrl": "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/index.html",
+    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/dec/ZMNFSRAAXH_CP.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "validFrom": "2026-12-28T00:00:00.000",
+    "validTo": "2027-02-07T00:00:00.000",
+    "stores": "All Shoprite supermarkets",
+    "viewImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0001_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0002_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0003_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0004_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0005_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0006_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0007_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0008_3.jpg"
+    ],
+    "ocrImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0001_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0002_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0003_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0004_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0005_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0006_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0007_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmbacktoschool28dec07feb2027/files/assets/common/page-html5-substrates/page0008_5.jpg"
+    ],
+    "pdfUrl": null,
+    "areas": [
+     "301|Shoprite",
+     "298|Shoprite",
+     "297|Shoprite",
+     "304|Shoprite",
+     "303|Shoprite",
+     "299|Shoprite",
+     "300|Shoprite",
+     "302|Shoprite",
+     "301|Shoprite Select",
+     "301|Shoprite Mini",
+     "298|Shoprite Mini",
+     "304|Shoprite Mini",
+     "298|Shoprite Select",
+     "304|Shoprite Select",
+     "303|Shoprite Select",
+     "305|Shoprite"
+    ]
+   },
+   {
+    "id": "shoprite-zmshopriteselect28dec10jan2027",
+    "retailer": "shoprite",
+    "title": "Select",
+    "sourceUrl": "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/index.html",
+    "coverUrl": "https://www.shoprite.co.zm/content/dam/shopriteafrica/specials-leaflets/zambia/2026/dec/ZMFOSRDXTM_CP.pdf/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+    "validFrom": "2026-12-28T00:00:00.000",
+    "validTo": "2027-01-10T00:00:00.000",
+    "stores": "Shoprite and Shoprite Select stores in Copperbelt, Luapula and Lusaka",
+    "viewImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0001_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0002_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0003_3.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0004_3.jpg"
+    ],
+    "ocrImageUrls": [
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0001_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0002_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0003_5.jpg",
+     "https://specials.shoprite.co.zm/deals/zmshopriteselect28dec10jan2027/files/assets/common/page-html5-substrates/page0004_5.jpg"
+    ],
+    "pdfUrl": null,
+    "areas": [
+     "300|Shoprite",
+     "301|Shoprite Select",
+     "298|Shoprite Select"
     ]
    }
   ]
