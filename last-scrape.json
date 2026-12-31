@@ -1,6 +1,6 @@
 {
  "shoprite": {
-  "at": "2026-12-29",
+  "at": "2026-12-31",
   "catalogues": [
    {
     "id": "shoprite-zmsavestax28dec10jan2026",
@@ -167,7 +167,7 @@
   ]
  },
  "picknpay": {
-  "at": "2026-12-30",
+  "at": "2026-12-31",
   "catalogues": [
    {
     "id": "picknpay-pnp-m-back-to-school",
@@ -198,7 +198,7 @@
   ]
  },
  "game": {
-  "at": "2026-12-30",
+  "at": "2026-12-31",
   "catalogues": [
    {
     "id": "game-106238",
